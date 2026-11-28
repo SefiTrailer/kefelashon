@@ -1,5 +1,6 @@
 {
   "files": [
+    "גוגל לום.webp",
     "ו-TEMU כל השמנים.webp",
     "מפת העולם.webp",
     "נעלי סירה.webp",
@@ -8592,6 +8593,17 @@
       ],
       "dateMillis": 1772468311000
     },
+    "גוגל לום.webp": {
+      "title": "גוגל לום",
+      "explanation": "הבדיחה מבוססת על הדמיון הפונטי בין 'גוגל הום' (Google Home), סדרת מוצרי הבית החכם, לבין 'גוגל לום'. 'לום' הוא מוט ברזל המשמש ככלי עבודה, המוצג כאן כחלק ממוצרי הבית החכם של גוגל.",
+      "topic": "טכנולוגיה ומדע, בית ויומיום, מקצועות ועבודה, מילים ומשחקי לשון, הומור ופנאי",
+      "funny_caption": "כלי לפריצה?",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1795899093227,
+      "source_cid": "e2b10944cf87e73b",
+      "dateMillis": 1795899093227
+    },
     "גוגל קולב.webp": {
       "title": "גוגל קולב",
       "explanation": "נשמע כמו המוצר של גוגל google colab, רואים צורה של קולב עם הסמל של גוגל והסמל של colab",
@@ -13614,6 +13626,34 @@
       "isAIGenerated": true,
       "createdAt": 1795898334205,
       "source_cid": "96fe8d66b26202af",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-11-28T20:43:00Z",
+          "validated": true
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-11-28T20:43:13Z",
+          "validated": true
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-11-28T20:43:21.492Z"
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-11-28T20:43:58.811Z"
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-11-28T20:44:13.512Z"
+        },
+        {
+          "platform": "x",
+          "date": "2026-11-28T20:44:27.546Z"
+        }
+      ],
       "dateMillis": 1795898334205
     },
     "ואדים אדריחסקי.webp": {
@@ -44297,6 +44337,7 @@
     "גאנה בהאים.webp": 278118,
     "גבינה צהובה.webp": 106260,
     "גדינוזאור.webp": 142898,
+    "גוגל לום.webp": 75080,
     "גוגל קולב.webp": 78510,
     "גוזר רווחים.webp": 179078,
     "גול בריא.webp": 151142,
