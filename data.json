@@ -41072,6 +41072,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1795783400669,
-    "source_cid": "10e3bda401228ac7"
+    "source_cid": "10e3bda401228ac7",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-11-27T12:50:57Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-11-27T12:51:10Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-11-27T12:51:19.105Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-11-27T12:52:10.572Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-11-27T12:52:28.656Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-11-27T12:52:45.163Z"
+      }
+    ]
+  },
+  "ו-TEMU כל השמנים.webp": {
+    "title": "ו-TEMU כל השמנים",
+    "explanation": "הכפל לשון מתבסס על הביטוי \"וטמאו כל השמנים\" מפיוט חנוכה, המוחלף בשם חברת הקניות \"TEMU\". הרמיזה משמשת כסיסמת פרסום הומוריסטית לשמן זית לחנוכה.",
+    "topic": "יהדות ומסורת, חגים ומועדים, אוכל ושתייה, מילים ומשחקי לשון, הומור ופנאי",
+    "funny_caption": "לא בטוח אם המשלוח יגיע עד חנוכה... וגם לא בטוח עד כמה זה באמת שמן זית מקורי",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1795898334205,
+    "source_cid": "96fe8d66b26202af"
   }
 }
