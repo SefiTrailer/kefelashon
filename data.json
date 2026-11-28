@@ -41148,6 +41148,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1795899093227,
-    "source_cid": "e2b10944cf87e73b"
+    "source_cid": "e2b10944cf87e73b",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-11-28T20:52:54Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-11-28T20:53:07Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-11-28T20:53:12.274Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-11-28T20:53:45.835Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-11-28T20:53:57.244Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-11-28T20:54:10.164Z"
+      }
+    ]
+  },
+  "טיפוס חברותי.webp": {
+    "title": "טיפוס חברותי",
+    "explanation": "הביטוי 'טיפוס חברותי' מתייחס גם לפעולת הטיפוס על ההר יחד עם חברים, וגם ל'טיפוס' של אדם – אישיות חברותית. בתמונה, המטפסים נראים רציניים ולא ידידותיים במיוחד, בניגוד לכתוב על הדגל.",
+    "topic": "ספורט, טיפוס הרים, מילים ומשחקי לשון, רגשות ותכונות, הומור ופנאי",
+    "funny_caption": "אף אחד מהם לא נראה חברותי, בכלל!",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1795900382348,
+    "source_cid": "db0c91da449877ce"
   }
 }
