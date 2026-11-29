@@ -41224,6 +41224,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1795941621205,
-    "source_cid": "1de2d830b84745f4"
+    "source_cid": "1de2d830b84745f4",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-11-29T08:44:02Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-11-29T08:44:16Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-11-29T08:44:23.476Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-11-29T08:44:58.949Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-11-29T08:45:18.728Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-11-29T08:45:33.954Z"
+      }
+    ]
+  },
+  "כובע תור.webp": {
+    "title": "כובע תור",
+    "explanation": "משחק המילים מתבסס על הדמיון בצליל בין 'קובע תור' (קובע פגישה או מקום בתור) לבין 'כובע תור' (כובע השייך ליונה, שנקראת גם 'תור'). האיור ממחיש זאת על ידי הצגת יונים ככובענים בחנות כובעים.",
+    "topic": "חיות, מילים ומשחקי לשון, הומור ופנאי, מקצועות ועבודה, כובעים",
+    "funny_caption": "אבל עומדים שם בתור?",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1795942535231,
+    "source_cid": "18532365529f029f"
   }
 }
