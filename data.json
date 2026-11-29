@@ -41262,6 +41262,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1795942535231,
-    "source_cid": "18532365529f029f"
+    "source_cid": "18532365529f029f",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-11-29T09:01:01Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-11-29T09:01:15Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-11-29T09:01:23.579Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-11-29T09:01:56.668Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-11-29T09:02:15.673Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-11-29T09:02:29.491Z"
+      }
+    ]
+  },
+  "יופי טופי.webp": {
+    "title": "יופי טופי",
+    "explanation": "משחק מילים על הביטוי 'יופי טופי' — סוכריות טופי של עלית במכון יופי וטיפוח המתאפרות מול מראות.",
+    "topic": "אוכל ומתוקים, טיפוח ויופי",
+    "funny_caption": "ואת 'עלית' על כולנה",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "source_cid": "39ca3496d5aa2ba8",
+    "createdAt": 1795973461243
   }
 }
