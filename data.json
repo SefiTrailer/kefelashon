@@ -41186,6 +41186,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1795900382348,
-    "source_cid": "db0c91da449877ce"
+    "source_cid": "db0c91da449877ce",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-11-28T21:14:35Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-11-28T21:14:48Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-11-28T21:14:56.436Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-11-28T21:15:29.317Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-11-28T21:15:40.629Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-11-28T21:15:54.111Z"
+      }
+    ]
+  },
+  "סופרת כבסים.webp": {
+    "title": "סופרת כבסים",
+    "explanation": "הלשון משחקת על 'סופרת' שיכולה להיות גם מחברת ספרים וגם אישה שמונה דברים, ועל הדמיון בצליל בין 'כבסים' (כביסה) ל'כבשים' (בעלי חיים). הדימוי מתאר גם אישה הכותבת ספרים על כבשים, וגם אישה הסופרת פריטי כביסה כדי להירדם.",
+    "topic": "מילים ומשחקי לשון, חיות, בית ויומיום, מקצועות ועבודה, הומור ופנאי",
+    "funny_caption": "היא סופרת מוצלחת... אבל עדיין לא מצליחה לישון",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1795941621205,
+    "source_cid": "1de2d830b84745f4"
   }
 }
