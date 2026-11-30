@@ -41338,6 +41338,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796033693065,
-    "source_cid": "b4c214485b042973"
+    "source_cid": "b4c214485b042973",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-11-30T10:17:39Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-11-30T10:17:55Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-11-30T10:18:02.671Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-11-30T10:18:37.829Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-11-30T10:18:50.610Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-11-30T10:19:05.336Z"
+      }
+    ]
+  },
+  "מקיש דוור לדוור.webp": {
+    "title": "מקיש דוור לדוור",
+    "explanation": "הביטוי 'מקיש דבר לדבר' משמעו השוואה וקישור בין עניינים שונים. כאן, הוא הופך לצליל דומה של 'מקיש דוור לדוור', המתאר שני דוורים שמנגנים זה על ה'דבר' (קסילופון בצורת המילה) של זה.",
+    "topic": "מילים ומשחקי לשון, פתגמים וביטויים, מקצועות ועבודה, מוזיקה ותרבות, הומור ופנאי",
+    "funny_caption": "אי אפשר להקיש מההצלחה של ההופעה הזו, לשאר ההופעות שלהם",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1796039739654,
+    "source_cid": "ee7f128eadb57284"
   }
 }
