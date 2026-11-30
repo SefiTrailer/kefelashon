@@ -41376,6 +41376,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796039739654,
-    "source_cid": "ee7f128eadb57284"
+    "source_cid": "ee7f128eadb57284",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-11-30T11:57:55Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-11-30T11:58:10Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-11-30T11:58:19.538Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-11-30T11:58:55.317Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-11-30T11:59:15.397Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-11-30T11:59:28.927Z"
+      }
+    ]
+  },
+  "איגלו כלפי מעלה.webp": {
+    "title": "איגלו כלפי מעלה",
+    "explanation": "הבדיחה משלבת בין הפועל 'עיגלו' (כמו 'עיגלו את המחיר כלפי מעלה') לבין שם העצם 'איגלו', בשל הדמיון הפונטי. בתמונה מוצג איגלו הפוך, שמכוון כלפי מעלה, בנוסף למחיר שעוגל כלפי מעלה.",
+    "topic": "הומור ופנאי, מילים ומשחקי לשון, חורף, מחירים, כסף",
+    "funny_caption": "זה לא אמור לעלות יותר זול?",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1796074927616,
+    "source_cid": "6925800781d27383"
   }
 }
