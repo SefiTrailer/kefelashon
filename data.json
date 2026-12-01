@@ -41414,6 +41414,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796074927616,
-    "source_cid": "6925800781d27383"
+    "source_cid": "6925800781d27383",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-11-30T21:43:34Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-11-30T21:43:49Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-11-30T21:43:56.309Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-11-30T21:44:34.723Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-11-30T21:44:46.896Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-11-30T21:45:02.453Z"
+      }
+    ]
+  },
+  "הנאה בגז.webp": {
+    "title": "הנאה בגז",
+    "explanation": "התמונה משחקת על הדמיון בצליל בין 'הנעה בגז' (הפעלת רכב באמצעות דלק) לבין 'הנאה בגז' (הנאה מגז צחוק אצל רופא השיניים, כפי שהרכב חווה).",
+    "topic": "מילים ומשחקי לשון, הומור ופנאי, רפואת שיניים, מכוניות, קריקטורה",
+    "funny_caption": "יש לו בעיה בגלגל שיניים",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1796142376938,
+    "source_cid": "0775bc328f070ead"
   }
 }
