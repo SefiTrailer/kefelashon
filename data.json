@@ -41452,6 +41452,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796142376938,
-    "source_cid": "0775bc328f070ead"
+    "source_cid": "0775bc328f070ead",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-01T16:30:10Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-01T16:30:25Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-01T16:30:36.322Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-01T16:31:26.837Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-01T16:31:45.590Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-01T16:32:11.394Z"
+      }
+    ]
+  },
+  "מכפיל כוח.webp": {
+    "title": "מכפיל כוח",
+    "explanation": "השם 'מכפיל כוח' מתייחס למכונה שיוצרת מספר רב של לטאות כוח, וגם לביטוי 'מכפיל כוח' שמשמעותו הגברת היכולת או האפקטיביות.",
+    "topic": "חיות, טכנולוגיה ומדע, מילים ומשחקי לשון, הומור ופנאי, לטאות",
+    "funny_caption": "לא לכולם יש כוח למדע בדיוני",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1796143408356,
+    "source_cid": "e06c699059479c3a"
   }
 }
