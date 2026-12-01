@@ -41490,6 +41490,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796143408356,
-    "source_cid": "e06c699059479c3a"
+    "source_cid": "e06c699059479c3a",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-01T16:47:20Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-01T16:47:41Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-01T16:47:51.785Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-01T16:49:27.563Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-01T16:49:53.025Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-01T16:50:21.066Z"
+      }
+    ]
+  },
+  "רוח חזקה.webp": {
+    "title": "רוח חזקה",
+    "explanation": "הביטוי 'רוח חזקה' מתאר בדרך כלל רוח סוערת בתחזית מזג האוויר. בתמונה, הוא מתפרש כרוח רפאים עוצמתית ומאיימת המשפיעה על המתרחש באולפן החדשות.",
+    "topic": "מילים ומשחקי לשון, הומור ופנאי, טבע וצומח, רוחות רפאים, תחזית מזג אוויר",
+    "funny_caption": "הזהירו מרוח חזקה",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1796144023018,
+    "source_cid": "934f37a5b11d7ed8"
   }
 }
