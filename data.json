@@ -41562,6 +41562,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796230097929,
-    "source_cid": "e2de0a7663d4efb4"
+    "source_cid": "e2de0a7663d4efb4",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-02T17:02:16Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-02T17:02:31Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-02T17:02:37.564Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-02T17:03:26.626Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-02T17:03:41.011Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-02T17:03:55.752Z"
+      }
+    ]
+  },
+  "עלה בידי.webp": {
+    "title": "עלה בידי",
+    "explanation": "באיור נראה דני קושמרו כשהפוליטיקאים בני גנץ ובנימין נתניהו מטפסים או נאחזים באצבעות ידו, מה שממחיש בצורה ויזואלית מילולית את הביטוי \"עלה בידי\".",
+    "topic": "פוליטיקה ואקטואליה, אישים ומפורסמים, פתגמים וביטויים, הומור ופנאי",
+    "funny_caption": "אף אחד מהם עוד לא הצליח",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "source_cid": "8f3ac5a0cf69bb61",
+    "createdAt": 1796231099344
   }
 }
