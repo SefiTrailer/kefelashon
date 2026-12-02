@@ -41600,6 +41600,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "source_cid": "8f3ac5a0cf69bb61",
-    "createdAt": 1796231099344
+    "createdAt": 1796231099344,
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-02T17:14:16Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-02T17:14:29Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-02T17:14:34.595Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-02T17:15:11.638Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-02T17:15:25.999Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-02T17:15:45.266Z"
+      }
+    ]
+  },
+  "קל-CHAIR.webp": {
+    "title": "קל-CHAIR",
+    "explanation": "משחק מילים המבוסס על הביטוי \"כיסא קל\" (כיסא פלסטיק פשוט) שצלילו דומה למילה האנגלית Culture (תרבות), המוצג בדמות כיסא פלסטיק המרצה על תרבות.",
+    "topic": "מוזיקה ותרבות, מקצועות ועבודה, מילים ומשחקי לשון, הומור ופנאי, טכנולוגיה ומדע",
+    "funny_caption": "כסא כתר הוא באמת קל",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1796232147315,
+    "source_cid": "20db5137d7002735"
   }
 }
