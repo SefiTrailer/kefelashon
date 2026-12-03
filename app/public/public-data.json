@@ -37868,6 +37868,34 @@
       "isAIGenerated": true,
       "createdAt": 1796232147315,
       "source_cid": "20db5137d7002735",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-02T17:24:11Z",
+          "validated": true
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-02T17:24:25Z",
+          "validated": true
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-02T17:24:31.548Z"
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-02T17:25:05.277Z"
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-02T17:25:19.824Z"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-02T17:25:34.128Z"
+        }
+      ],
       "dateMillis": 1796232147315
     },
     "קלילת יופי.webp": {
