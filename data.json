@@ -41758,6 +41758,45 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796665376936,
-    "source_cid": "0ef5e66ffd956daf"
+    "source_cid": "0ef5e66ffd956daf",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-07T17:46:54Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-07T17:47:07Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-07T17:47:14.597Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-07T17:47:49.274Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-07T17:48:02.177Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-07T17:48:16.336Z"
+      }
+    ]
+  },
+  "על אניסים.webp": {
+    "title": "על אניסים",
+    "explanation": "משחק מילים המבוסס על הביטוי המוכר מתפילת חנוכה \"עַל הַנִּסִּים\", המוחלף ב\"עַל הָאֲנִיסִים\" בהתייחס לצמח האניס המרכיב את משקה העראק שבתמונה.",
+    "topic": "אוכל ושתייה, יהדות ומסורת, חגים ומועדים, מילים ומשחקי לשון, טבע וצומח",
+    "funny_caption": "השלט ממש על ה'אניסים'",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1796680058621,
+    "source_cid": "a275162d19e3e67d",
+    "ready_to_publish": true
   }
 }
