@@ -1,5 +1,6 @@
 {
   "files": [
+    "Amerika'l.webp",
     "חולם כמו יוסף.webp",
     "על אניסים.webp",
     "מסביר פנים.webp",
@@ -2176,6 +2177,17 @@
         }
       ],
       "dateMillis": 1730758065000
+    },
+    "Amerika'l.webp": {
+      "title": "Amerika'l",
+      "explanation": "משחק מילים המשלב את שם המדינה \"אמריקה\" עם סיומת החיבה היידישאית \"-ל\" (כמו \"יוסי'ל\"), בהופעה של הזמר יעקב שוואקי בלבוש מעוצב כדגל ארצות הברית.",
+      "topic": "מוזיקה ותרבות, אישים ומפורסמים, הומור ופנאי, מילים ומשחקי לשון, יהדות ומסורת",
+      "funny_caption": "זה יודע ובכלל לא 'נס' שיעקב שוואקי הוא אמריקאי",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1796764743686,
+      "source_cid": "0fc4d1067b4c22ef",
+      "dateMillis": 1796764743686
     },
     "B כור פתע.webp": {
       "title": "B כור פתע",
@@ -15107,6 +15119,34 @@
       "isAIGenerated": true,
       "createdAt": 1796762644481,
       "source_cid": "438c5820f6adc910",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-08T21:03:10Z",
+          "validated": true
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-08T21:03:24Z",
+          "validated": true
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-08T21:03:31.375Z"
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-08T21:04:08.275Z"
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-08T21:04:20.743Z"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-08T21:04:43.745Z"
+        }
+      ],
       "dateMillis": 1796762644481
     },
     "חולצה לבנה מקומטת.webp": {
@@ -44855,6 +44895,7 @@
     "Ad - לקת נרות.webp": 90846,
     "AI בנאלי.webp": 564456,
     "ALL IN TUNE.webp": 104502,
+    "Amerika'l.webp": 670378,
     "B כור פתע.webp": 84646,
     "B2.webp": 138532,
     "BEER, CUT האי-לנות.webp": 137000,

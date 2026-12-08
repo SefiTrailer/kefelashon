@@ -41690,17 +41690,35 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796762644481,
-    "source_cid": "438c5820f6adc910"
-  },
-  "אמריקה'ל.webp": {
-    "title": "אמריקה'ל",
-    "explanation": "הזמר יעקב שוואקי מופיע בלבוש המעוצב כולו כדגל ארצות הברית, תוך משחק מילים בין המילה \"אמריקה\" לסיומת החיבה היידישאית \"-ל\" (אמריקה'ל).",
-    "topic": "מוזיקה ותרבות, אישים ומפורסמים, מילים ומשחקי לשון, הומור ופנאי, יהדות ומסורת",
-    "funny_caption": "",
-    "isApproved": false,
-    "isAIGenerated": true,
-    "createdAt": 1796577453473,
-    "source_cid": "0fc4d1067b4c22ef"
+    "source_cid": "438c5820f6adc910",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-08T21:03:10Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-08T21:03:24Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-08T21:03:31.375Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-08T21:04:08.275Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-08T21:04:20.743Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-08T21:04:43.745Z"
+      }
+    ]
   },
   "Ad - לקת נרות.webp": {
     "title": "Ad - לקת נרות",
@@ -41864,5 +41882,15 @@
       "whatsapp_channel"
     ],
     "createdAt": 1796489097000
+  },
+  "Amerika'l.webp": {
+    "title": "Amerika'l",
+    "explanation": "משחק מילים המשלב את שם המדינה \"אמריקה\" עם סיומת החיבה היידישאית \"-ל\" (כמו \"יוסי'ל\"), בהופעה של הזמר יעקב שוואקי בלבוש מעוצב כדגל ארצות הברית.",
+    "topic": "מוזיקה ותרבות, אישים ומפורסמים, הומור ופנאי, מילים ומשחקי לשון, יהדות ומסורת",
+    "funny_caption": "זה יודע ובכלל לא 'נס' שיעקב שוואקי הוא אמריקאי",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1796764743686,
+    "source_cid": "0fc4d1067b4c22ef"
   }
 }
