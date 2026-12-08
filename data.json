@@ -41891,6 +41891,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796764743686,
-    "source_cid": "0fc4d1067b4c22ef"
+    "source_cid": "0fc4d1067b4c22ef",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-08T21:21:44Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-08T21:21:59Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-08T21:22:07.438Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-08T21:22:47.954Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-08T21:23:01.625Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-08T21:23:20.101Z"
+      }
+    ]
+  },
+  "אוהב ימים לירות טוב.webp": {
+    "title": "אוהב ימים לירות טוב",
+    "explanation": "המשחק משלב בין הפסוק המקראי \"אֹהֵב יָמִים לִרְאוֹת טוֹב\" לבין משמעות חדשה ושנונה: חיבה לים לצורך אימון בירי ברובה צלפים.",
+    "topic": "יהדות ומסורת, צבא וביטחון, פתגמים וביטויים, מילים ומשחקי לשון",
+    "funny_caption": "משחק מילים בלי להתכוון יותר מידי",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1796765249839,
+    "source_cid": "f06176436f37b0d9"
   }
 }
