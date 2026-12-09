@@ -41929,6 +41929,34 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796765249839,
-    "source_cid": "f06176436f37b0d9"
+    "source_cid": "f06176436f37b0d9",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-08T21:29:36Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-08T21:29:51Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-08T21:29:58.720Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-08T21:30:33.735Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-08T21:30:47.135Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-08T21:31:03.943Z"
+      }
+    ]
   }
 }

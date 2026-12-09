@@ -12,6 +12,7 @@ const SOURCE_REPOS = [
 const DATA_FILE = path.resolve(__dirname, '../../data.json');
 const PUBLIC_DIR = path.resolve(__dirname, '../public');
 const PUBLIC_IMAGES_DIR = path.join(PUBLIC_DIR, 'images');
+const PUBLIC_NOTEXT_DIR = path.join(PUBLIC_DIR, 'images-notext');
 const PUBLIC_THUMBNAILS_DIR = path.join(PUBLIC_DIR, 'thumbnails');
 const PUBLIC_DATA_FILE = path.join(PUBLIC_DIR, 'public-data.json');
 
@@ -37,6 +38,17 @@ if (fs.existsSync(DATA_FILE)) {
 const publicFiles = [];
 const publicData = {};
 const fileStats = {};
+
+// Map available text-free images by base name
+const noTextMap = new Map();
+if (fs.existsSync(PUBLIC_NOTEXT_DIR)) {
+    for (const f of fs.readdirSync(PUBLIC_NOTEXT_DIR)) {
+        if (/\.(webp|png|jpg|jpeg)$/i.test(f)) {
+            const base = f.replace(/\.(webp|png|jpg|jpeg)$/i, '');
+            noTextMap.set(base, `images-notext/${f}`);
+        }
+    }
+}
 
 // Get ALL source images from both folders
 const allSourceImages = [];
@@ -135,9 +147,12 @@ async function buildPublicGallery() {
                     try { dateMillis = fs.statSync(sourcePath).mtimeMs; } catch { dateMillis = 0; }
                 }
                 
+                const baseNoSuffix = base.replace(/\s+1$/, '').trim();
+                const noTextUrl = noTextMap.get(base) || noTextMap.get(baseNoSuffix) || null;
                 publicData[newFilename] = {
                     ...metadata,
-                    dateMillis
+                    dateMillis,
+                    ...(noTextUrl ? { noTextUrl } : {})
                 };
             }
             

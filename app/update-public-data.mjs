@@ -11,9 +11,21 @@ import { fileURLToPath } from 'url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_FILE = path.resolve(__dirname, '../data.json');
 const PUBLIC_IMAGES_DIR = path.resolve(__dirname, 'public/images');
+const PUBLIC_NOTEXT_DIR = path.resolve(__dirname, 'public/images-notext');
 const PUBLIC_DATA_FILE = path.resolve(__dirname, 'public/public-data.json');
 
 const data = JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8'));
+
+// Map available text-free images by base name
+const noTextMap = new Map();
+if (fs.existsSync(PUBLIC_NOTEXT_DIR)) {
+    for (const f of fs.readdirSync(PUBLIC_NOTEXT_DIR)) {
+        if (/\.(webp|png|jpg|jpeg)$/i.test(f)) {
+            const base = f.replace(/\.(webp|png|jpg|jpeg)$/i, '');
+            noTextMap.set(base, `images-notext/${f}`);
+        }
+    }
+}
 
 // Get all images already in public/images
 const allPublicFiles = fs.existsSync(PUBLIC_IMAGES_DIR)
@@ -65,9 +77,12 @@ for (const filename of publicImages) {
                 catch { dateMillis = 0; }
             }
         }
+        const baseNoSuffix = base.replace(/\s+1$/, '').trim();
+        const noTextUrl = noTextMap.get(base) || noTextMap.get(baseNoSuffix) || null;
         publicData[filename] = {
             ...meta,
-            dateMillis
+            dateMillis,
+            ...(noTextUrl ? { noTextUrl } : {})
         };
         try { fileStats[filename] = fs.statSync(path.join(PUBLIC_IMAGES_DIR, filename)).size; } catch { fileStats[filename] = 0; }
     }

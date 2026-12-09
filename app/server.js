@@ -165,6 +165,24 @@ app.get('/api/images', (req, res) => {
             data = JSON.parse(fs.readFileSync(DATA_FILE, 'utf-8'));
         }
 
+        const NOTEXT_DIR = path.join(__dirname, 'public', 'images-notext');
+        if (fs.existsSync(NOTEXT_DIR)) {
+            const noTextMap = new Map();
+            for (const f of fs.readdirSync(NOTEXT_DIR)) {
+                if (/\.(webp|png|jpg|jpeg)$/i.test(f)) {
+                    noTextMap.set(f.replace(/\.(webp|png|jpg|jpeg)$/i, ''), `images-notext/${f}`);
+                }
+            }
+            for (const f of files) {
+                const base = f.replace(/\.(webp|png|jpg|jpeg)$/i, '');
+                const baseNoSuffix = base.replace(/\s+1$/, '').trim();
+                const noTextUrl = noTextMap.get(base) || noTextMap.get(baseNoSuffix);
+                if (noTextUrl && data[f]) {
+                    data[f].noTextUrl = noTextUrl;
+                }
+            }
+        }
+
         files.sort((a, b) => {
             const aDate = data[a]?.dateMillis || 0;
             const bDate = data[b]?.dateMillis || 0;

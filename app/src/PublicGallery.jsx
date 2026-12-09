@@ -1,99 +1,336 @@
-import { useState, useEffect, useMemo, useRef, useCallback } from 'react';
-import { ChevronRight, ChevronLeft, Search, X, MessageCircle, Info, Palette, Linkedin, Share2, HelpCircle } from 'lucide-react';
+import { useState, useEffect, useMemo, useRef, useCallback, useId } from 'react';
+import { flushSync } from 'react-dom';
+import { ChevronRight, ChevronLeft, Search, X, MessageCircle, Info, Palette, Linkedin, Share2, HelpCircle, Printer, Maximize2, Sparkles, Puzzle, Eye, EyeOff, Check } from 'lucide-react';
+import PrintBookletDialog from './components/PrintBookletDialog';
 
 // ── Themes ────────────────────────────────────────────────────────────────────
 const THEMES = [
     {
         id: 'dark',
         label: '🌌 חלל עמוק',
+        isLight: false,
+        swatches: ['#020617', '#a855f7', '#22d3ee'],
         className: 'theme-dark-purple',
         textClass: 'text-cyan-400',
-        bgStyle: 'bg-slate-950',
+        pageTextCls: 'text-white',
+        bgStyle: 'bg-[radial-gradient(ellipse_at_top,_#1e1b4b_0%,_#090d1f_45%,_#020617_100%)]',
         frameGrad: 'from-pink-500 via-purple-500 to-cyan-500',
         innerBg: 'bg-slate-900',
         titleGrad: 'from-cyan-400 to-purple-400',
         headerBtnSearchCls: 'bg-cyan-500/20 hover:bg-cyan-500/40 border-cyan-400/50 text-cyan-100 shadow-[0_4px_15px_rgba(34,211,238,0.2)] hover:shadow-[0_4px_20px_rgba(34,211,238,0.4)]',
         headerBtnAboutCls: 'bg-purple-500/20 hover:bg-purple-500/40 border-purple-400/50 text-purple-100 shadow-[0_4px_15px_rgba(168,85,247,0.2)] hover:shadow-[0_4px_20px_rgba(168,85,247,0.4)]',
         navBtnCls: 'bg-slate-900 text-cyan-400 border-cyan-500/30',
+        sidebarBgCls: 'bg-slate-900/70 border-white/10 shadow-2xl',
+        sidebarMutedTextCls: 'text-slate-300',
+        sidebarStrongTextCls: 'text-white',
+        sidebarAccentTextCls: 'text-purple-300',
+        sidebarNameTextCls: 'text-indigo-300',
+        sidebarSubBoxCls: 'bg-black/30 border-white/10',
+        sidebarFooterNoteCls: 'text-white/65',
+        footerBgCls: 'bg-black/50 border-white/10 text-white',
+        footerControlBgCls: 'bg-white/5 border-white/10 text-white',
+        tagPillCls: 'bg-white/10 hover:bg-white/20 border-white/15 text-white',
+        tagMoreBtnCls: 'bg-white/15 hover:bg-white/25 border-white/20 text-white',
         explainBtnCls: 'text-cyan-400 hover:text-cyan-300',
+        explainTriggerCls: 'border-cyan-500/35 hover:border-cyan-400 bg-slate-900/70 hover:bg-slate-800/90 text-cyan-50 shadow-[0_4px_12px_rgba(0,0,0,0.5)]',
+        explainOverlayCls: 'bg-slate-900/95 border-white/20 text-white',
         explainTextCls: 'text-slate-200',
+        menuSurfaceCls: 'bg-slate-900/95 border-white/20 text-white',
         glowClass: 'from-cyan-500/20',
         topicBadgeCls: 'bg-purple-600 border-purple-400',
-        themeBtnCls: 'bg-slate-900/80 border-cyan-500/50 text-cyan-400 hover:bg-slate-800',
+        themeBtnCls: 'bg-slate-900/85 border-cyan-500/50 text-cyan-300 hover:bg-slate-800',
     },
     {
         id: 'neon',
-        label: '⚡ סייבר',
+        label: '💎 טורקיז ניאון',
+        isLight: false,
+        swatches: ['#031a1e', '#10b981', '#06b6d4'],
         className: 'theme-neon',
-        textClass: 'text-green-300',
-        bgStyle: 'bg-[radial-gradient(ellipse_at_top,_#001a00_0%,_#000a1a_50%,_#000000_100%)]',
-        frameGrad: 'from-[#39ff14] via-[#00f5ff] to-[#ff073a]',
-        innerBg: 'bg-black',
-        titleGrad: 'from-[#39ff14] via-[#00f5ff] to-[#ff073a]',
-        headerBtnSearchCls: 'bg-[#39ff14]/10 hover:bg-[#39ff14]/25 border-[#39ff14]/50 text-[#39ff14] shadow-[0_0_15px_rgba(57,255,20,0.3)] hover:shadow-[0_0_25px_rgba(57,255,20,0.6)]',
-        headerBtnAboutCls: 'bg-[#ff073a]/10 hover:bg-[#ff073a]/25 border-[#ff073a]/50 text-[#ff073a] shadow-[0_0_15px_rgba(255,7,58,0.3)] hover:shadow-[0_0_25px_rgba(255,7,58,0.6)]',
-        navBtnCls: 'bg-black text-[#39ff14] border-[#39ff14]/60 shadow-[0_0_12px_rgba(57,255,20,0.4)]',
-        explainBtnCls: 'text-[#39ff14]/70 hover:text-[#39ff14]',
-        explainTextCls: 'text-[#e0ffe0]',
-        glowClass: 'from-[#39ff14]/10',
-        topicBadgeCls: 'bg-[#ff073a] border-red-400',
-        themeBtnCls: 'bg-black/80 border-[#39ff14]/50 text-[#39ff14] hover:bg-[#001a00]',
-    },
-    {
-        id: 'light',
-        label: '☀️ יום בהיר',
-        className: 'theme-light',
-        textClass: 'text-violet-600',
-        bgStyle: 'bg-slate-100',
-        frameGrad: 'from-sky-300 via-indigo-300 to-pink-300',
-        innerBg: 'bg-white',
-        titleGrad: 'from-violet-600 to-fuchsia-600',
-        headerBtnSearchCls: 'bg-sky-100 hover:bg-sky-200 border-sky-300 text-sky-700 shadow-[0_4px_15px_rgba(56,189,248,0.2)] hover:shadow-[0_4px_20px_rgba(56,189,248,0.4)]',
-        headerBtnAboutCls: 'bg-pink-100 hover:bg-pink-200 border-pink-300 text-pink-700 shadow-[0_4px_15px_rgba(244,114,182,0.2)] hover:shadow-[0_4px_20px_rgba(244,114,182,0.4)]',
-        navBtnCls: 'bg-white text-violet-600 border-violet-200 shadow-lg',
-        explainBtnCls: 'text-violet-500 hover:text-violet-700',
-        explainTextCls: 'text-indigo-900',
-        glowClass: 'from-pink-300/20',
-        topicBadgeCls: 'bg-orange-400 border-orange-300',
-        themeBtnCls: 'bg-white/80 border-pink-300 text-pink-600 hover:bg-pink-50',
-    },
-    {
-        id: 'pastel',
-        label: '🌸 ענן',
-        className: 'theme-pastel',
-        textClass: 'text-purple-700',
-        bgStyle: 'bg-[radial-gradient(ellipse_at_top,_#fdf2f8_0%,_#ede9fe_50%,_#e0f2fe_100%)]',
-        frameGrad: 'from-pink-400 via-violet-400 to-sky-400',
-        innerBg: 'bg-white/90',
-        titleGrad: 'from-pink-500 via-violet-500 to-sky-500',
-        headerBtnSearchCls: 'bg-sky-100 hover:bg-sky-200 border-sky-300 text-sky-700 shadow-[0_4px_15px_rgba(56,189,248,0.2)] hover:shadow-[0_4px_20px_rgba(56,189,248,0.4)]',
-        headerBtnAboutCls: 'bg-pink-100 hover:bg-pink-200 border-pink-300 text-pink-700 shadow-[0_4px_15px_rgba(244,114,182,0.2)] hover:shadow-[0_4px_20px_rgba(244,114,182,0.4)]',
-        navBtnCls: 'bg-white text-violet-600 border-violet-200 shadow-lg',
-        explainBtnCls: 'text-violet-500 hover:text-violet-700',
-        explainTextCls: 'text-indigo-900',
-        glowClass: 'from-pink-300/20',
-        topicBadgeCls: 'bg-orange-400 border-orange-300',
-        themeBtnCls: 'bg-white/80 border-pink-300 text-pink-600 hover:bg-pink-50',
+        textClass: 'text-emerald-300',
+        pageTextCls: 'text-emerald-50',
+        bgStyle: 'bg-[radial-gradient(ellipse_at_top,_#042f2e_0%,_#02131d_50%,_#01080f_100%)]',
+        frameGrad: 'from-emerald-400 via-cyan-400 to-teal-300',
+        innerBg: 'bg-[#031218]',
+        titleGrad: 'from-emerald-300 via-cyan-300 to-teal-200',
+        headerBtnSearchCls: 'bg-emerald-400/15 hover:bg-emerald-400/30 border-emerald-400/50 text-emerald-100 shadow-[0_0_15px_rgba(16,185,129,0.28)] hover:shadow-[0_0_24px_rgba(16,185,129,0.5)]',
+        headerBtnAboutCls: 'bg-cyan-400/15 hover:bg-cyan-400/30 border-cyan-400/50 text-cyan-100 shadow-[0_0_15px_rgba(34,211,238,0.28)] hover:shadow-[0_0_24px_rgba(34,211,238,0.5)]',
+        navBtnCls: 'bg-[#031218] text-emerald-300 border-emerald-400/50 shadow-[0_0_12px_rgba(16,185,129,0.35)]',
+        sidebarBgCls: 'bg-[#041b22]/80 border-emerald-400/20 shadow-2xl',
+        sidebarMutedTextCls: 'text-teal-100/85',
+        sidebarStrongTextCls: 'text-white',
+        sidebarAccentTextCls: 'text-emerald-300',
+        sidebarNameTextCls: 'text-cyan-300',
+        sidebarSubBoxCls: 'bg-black/35 border-emerald-400/15',
+        sidebarFooterNoteCls: 'text-teal-200/70',
+        footerBgCls: 'bg-[#020e14]/85 border-emerald-400/20 text-emerald-50',
+        footerControlBgCls: 'bg-emerald-400/10 border-emerald-400/20 text-emerald-50',
+        tagPillCls: 'bg-emerald-400/10 hover:bg-emerald-400/20 border-emerald-400/25 text-emerald-50',
+        tagMoreBtnCls: 'bg-emerald-400/20 hover:bg-emerald-400/30 border-emerald-300/35 text-emerald-100',
+        explainBtnCls: 'text-emerald-300 hover:text-emerald-200',
+        explainTriggerCls: 'border-emerald-400/40 hover:border-emerald-300 bg-[#041b22]/85 hover:bg-[#062933] text-emerald-100 shadow-[0_4px_12px_rgba(0,0,0,0.5)]',
+        explainOverlayCls: 'bg-[#03151b]/95 border-emerald-400/25 text-emerald-50',
+        explainTextCls: 'text-teal-100',
+        menuSurfaceCls: 'bg-[#041b22]/95 border-emerald-400/25 text-emerald-50',
+        glowClass: 'from-emerald-400/15',
+        topicBadgeCls: 'bg-teal-600 border-teal-400',
+        themeBtnCls: 'bg-[#041b22]/90 border-emerald-400/50 text-emerald-300 hover:bg-[#062a34]',
     },
     {
         id: 'sunset',
-        label: '🌅 שקיעה',
+        label: '🌅 שקיעה חמה',
+        isLight: false,
+        swatches: ['#2b0a18', '#f59e0b', '#ec4899'],
         className: 'theme-sunset',
         textClass: 'text-amber-300',
-        bgStyle: 'bg-[radial-gradient(ellipse_at_top,_#1c0a00_0%,_#2d1b00_50%,_#1a0a2e_100%)]',
-        frameGrad: 'from-amber-400 via-orange-500 to-fuchsia-600',
-        innerBg: 'bg-[#1c0a00]',
-        titleGrad: 'from-amber-300 via-orange-300 to-fuchsia-300',
-        headerBtnSearchCls: 'bg-amber-500/20 hover:bg-amber-500/40 border-amber-400/50 text-amber-100 shadow-[0_0_15px_rgba(251,191,36,0.3)] hover:shadow-[0_0_25px_rgba(251,191,36,0.6)]',
-        headerBtnAboutCls: 'bg-fuchsia-500/20 hover:bg-fuchsia-500/40 border-fuchsia-400/50 text-fuchsia-100 shadow-[0_0_15px_rgba(217,70,239,0.3)] hover:shadow-[0_0_25px_rgba(217,70,239,0.6)]',
-        navBtnCls: 'bg-[#2d1b00] text-orange-400 border-amber-300/40',
-        explainBtnCls: 'text-amber-300/70 hover:text-amber-200',
+        pageTextCls: 'text-amber-50',
+        bgStyle: 'bg-[radial-gradient(ellipse_at_top,_#431407_0%,_#240b1c_50%,_#110617_100%)]',
+        frameGrad: 'from-amber-400 via-orange-500 to-pink-500',
+        innerBg: 'bg-[#1a0b12]',
+        titleGrad: 'from-amber-300 via-orange-300 to-pink-300',
+        headerBtnSearchCls: 'bg-amber-500/20 hover:bg-amber-500/40 border-amber-400/50 text-amber-100 shadow-[0_0_15px_rgba(251,191,36,0.3)] hover:shadow-[0_0_25px_rgba(251,191,36,0.5)]',
+        headerBtnAboutCls: 'bg-pink-500/20 hover:bg-pink-500/40 border-pink-400/50 text-pink-100 shadow-[0_0_15px_rgba(236,72,153,0.3)] hover:shadow-[0_0_25px_rgba(236,72,153,0.5)]',
+        navBtnCls: 'bg-[#1a0b12] text-amber-300 border-amber-400/45',
+        sidebarBgCls: 'bg-[#220e17]/80 border-amber-400/20 shadow-2xl',
+        sidebarMutedTextCls: 'text-amber-100/85',
+        sidebarStrongTextCls: 'text-white',
+        sidebarAccentTextCls: 'text-amber-300',
+        sidebarNameTextCls: 'text-rose-300',
+        sidebarSubBoxCls: 'bg-black/35 border-amber-400/15',
+        sidebarFooterNoteCls: 'text-amber-200/70',
+        footerBgCls: 'bg-[#14070d]/85 border-amber-400/20 text-amber-50',
+        footerControlBgCls: 'bg-amber-400/10 border-amber-400/20 text-amber-50',
+        tagPillCls: 'bg-amber-400/10 hover:bg-amber-400/20 border-amber-300/25 text-amber-50',
+        tagMoreBtnCls: 'bg-amber-400/20 hover:bg-amber-400/30 border-amber-300/35 text-amber-100',
+        explainBtnCls: 'text-amber-300 hover:text-amber-200',
+        explainTriggerCls: 'border-amber-400/40 hover:border-amber-300 bg-[#220e17]/85 hover:bg-[#311421] text-amber-100 shadow-[0_4px_12px_rgba(0,0,0,0.5)]',
+        explainOverlayCls: 'bg-[#1d0b14]/95 border-amber-400/25 text-amber-50',
         explainTextCls: 'text-amber-50',
+        menuSurfaceCls: 'bg-[#220e17]/95 border-amber-400/25 text-amber-50',
         glowClass: 'from-orange-500/20',
         topicBadgeCls: 'bg-fuchsia-600 border-fuchsia-400',
-        themeBtnCls: 'bg-[#1c0a00]/80 border-amber-500/50 text-amber-300 hover:bg-amber-900/40',
+        themeBtnCls: 'bg-[#220e17]/90 border-amber-400/50 text-amber-300 hover:bg-[#361624]',
+    },
+    {
+        id: 'light',
+        label: '☀️ אור יום',
+        isLight: true,
+        swatches: ['#e0f2fe', '#0284c7', '#7c3aed'],
+        className: 'theme-light',
+        textClass: 'text-indigo-700',
+        pageTextCls: 'text-slate-900',
+        bgStyle: 'bg-[radial-gradient(ellipse_at_top,_#e0f2fe_0%,_#f1f5f9_50%,_#e2e8f0_100%)]',
+        frameGrad: 'from-sky-400 via-indigo-500 to-fuchsia-500',
+        innerBg: 'bg-white',
+        titleGrad: 'from-indigo-700 to-fuchsia-600',
+        headerBtnSearchCls: 'bg-sky-100 hover:bg-sky-200 border-sky-300 text-sky-800 shadow-[0_4px_12px_rgba(56,189,248,0.2)]',
+        headerBtnAboutCls: 'bg-indigo-100 hover:bg-indigo-200 border-indigo-300 text-indigo-800 shadow-[0_4px_12px_rgba(99,102,241,0.2)]',
+        navBtnCls: 'bg-white text-indigo-700 border-indigo-200 shadow-lg',
+        sidebarBgCls: 'bg-white/90 border-slate-200/90 shadow-[0_20px_50px_rgba(15,23,42,0.12)]',
+        sidebarMutedTextCls: 'text-slate-600',
+        sidebarStrongTextCls: 'text-slate-900',
+        sidebarAccentTextCls: 'text-violet-700',
+        sidebarNameTextCls: 'text-indigo-700',
+        sidebarSubBoxCls: 'bg-slate-100/90 border-slate-200',
+        sidebarFooterNoteCls: 'text-slate-500',
+        footerBgCls: 'bg-slate-50/95 border-slate-200 text-slate-800',
+        footerControlBgCls: 'bg-slate-200/75 border-slate-300/80 text-slate-800',
+        tagPillCls: 'bg-indigo-50 hover:bg-indigo-100 border-indigo-200 text-indigo-900',
+        tagMoreBtnCls: 'bg-indigo-100 hover:bg-indigo-200 border-indigo-300 text-indigo-900',
+        explainBtnCls: 'text-indigo-600 hover:text-indigo-800',
+        explainTriggerCls: 'border-indigo-300 hover:border-indigo-500 bg-indigo-50 hover:bg-indigo-100 text-indigo-900 shadow-sm',
+        explainOverlayCls: 'bg-white/95 border-indigo-200 text-slate-900',
+        explainTextCls: 'text-slate-800',
+        menuSurfaceCls: 'bg-white border-slate-200 text-slate-900 shadow-2xl',
+        glowClass: 'from-sky-300/20',
+        topicBadgeCls: 'bg-indigo-600 border-indigo-400',
+        themeBtnCls: 'bg-white/95 border-indigo-300 text-indigo-700 hover:bg-indigo-50',
+    },
+    {
+        id: 'pastel',
+        label: '🌸 לבנדר פסטל',
+        isLight: true,
+        swatches: ['#fce7f3', '#ec4899', '#8b5cf6'],
+        className: 'theme-pastel',
+        textClass: 'text-purple-700',
+        pageTextCls: 'text-indigo-950',
+        bgStyle: 'bg-[radial-gradient(ellipse_at_top,_#fce7f3_0%,_#ede9fe_50%,_#e0f2fe_100%)]',
+        frameGrad: 'from-pink-400 via-violet-400 to-sky-400',
+        innerBg: 'bg-[#fffaff]',
+        titleGrad: 'from-pink-600 via-violet-600 to-sky-600',
+        headerBtnSearchCls: 'bg-sky-100 hover:bg-sky-200 border-sky-300 text-sky-800 shadow-[0_4px_12px_rgba(56,189,248,0.2)]',
+        headerBtnAboutCls: 'bg-pink-100 hover:bg-pink-200 border-pink-300 text-pink-800 shadow-[0_4px_12px_rgba(244,114,182,0.2)]',
+        navBtnCls: 'bg-white text-violet-700 border-pink-200 shadow-lg',
+        sidebarBgCls: 'bg-white/85 border-pink-200/80 shadow-[0_20px_50px_rgba(168,85,247,0.12)]',
+        sidebarMutedTextCls: 'text-slate-700',
+        sidebarStrongTextCls: 'text-indigo-950',
+        sidebarAccentTextCls: 'text-fuchsia-700',
+        sidebarNameTextCls: 'text-purple-800',
+        sidebarSubBoxCls: 'bg-purple-50/80 border-pink-200/70',
+        sidebarFooterNoteCls: 'text-slate-600',
+        footerBgCls: 'bg-purple-50/90 border-pink-200/70 text-indigo-950',
+        footerControlBgCls: 'bg-white/80 border-purple-200 text-indigo-950',
+        tagPillCls: 'bg-pink-100/75 hover:bg-pink-200/80 border-pink-200 text-indigo-950',
+        tagMoreBtnCls: 'bg-purple-100 hover:bg-purple-200 border-purple-300 text-purple-950',
+        explainBtnCls: 'text-purple-600 hover:text-purple-800',
+        explainTriggerCls: 'border-pink-300 hover:border-purple-400 bg-pink-50 hover:bg-pink-100 text-purple-900 shadow-sm',
+        explainOverlayCls: 'bg-white/95 border-pink-200 text-indigo-950',
+        explainTextCls: 'text-indigo-950',
+        menuSurfaceCls: 'bg-white border-pink-200 text-indigo-950 shadow-2xl',
+        glowClass: 'from-pink-300/20',
+        topicBadgeCls: 'bg-fuchsia-500 border-pink-300',
+        themeBtnCls: 'bg-white/90 border-pink-300 text-pink-700 hover:bg-pink-50',
     },
 ];
+
+const preloadedImageCache = new Map();
+
+function preloadAndDecode(url) {
+    if (!url || typeof Image === 'undefined') return;
+    if (preloadedImageCache.has(url)) return;
+    const img = new Image();
+    img.decoding = 'async';
+    img.src = url;
+    preloadedImageCache.set(url, img);
+    if (typeof img.decode === 'function') {
+        img.decode().catch(() => { });
+    }
+}
+
+// Single Green/Red Caption Toggle Button with Native Hint Popover Tooltip
+const CaptionToggleButton = ({ isRiddleRevealed, onToggle, compact = false, tooltipPlacement = 'above' }) => {
+    const tooltipId = useId();
+    const anchorName = `--cap-${tooltipId.replace(/[^a-zA-Z0-9_-]/g, '')}`;
+    const tooltipRef = useRef(null);
+    const btnRef = useRef(null);
+    const closeTimerRef = useRef(null);
+
+    const clearCloseTimer = useCallback(() => {
+        if (closeTimerRef.current) {
+            clearTimeout(closeTimerRef.current);
+            closeTimerRef.current = null;
+        }
+    }, []);
+
+    const positionFallbackTooltip = useCallback(() => {
+        const btn = btnRef.current;
+        const tip = tooltipRef.current;
+        if (!btn || !tip) return;
+        const supportsAnchor =
+            typeof CSS !== 'undefined' &&
+            CSS.supports &&
+            CSS.supports('position-area: block-start') &&
+            CSS.supports('anchor-name: --a');
+        if (supportsAnchor) {
+            tip.style.top = '';
+            tip.style.left = '';
+            tip.style.position = '';
+            tip.style.margin = '';
+            return;
+        }
+        const rect = btn.getBoundingClientRect();
+        const tipWidth = Math.min(450, window.innerWidth * 0.92);
+        tip.style.position = 'fixed';
+        tip.style.margin = '0';
+        if (tooltipPlacement === 'side') {
+            const leftCandidate = rect.left - tipWidth - 8;
+            const clampedLeft = leftCandidate >= 12 ? leftCandidate : Math.min(rect.right + 8, window.innerWidth - tipWidth - 12);
+            tip.style.top = `${Math.max(8, rect.top)}px`;
+            tip.style.left = `${Math.max(12, clampedLeft)}px`;
+        } else {
+            const centerX = rect.left + rect.width / 2 - tipWidth / 2;
+            const clampedLeft = Math.max(12, Math.min(centerX, window.innerWidth - tipWidth - 12));
+            tip.style.top = `${Math.max(6, rect.top - 40)}px`;
+            tip.style.left = `${clampedLeft}px`;
+        }
+    }, [tooltipPlacement]);
+
+    const openTooltip = useCallback(() => {
+        clearCloseTimer();
+        const tip = tooltipRef.current;
+        const btn = btnRef.current;
+        if (!tip) return;
+        try {
+            if (!tip.matches(':popover-open')) {
+                positionFallbackTooltip();
+                try {
+                    tip.showPopover?.({ source: btn });
+                } catch {
+                    tip.showPopover?.();
+                }
+            }
+        } catch { }
+    }, [clearCloseTimer, positionFallbackTooltip]);
+
+    const scheduleCloseTooltip = useCallback(() => {
+        clearCloseTimer();
+        closeTimerRef.current = setTimeout(() => {
+            try {
+                if (tooltipRef.current?.matches(':popover-open')) {
+                    tooltipRef.current.hidePopover?.();
+                }
+            } catch { }
+        }, 140);
+    }, [clearCloseTimer]);
+
+    useEffect(() => {
+        return () => clearCloseTimer();
+    }, [clearCloseTimer]);
+
+    return (
+        <>
+            <button
+                ref={btnRef}
+                type="button"
+                aria-pressed={isRiddleRevealed}
+                aria-describedby={tooltipId}
+                {...{ interestfor: tooltipId }}
+                onClick={(e) => {
+                    e.stopPropagation();
+                    onToggle();
+                }}
+                onMouseEnter={openTooltip}
+                onMouseLeave={scheduleCloseTooltip}
+                onFocus={openTooltip}
+                onBlur={scheduleCloseTooltip}
+                style={{ WebkitTapHighlightColor: 'transparent', anchorName }}
+                className={`inline-flex items-center gap-1.5 rounded-full font-bold text-white border transition-all duration-200 hover:scale-105 active:scale-95 shrink-0 whitespace-nowrap ${
+                    compact ? 'px-2.5 py-1 text-[11px]' : 'px-3 py-1 text-xs'
+                } ${
+                    isRiddleRevealed
+                        ? 'bg-gradient-to-r from-emerald-500 to-green-500 border-emerald-300/80 shadow-[0_0_16px_rgba(16,185,129,0.45)]'
+                        : 'bg-gradient-to-r from-rose-500 to-red-600 border-rose-300/80 shadow-[0_0_16px_rgba(244,63,94,0.45)]'
+                }`}
+            >
+                {isRiddleRevealed ? <Eye size={compact ? 12 : 14} /> : <EyeOff size={compact ? 12 : 14} />}
+                <span>כיתוב</span>
+            </button>
+            <div
+                ref={tooltipRef}
+                id={tooltipId}
+                role="tooltip"
+                popover="hint"
+                dir="rtl"
+                onMouseEnter={clearCloseTimer}
+                onMouseLeave={scheduleCloseTooltip}
+                onClick={(e) => e.stopPropagation()}
+                style={{ positionAnchor: anchorName }}
+                className={tooltipPlacement === 'side' ? 'caption-tooltip caption-tooltip--side' : 'caption-tooltip'}
+            >
+                {isRiddleRevealed ? (
+                    <>
+                        <span className="font-bold text-emerald-300">🟢 כיתוב מוצג</span>
+                        <span className="text-slate-200"> — לחצו כאן או ישירות על התמונה להסתרת הכיתוב</span>
+                    </>
+                ) : (
+                    <>
+                        <span className="font-bold text-rose-300">🔴 כיתוב מוסתר (חידה)</span>
+                        <span className="text-slate-200"> — לחצו כאן או ישירות על התמונה לגילוי הכיתוב</span>
+                    </>
+                )}
+            </div>
+        </>
+    );
+};
 
 
 // ── Sub-Components ───────────────────────────────────────────────────────────
@@ -414,17 +651,51 @@ export default function PublicGallery({ images, metadata }) {
     const [isThemeMenuOpen, setIsThemeMenuOpen] = useState(false);
     const [isSortOpen, setIsSortOpen] = useState(false);
     const [isFullscreen, setIsFullscreen] = useState(false);
+    const [isRiddleRevealed, setIsRiddleRevealed] = useState(false);
+    const [isWithTextLoaded, setIsWithTextLoaded] = useState(false);
+    const withTextImgRef = useRef(null);
+    const [riddlesOnly, setRiddlesOnly] = useState(false);
+    const [navDirection, setNavDirection] = useState('forward');
+    const tagsPopoverId = useId();
+    const themeMenuRef = useRef(null);
+    const [isPrintDialogOpen, setIsPrintDialogOpen] = useState(false);
     const fullscreenDialogRef = useRef(null);
     const searchDialogRef = useRef(null);
 
-    // Modern Web Guidance: View Transitions API helper for smooth zero-cost animations
-    const transitionState = useCallback((callback) => {
-        if (typeof document !== 'undefined' && 'startViewTransition' in document) {
-            document.startViewTransition(callback);
-        } else {
-            callback();
+    const supportsViewTransition = typeof document !== 'undefined' && typeof document.startViewTransition === 'function';
+
+    // Modern Web Guidance: Directional View Transitions API helper (React 19 flushSync)
+    const transitionState = useCallback((callback, direction = null) => {
+        if (direction) setNavDirection(direction);
+        if (supportsViewTransition) {
+            try {
+                document.startViewTransition({
+                    update: () => flushSync(callback),
+                    types: direction ? [direction] : [],
+                });
+                return;
+            } catch { }
         }
-    }, []);
+        callback();
+    }, [supportsViewTransition]);
+
+    useEffect(() => {
+        if (!isThemeMenuOpen) return;
+        const onDocClick = (e) => {
+            if (themeMenuRef.current && !themeMenuRef.current.contains(e.target)) {
+                setIsThemeMenuOpen(false);
+            }
+        };
+        const onEsc = (e) => {
+            if (e.key === 'Escape') setIsThemeMenuOpen(false);
+        };
+        document.addEventListener('mousedown', onDocClick);
+        window.addEventListener('keydown', onEsc);
+        return () => {
+            document.removeEventListener('mousedown', onDocClick);
+            window.removeEventListener('keydown', onEsc);
+        };
+    }, [isThemeMenuOpen]);
 
     // Modern Web Guidance: Native <dialog> lifecycle synchronization
     useEffect(() => {
@@ -467,7 +738,7 @@ export default function PublicGallery({ images, metadata }) {
     const sidebarRef = useRef(null);
     const [sidebarH, setSidebarH] = useState(() => {
         if (typeof window !== 'undefined') {
-            return Math.max(500, window.innerHeight - (window.innerWidth >= 1024 ? 48 : 0));
+            return Math.max(500, window.innerHeight - (window.innerWidth >= 1024 ? 68 : 0));
         }
         return 700;
     });
@@ -509,9 +780,9 @@ export default function PublicGallery({ images, metadata }) {
     const theme = THEMES[themeIndex];
 
     const setTheme = (idx) => {
+        setIsThemeMenuOpen(false);
         transitionState(() => {
             setThemeIndex(idx);
-            setIsThemeMenuOpen(false);
             try { localStorage.setItem('kefel-theme', THEMES[idx].id); } catch { }
         });
     };
@@ -561,10 +832,19 @@ export default function PublicGallery({ images, metadata }) {
         }
     }, [images, metadata, sortOrder]);
 
+    const riddlesCount = useMemo(
+        () => images.filter(f => Boolean(metadata[f]?.noTextUrl)).length,
+        [images, metadata]
+    );
+
     const filteredImages = useMemo(() => {
-        if (!searchQuery) return shuffledImages;
+        let base = shuffledImages;
+        if (riddlesOnly) {
+            base = base.filter(file => Boolean(metadata[file]?.noTextUrl));
+        }
+        if (!searchQuery) return base;
         const query = searchQuery.toLowerCase();
-        return shuffledImages.filter(file => {
+        return base.filter(file => {
             const data = metadata[file];
             if (!data) return false;
             const rawTags = data.tags || data.topic || '';
@@ -572,9 +852,9 @@ export default function PublicGallery({ images, metadata }) {
             const matchesTag = tagsList.some(tag => tag.toLowerCase().includes(query));
             return (data.title && data.title.toLowerCase().includes(query)) || matchesTag;
         });
-    }, [searchQuery, shuffledImages, metadata]);
+    }, [searchQuery, riddlesOnly, shuffledImages, metadata]);
 
-    const displayImages = searchQuery ? filteredImages : shuffledImages;
+    const displayImages = (searchQuery || riddlesOnly) ? filteredImages : shuffledImages;
 
     const openFullscreen = () => {
         setIsFullscreen(true);
@@ -590,6 +870,63 @@ export default function PublicGallery({ images, metadata }) {
 
     const currentFile = displayImages[currentIndex];
     const fileMetadata = currentFile ? metadata[currentFile] : null;
+    const hasNoText = Boolean(fileMetadata?.noTextUrl);
+
+    const getImageSrc = useCallback((file, meta, forceWithText = false) => {
+        if (!file) return '';
+        const webpFile = file.replace(/\.(jpg|jpeg|png)$/i, '.webp');
+        if (!forceWithText && meta?.noTextUrl) {
+            const encodedNoText = meta.noTextUrl.split('/').map(encodeURIComponent).join('/');
+            return `./${encodedNoText}?v=${meta?.dateMillis || ''}`;
+        }
+        return `./images/${encodeURIComponent(webpFile)}?v=${meta?.dateMillis || ''}`;
+    }, []);
+
+    const withTextSrc = currentFile && hasNoText ? getImageSrc(currentFile, fileMetadata, true) : '';
+
+    useEffect(() => {
+        setIsRiddleRevealed(false);
+        try { document.getElementById(tagsPopoverId)?.hidePopover?.(); } catch { }
+    }, [currentFile, tagsPopoverId]);
+
+    useEffect(() => {
+        if (!currentFile || !hasNoText) {
+            setIsWithTextLoaded(false);
+            return;
+        }
+        const noTextSrc = getImageSrc(currentFile, fileMetadata, false);
+        preloadAndDecode(noTextSrc);
+        preloadAndDecode(withTextSrc);
+        const cached = preloadedImageCache.get(withTextSrc);
+        if ((cached && cached.complete && cached.naturalWidth > 0) || (withTextImgRef.current?.complete && withTextImgRef.current?.naturalWidth > 0)) {
+            setIsWithTextLoaded(true);
+        } else {
+            setIsWithTextLoaded(false);
+        }
+    }, [currentFile, fileMetadata, hasNoText, withTextSrc, getImageSrc]);
+
+    useEffect(() => {
+        if (!displayImages.length) return;
+        const indices = [currentIndex - 1, currentIndex + 1, currentIndex + 2].filter(i => i >= 0 && i < displayImages.length);
+        for (const idx of indices) {
+            const f = displayImages[idx];
+            const m = metadata[f];
+            preloadAndDecode(getImageSrc(f, m, false));
+            if (m?.noTextUrl) {
+                preloadAndDecode(getImageSrc(f, m, true));
+            }
+        }
+    }, [currentIndex, displayImages, metadata, getImageSrc]);
+
+    useEffect(() => {
+        if (!riddlesOnly || !images.length) return;
+        for (const f of images) {
+            const m = metadata[f];
+            if (!m?.noTextUrl) continue;
+            preloadAndDecode(getImageSrc(f, m, false));
+            preloadAndDecode(getImageSrc(f, m, true));
+        }
+    }, [riddlesOnly, images, metadata, getImageSrc]);
 
     const getGridSize = () => {
         if (viewMode === 'single') return 1;
@@ -609,7 +946,7 @@ export default function PublicGallery({ images, metadata }) {
                 setCurrentIndex(displayImages.length - 1);
                 setShowExplanation(false);
             }
-        });
+        }, 'forward');
     };
 
     const prevImage = () => {
@@ -623,7 +960,7 @@ export default function PublicGallery({ images, metadata }) {
                 setIsFullscreen(false);
                 setShowExplanation(false);
             }
-        });
+        }, 'backward');
     };
 
     const handleQRCodeClick = useCallback(async (e) => {
@@ -671,10 +1008,22 @@ export default function PublicGallery({ images, metadata }) {
             isSelectingResult.current = false;
             return;
         }
-        if (searchQuery || viewMode !== 'single') {
+        if (searchQuery || viewMode !== 'single' || riddlesOnly) {
             setCurrentIndex(0); 
         }
-    }, [searchQuery, viewMode]);
+    }, [searchQuery, viewMode, riddlesOnly]);
+
+    const toggleRiddlesOnly = useCallback((goToGalleryOnMobile = false) => {
+        transitionState(() => {
+            setRiddlesOnly(r => !r);
+            setCurrentIndex(0);
+            setIsRiddleRevealed(false);
+            setShowExplanation(false);
+            if (goToGalleryOnMobile && isMobile) {
+                setActiveMobileTab('gallery');
+            }
+        });
+    }, [transitionState, isMobile]);
 
     useEffect(() => {
         const handleResize = () => {
@@ -731,13 +1080,20 @@ export default function PublicGallery({ images, metadata }) {
 
     useEffect(() => {
         const handleKeyDown = (e) => {
-            if (isSearchOpen) return;
+            if (isSearchOpen || isPrintDialogOpen) return;
             if (e.key === 'ArrowLeft') nextImage();
             if (e.key === 'ArrowRight') prevImage();
+            if (e.code === 'Space' && viewMode === 'single' && hasNoText) {
+                const tag = e.target?.tagName;
+                if (tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'BUTTON' && tag !== 'A') {
+                    e.preventDefault();
+                    setIsRiddleRevealed(r => !r);
+                }
+            }
         };
         window.addEventListener('keydown', handleKeyDown);
         return () => window.removeEventListener('keydown', handleKeyDown);
-    }, [currentIndex, displayImages.length, isSearchOpen]);
+    }, [currentIndex, displayImages.length, isSearchOpen, isPrintDialogOpen, viewMode, hasNoText]);
 
     useEffect(() => {
         const handleClickOutside = () => setIsSortOpen(false);
@@ -757,12 +1113,12 @@ export default function PublicGallery({ images, metadata }) {
 
     return (
         <div
-            className={`h-[100dvh] lg:h-screen lg:overflow-hidden ${theme.bgStyle} text-white font-['Fredoka',sans-serif] flex flex-col items-center ${isMobile ? 'justify-center px-4 py-4' : 'lg:py-6'} relative ${theme.className} overflow-hidden`}
+            className={`h-[100dvh] lg:h-screen lg:overflow-hidden ${theme.bgStyle} ${theme.pageTextCls} font-['Fredoka',sans-serif] flex flex-col items-center ${isMobile ? 'justify-center px-4 pt-4 pb-12' : 'lg:pt-5 lg:pb-12'} relative ${theme.className} overflow-hidden`}
             style={{ letterSpacing: '0.01em' }}
         >
             {/* ── Main Layout Container ── */}
             <div 
-                className={`relative w-full max-w-[1400px] px-0 lg:px-4 mx-auto flex flex-col lg:flex-row gap-8 lg:gap-12 ${isMobile ? 'items-center justify-center' : 'items-stretch justify-center'} flex-1 min-h-0`}
+                className={`relative w-full max-w-[1460px] px-0 lg:px-6 mx-auto flex flex-col lg:flex-row gap-6 lg:gap-10 xl:gap-12 ${isMobile ? 'items-center justify-center' : 'items-stretch justify-center'} flex-1 min-h-0`}
                 onTouchStart={isMobile ? onGlobalTouchStart : undefined}
                 onTouchMove={isMobile ? onGlobalTouchMove : undefined}
                 onTouchEnd={isMobile ? onGlobalTouchEnd : undefined}
@@ -778,6 +1134,25 @@ export default function PublicGallery({ images, metadata }) {
                                 {activeMobileTab === 'info' ? 'לגלריה' : 'לדף הראשי'}
                             </button>
                         </div>
+
+                        {/* Mobile Floating Riddles Quick Toggle - Only in Gallery View */}
+                        {activeMobileTab === 'gallery' && riddlesCount > 0 && (
+                            <div className="fixed top-6 left-1/2 -translate-x-1/2 z-[60] pointer-events-none">
+                                <button
+                                    type="button"
+                                    aria-pressed={riddlesOnly}
+                                    onClick={(e) => { e.stopPropagation(); toggleRiddlesOnly(false); }}
+                                    className={`px-3.5 py-2 rounded-full backdrop-blur-md border shadow-2xl transition-all hover:scale-105 active:scale-95 flex items-center gap-1.5 text-xs font-bold pointer-events-auto whitespace-nowrap ${
+                                        riddlesOnly
+                                            ? 'bg-gradient-to-r from-amber-400 to-orange-500 text-slate-950 border-amber-200/80'
+                                            : 'bg-slate-900/80 text-amber-200 border-amber-400/40'
+                                    }`}
+                                >
+                                    <Puzzle size={14} />
+                                    <span>{riddlesOnly ? `חידות (${riddlesCount}) ✕` : 'מצב חידות'}</span>
+                                </button>
+                            </div>
+                        )}
                         
                         {/* Mobile Floating Sort Toggle - Only in Gallery View */}
                         {activeMobileTab === 'gallery' && (
@@ -814,7 +1189,7 @@ export default function PublicGallery({ images, metadata }) {
                 )}
 
                 {/* ── Left/Main: Search + Image Frame ── */}
-                <div className={`${!isMobile && viewMode === 'single' ? 'w-fit flex-none' : 'w-full flex-1'} flex-col items-center relative shrink-0 mx-auto min-h-0 ${isMobile && activeMobileTab === 'info' ? 'hidden' : 'flex'}`}>
+                <div className={`${!isMobile && viewMode === 'single' ? 'w-fit flex-none' : 'w-full flex-1'} flex-col items-center relative shrink-0 mx-auto lg:mx-0 min-h-0 ${isMobile && activeMobileTab === 'info' ? 'hidden' : 'flex'}`}>
                     {displayImages.length === 0 ? (
                         <div className="text-center bg-white/10 backdrop-blur-lg p-12 rounded-3xl border border-white/20">
                             <span className="text-6xl mb-4 block">😢</span>
@@ -824,96 +1199,160 @@ export default function PublicGallery({ images, metadata }) {
                     ) : (
                         <div className="w-full relative flex-1 flex flex-col min-h-0">
                             <div
-                                className={`relative ${!isMobile ? 'aspect-square h-full w-auto flex-none' : 'w-full flex-1'} max-w-full max-h-full p-[3px] sm:p-1.5 md:p-[10px] rounded-[2rem] sm:rounded-[2.5rem] shadow-[0_20px_60px_rgba(0,0,0,0.55)] flex flex-col min-h-0 ${isMobile ? 'mt-0' : 'mt-0 lg:mt-0'} bg-gradient-to-br ${theme.frameGrad} mx-auto`}
-                                style={{ willChange: 'transform', ...(!isMobile && sidebarH ? { width: `${sidebarH}px`, maxWidth: 'calc(100vw - 460px)' } : {}) }}
+                                className={`relative ${!isMobile ? 'h-full w-auto flex-none' : 'w-full flex-1'} max-w-full max-h-full p-[3px] sm:p-1.5 md:p-[8px] rounded-[2rem] sm:rounded-[2.5rem] shadow-[0_20px_60px_rgba(0,0,0,0.55)] flex flex-col min-h-0 bg-gradient-to-br ${theme.frameGrad} mx-auto`}
+                                style={{
+                                    willChange: 'transform',
+                                    ...(!isMobile && sidebarH
+                                        ? {
+                                              width: `${sidebarH}px`,
+                                              maxWidth: viewMode === 'single' ? 'calc(100vw - 440px)' : '100%',
+                                          }
+                                        : {}),
+                                }}
                             >
-                                {/* Nav Arrows - Desktop (RTL Aligned: Next is Left, Previous is Right) */}
+                                {/* Nav Arrow - Next (Left side in RTL, centered ON neon border) */}
                                 <button
+                                    type="button"
                                     onClick={(e) => { e.stopPropagation(); nextImage(); }}
-                                    style={{ left: '5px' }}
+                                    style={{ left: '4px', WebkitTapHighlightColor: 'transparent' }}
                                     aria-label="התמונה הבאה"
                                     title="התמונה הבאה"
-                                    className={`hidden lg:flex absolute top-1/2 -translate-y-1/2 -translate-x-1/2 z-50 w-12 h-12 md:w-14 md:h-14 rounded-full bg-gradient-to-br ${theme.frameGrad} items-center justify-center shadow-lg transition-all hover:scale-110 ${currentIndex + getGridSize() >= displayImages.length ? 'opacity-0 pointer-events-none' : ''}`}
+                                    className={`nav-arrow-btn group hidden lg:flex absolute top-1/2 -translate-y-1/2 -translate-x-1/2 z-50 w-12 h-12 rounded-full bg-gradient-to-br ${theme.frameGrad} items-center justify-center shadow-[0_8px_24px_rgba(0,0,0,0.55)] hover:scale-110 active:scale-95 ${currentIndex + getGridSize() >= displayImages.length ? 'opacity-0 pointer-events-none' : ''}`}
                                 >
-                                    <div className={`w-9 h-9 md:w-10 md:h-10 rounded-full ${theme.innerBg} flex items-center justify-center`}>
-                                        <ChevronLeft className={`w-5 h-5 md:w-6 md:h-6 ${theme.textClass}`} />
+                                    <div className={`w-9 h-9 rounded-full ${theme.innerBg} flex items-center justify-center`}>
+                                        <ChevronLeft className={`w-5 h-5 ${theme.textClass} transition-transform duration-200 group-hover:-translate-x-0.5`} />
                                     </div>
                                 </button>
+                                {/* Nav Arrow - Previous (Right side in RTL, centered ON neon border) */}
                                 <button
+                                    type="button"
                                     onClick={(e) => { e.stopPropagation(); prevImage(); }}
-                                    style={{ right: '5px' }}
+                                    style={{ right: '4px', WebkitTapHighlightColor: 'transparent' }}
                                     aria-label="התמונה הקודמת"
                                     title="התמונה הקודמת"
-                                    className={`hidden lg:flex absolute top-1/2 -translate-y-1/2 translate-x-1/2 z-50 w-12 h-12 md:w-14 md:h-14 rounded-full bg-gradient-to-br ${theme.frameGrad} items-center justify-center shadow-lg transition-all hover:scale-110 ${currentIndex === 0 ? 'opacity-0 pointer-events-none' : ''}`}
+                                    className={`nav-arrow-btn group hidden lg:flex absolute top-1/2 -translate-y-1/2 translate-x-1/2 z-50 w-12 h-12 rounded-full bg-gradient-to-br ${theme.frameGrad} items-center justify-center shadow-[0_8px_24px_rgba(0,0,0,0.55)] hover:scale-110 active:scale-95 ${currentIndex === 0 ? 'opacity-0 pointer-events-none' : ''}`}
                                 >
-                                    <div className={`w-9 h-9 md:w-10 md:h-10 rounded-full ${theme.innerBg} flex items-center justify-center`}>
-                                        <ChevronRight className={`w-5 h-5 md:w-6 md:h-6 ${theme.textClass}`} />
+                                    <div className={`w-9 h-9 rounded-full ${theme.innerBg} flex items-center justify-center`}>
+                                        <ChevronRight className={`w-5 h-5 ${theme.textClass} transition-transform duration-200 group-hover:translate-x-0.5`} />
                                     </div>
                                 </button>
 
-                                <div className={`relative ${theme.innerBg} rounded-[1.8rem] sm:rounded-[2.2rem] flex flex-col ${!isMobile ? 'w-full h-full' : 'flex-1 w-full'} min-h-0 mx-auto`}>
+                                <div className={`relative ${theme.innerBg} rounded-[1.8rem] sm:rounded-[2.2rem] overflow-hidden flex flex-col ${!isMobile ? 'w-full h-full' : 'flex-1 w-full'} min-h-0 mx-auto`}>
                                         {!isMobile && viewMode === 'single' && (
-                                            <div className="px-3 sm:px-6 py-4 flex items-center justify-between gap-3 relative flex-shrink-0 z-20 w-full min-h-[5rem] overflow-hidden">
+                                            <div className="px-3 sm:px-5 py-1.5 flex items-center justify-between gap-2.5 relative flex-shrink-0 z-20 w-full h-[58px] overflow-hidden">
                                                 <div className={`absolute bottom-0 left-0 w-full h-[2px] bg-gradient-to-r ${theme.frameGrad} opacity-60`} />
-                                                {/* Right: Search button */}
-                                                <div className="relative z-10 flex-shrink-0 flex items-center justify-start w-24 sm:w-28">
+                                                {/* Right: Fixed-width slot with Search + Fixed-position Caption button */}
+                                                <div className="relative z-10 w-[132px] shrink-0 flex items-center justify-start gap-2">
                                                     <button
+                                                        type="button"
                                                         onClick={() => setIsSearchOpen(true)}
                                                         data-tour="search"
-                                                        className={`w-10 h-10 lg:w-11 lg:h-11 rounded-full backdrop-blur-md flex items-center justify-center ${theme.headerBtnSearchCls} animate-in fade-in duration-300 ml-auto`}
+                                                        aria-label="פתח חיפוש"
+                                                        className={`w-9 h-9 rounded-full backdrop-blur-md border flex items-center justify-center shrink-0 ${theme.headerBtnSearchCls} animate-in fade-in duration-300`}
                                                         title="חיפוש"
                                                     >
-                                                        <Search size={20} />
+                                                        <Search size={17} />
                                                     </button>
+                                                    {hasNoText && (
+                                                        <CaptionToggleButton
+                                                            isRiddleRevealed={isRiddleRevealed}
+                                                            onToggle={() => setIsRiddleRevealed(r => !r)}
+                                                        />
+                                                    )}
                                                 </div>
 
-                                                {/* Center: Title absolutely centered within the bar (only single mode) */}
-                                                <div className="flex-1 w-full flex items-center justify-center px-1 overflow-hidden">
-                                                    <h2
-                                                        className={`text-[clamp(1.3rem,4vw,2.5rem)] font-['Varela_Round',sans-serif] text-transparent bg-clip-text bg-gradient-to-r ${theme.titleGrad} text-center tracking-wide leading-tight transition-opacity duration-300 break-words line-clamp-2`}
-                                                        style={{ filter: 'drop-shadow(0 2px 8px rgba(34,211,238,0.25))' }}
-                                                    >
-                                                        {fileMetadata?.title || ''}
-                                                    </h2>
+                                                {/* Center: Pure Centered Title (never shifts the Caption button) */}
+                                                <div className="flex-1 min-w-0 flex items-center justify-center px-2 overflow-hidden">
+                                                    {hasNoText && !isRiddleRevealed ? (
+                                                        <h2
+                                                            className={`inline-flex items-center gap-1.5 px-3.5 py-0.5 rounded-full border max-w-full ${
+                                                                theme.isLight
+                                                                    ? 'bg-amber-100/90 border-amber-400/60 shadow-sm'
+                                                                    : 'bg-amber-400/12 border-amber-400/35 shadow-[0_0_16px_rgba(251,191,36,0.18)]'
+                                                            }`}
+                                                            title="חידת כפלשון — נחשו לפני החשיפה!"
+                                                        >
+                                                            <span className="text-base sm:text-lg leading-none shrink-0">🧩</span>
+                                                            <span className={`text-base sm:text-lg lg:text-[1.28rem] font-['Secular_One',sans-serif] tracking-wide leading-tight truncate text-transparent bg-clip-text bg-gradient-to-r ${
+                                                                theme.isLight
+                                                                    ? 'from-amber-700 via-orange-600 to-rose-600'
+                                                                    : 'from-amber-300 via-orange-400 to-rose-400'
+                                                            }`}>
+                                                                מה כפל הלשון?
+                                                            </span>
+                                                        </h2>
+                                                    ) : (
+                                                        <h2
+                                                            className={`text-lg sm:text-xl lg:text-[1.45rem] font-['Varela_Round',sans-serif] text-transparent bg-clip-text bg-gradient-to-r ${theme.titleGrad} text-center tracking-wide leading-tight truncate`}
+                                                            style={{ filter: theme.isLight ? 'none' : 'drop-shadow(0 2px 8px rgba(34,211,238,0.25))' }}
+                                                            title={fileMetadata?.title || ''}
+                                                        >
+                                                            {fileMetadata?.title || ''}
+                                                        </h2>
+                                                    )}
                                                 </div>
 
-                                                {/* Left: Explain button overlay trigger (only single mode) */}
-                                                <div className="relative z-50 w-24 sm:w-28 flex items-center justify-start flex-shrink-0">
+                                                {/* Left: Symmetric fixed-width slot for Explain button */}
+                                                <div className="relative z-50 w-[132px] flex items-center justify-end shrink-0">
                                                     {fileMetadata?.explanation ? (
                                                         <button
+                                                            type="button"
                                                             onClick={() => setShowExplanation(!showExplanation)}
-                                                            className={`flex items-center gap-1.5 p-1.5 sm:p-2 px-3 sm:px-4 rounded-full backdrop-blur-md transition-all border border-cyan-500/30 hover:border-cyan-400 bg-slate-900/60 hover:bg-slate-800/80 text-cyan-50 shadow-[0_4px_12px_rgba(0,0,0,0.5)] whitespace-nowrap text-xs sm:text-sm font-bold animate-in fade-in duration-300`}
+                                                            className={`flex items-center gap-1.5 py-1.5 px-3 rounded-full backdrop-blur-md transition-all border whitespace-nowrap text-xs sm:text-sm font-bold animate-in fade-in duration-300 ${theme.explainTriggerCls}`}
                                                         >
-                                                            <div className="flex flex-col items-end leading-snug text-right pointer-events-none">
-                                                                <span>להסבר</span>
-                                                                <span className="text-cyan-200">לחץ כאן</span>
-                                                            </div>
-                                                            <ChevronLeft size={18} sm={{ size: 22 }} strokeWidth={2.5} className={`transition-transform duration-300 shrink-0 text-cyan-400 ${showExplanation ? '-rotate-90' : 'rotate-0'}`} />
+                                                            <span>💡 הסבר</span>
+                                                            <ChevronLeft size={16} strokeWidth={2.5} className={`transition-transform duration-300 shrink-0 ${theme.textClass} ${showExplanation ? '-rotate-90' : 'rotate-0'}`} />
                                                         </button>
-                                                    ) : <div className="invisible w-full h-10"></div>}
+                                                    ) : <div className="invisible w-9 h-9"></div>}
                                                 </div>
                                             </div>
                                         )}
 
                                         <div className={`relative flex-1 flex flex-col justify-center items-center h-full ${!isMobile && viewMode === 'single' ? 'w-auto' : 'w-full'} min-h-0`}>
-                                            {/* Mobile: Consolidated Header Row (Search | Title | Explanation) */}
+                                            {/* Mobile: Consolidated Header Row (Search + Fixed Caption | Title | Explanation) */}
                                             {isMobile && viewMode === 'single' && (
                                                 <div className="relative w-full flex items-center justify-between gap-2 px-4 mb-4 mt-14 shrink-0">
-                                                    {/* Right: Search (Starts from right in RTL) */}
-                                                    <button
-                                                        onClick={() => setIsSearchOpen(true)}
-                                                        className={`w-9 h-9 min-w-[36px] rounded-full backdrop-blur-md flex items-center justify-center ${theme.headerBtnSearchCls} border border-white/10 shrink-0`}
-                                                        title="חיפוש"
-                                                    >
-                                                        <Search size={16} />
-                                                    </button>
+                                                    {/* Right: Search + Fixed-position Caption */}
+                                                    <div className="flex items-center gap-1.5 shrink-0">
+                                                        <button
+                                                            onClick={() => setIsSearchOpen(true)}
+                                                            className={`w-9 h-9 min-w-[36px] rounded-full backdrop-blur-md flex items-center justify-center ${theme.headerBtnSearchCls} border border-white/10 shrink-0`}
+                                                            title="חיפוש"
+                                                        >
+                                                            <Search size={16} />
+                                                        </button>
+                                                        {hasNoText && (
+                                                            <CaptionToggleButton
+                                                                compact
+                                                                isRiddleRevealed={isRiddleRevealed}
+                                                                onToggle={() => setIsRiddleRevealed(r => !r)}
+                                                            />
+                                                        )}
+                                                    </div>
 
-                                                    {/* Middle: Centered Title - Absolutely centered relative to the screen */}
-                                                    <div className="absolute left-1/2 -translate-x-1/2 w-[55%] pointer-events-none z-10">
-                                                        {fileMetadata && fileMetadata.title && (
-                                                            <h2 className={`text-xl font-['Varela_Round',sans-serif] font-bold text-center dir-rtl text-transparent bg-clip-text bg-gradient-to-r ${theme.titleGrad} drop-shadow-md tracking-wide truncate`}>
-                                                                {fileMetadata.title}
-                                                            </h2>
+                                                    {/* Middle: Centered Title */}
+                                                    <div className="flex-1 min-w-0 flex items-center justify-center px-1 z-10">
+                                                        {fileMetadata && (fileMetadata.title || hasNoText) && (
+                                                            hasNoText && !isRiddleRevealed ? (
+                                                                <h2 className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full border max-w-full ${
+                                                                    theme.isLight
+                                                                        ? 'bg-amber-100/90 border-amber-400/60 shadow-sm'
+                                                                        : 'bg-amber-400/12 border-amber-400/35'
+                                                                }`}>
+                                                                    <span className="text-sm leading-none shrink-0">🧩</span>
+                                                                    <span className={`text-sm sm:text-base font-['Secular_One',sans-serif] tracking-wide truncate text-transparent bg-clip-text bg-gradient-to-r ${
+                                                                        theme.isLight
+                                                                            ? 'from-amber-700 via-orange-600 to-rose-600'
+                                                                            : 'from-amber-300 via-orange-400 to-rose-400'
+                                                                    }`}>
+                                                                        מה כפל הלשון?
+                                                                    </span>
+                                                                </h2>
+                                                            ) : (
+                                                                <h2 className={`text-lg sm:text-xl font-['Varela_Round',sans-serif] font-bold text-center dir-rtl text-transparent bg-clip-text bg-gradient-to-r ${theme.titleGrad} drop-shadow-md tracking-wide truncate`}>
+                                                                    {fileMetadata.title}
+                                                                </h2>
+                                                            )
                                                         )}
                                                     </div>
 
@@ -922,7 +1361,7 @@ export default function PublicGallery({ images, metadata }) {
                                                         {fileMetadata && fileMetadata.explanation ? (
                                                             <button 
                                                                 onClick={() => setShowExplanation(p => !p)} 
-                                                                className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-900/60 border border-cyan-500/30 text-cyan-50 text-xs font-bold shadow-lg transition-transform active:scale-95 shrink-0"
+                                                                className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full border text-xs font-bold shadow-lg transition-transform active:scale-95 shrink-0 ${theme.explainTriggerCls}`}
                                                             >
                                                                 <span>הסבר</span>
                                                                 <Info className={`w-3.5 h-3.5 transition-transform ${showExplanation ? '-rotate-90' : 'rotate-0'}`} />
@@ -936,20 +1375,53 @@ export default function PublicGallery({ images, metadata }) {
                                             <div className="relative w-full flex-1 flex flex-col min-h-0" onTouchStart={onTouchStart} onTouchMove={onTouchMove} onTouchEnd={onTouchEnd} data-tour="single-image">
                                                 <div 
                                                     ref={galleryRef}
-                                                    className={`relative flex-1 flex flex-col items-center justify-center bg-white/5 backdrop-blur-[2px] w-full h-full ${viewMode === 'single' ? 'aspect-square' : ''} max-h-full max-w-full overflow-hidden cursor-zoom-in min-h-0 mx-auto animate-pulse-slow`} 
-                                                    onClick={() => viewMode === 'single' ? openFullscreen() : null}
+                                                    className={`gallery-artwork-stage relative flex-1 flex flex-col items-center justify-center ${theme.isLight ? 'bg-slate-100/50' : 'bg-white/5'} backdrop-blur-[2px] w-full h-full max-h-full max-w-full overflow-hidden ${viewMode === 'single' ? `lg:px-8 ${hasNoText ? 'cursor-pointer' : 'cursor-zoom-in'}` : ''} min-h-0 mx-auto`} 
+                                                    title={viewMode === 'single' ? (hasNoText ? (isRiddleRevealed ? 'לחצו על התמונה כדי להסתיר את הכיתוב' : 'לחצו על התמונה כדי לגלות את הכיתוב') : 'לחץ להגדלה במסך מלא') : undefined}
+                                                    onClick={() => {
+                                                        if (viewMode !== 'single') return;
+                                                        if (hasNoText) setIsRiddleRevealed(r => !r);
+                                                        else openFullscreen();
+                                                    }}
                                                 >
-                                                    <div className={`absolute inset-0 bg-gradient-to-t ${theme.glowClass} to-transparent opacity-50 mix-blend-screen pointer-events-none`} />
+                                                    <div className={`absolute inset-0 bg-gradient-to-t ${theme.glowClass} to-transparent opacity-50 ${theme.isLight ? '' : 'mix-blend-screen'} pointer-events-none`} />
                                                     {viewMode === 'single' ? (
-                                                        <img 
-                                                            key={currentFile} 
-                                                            src={`./images/${encodeURIComponent(currentFile.replace(/\.(jpg|jpeg|png)$/i, '.webp'))}?v=${fileMetadata?.dateMillis || ''}`} 
-                                                            alt={fileMetadata?.title || 'תמונה ראשית'} 
-                                                            fetchpriority="high"
-                                                            decoding="async"
-                                                            className="w-full h-full object-contain filter drop-shadow-2xl relative z-10 animate-in zoom-in-95 duration-500" 
-                                                            onError={(ev) => { ev.currentTarget.src = `./images/${encodeURIComponent(currentFile)}`; }}
-                                                        />
+                                                        hasNoText ? (
+                                                            <div
+                                                                key={currentFile}
+                                                                className={`relative w-full h-full z-10 ${!supportsViewTransition ? (navDirection === 'forward' ? 'gallery-fallback-forward' : 'gallery-fallback-backward') : ''}`}
+                                                            >
+                                                                <img
+                                                                    src={getImageSrc(currentFile, fileMetadata, false)}
+                                                                    alt="חידת כפלשון"
+                                                                    fetchpriority="high"
+                                                                    decoding="sync"
+                                                                    className="absolute inset-0 m-auto w-full h-full object-contain filter drop-shadow-2xl opacity-100"
+                                                                    onError={(ev) => { ev.currentTarget.src = `./images/${encodeURIComponent(currentFile)}`; }}
+                                                                />
+                                                                <img
+                                                                    ref={withTextImgRef}
+                                                                    src={withTextSrc}
+                                                                    alt={fileMetadata?.title || 'תמונה עם כיתוב'}
+                                                                    loading="eager"
+                                                                    decoding="sync"
+                                                                    onLoad={() => setIsWithTextLoaded(true)}
+                                                                    className={`absolute inset-0 m-auto w-full h-full object-contain filter drop-shadow-2xl transition-opacity duration-500 ease-in-out ${
+                                                                        isRiddleRevealed && isWithTextLoaded ? 'opacity-100' : 'opacity-0 pointer-events-none'
+                                                                    }`}
+                                                                    onError={(ev) => { ev.currentTarget.src = `./images/${encodeURIComponent(currentFile)}`; }}
+                                                                />
+                                                            </div>
+                                                        ) : (
+                                                            <img 
+                                                                key={currentFile} 
+                                                                src={getImageSrc(currentFile, fileMetadata, false)} 
+                                                                alt={fileMetadata?.title || 'תמונה ראשית'} 
+                                                                fetchpriority="high"
+                                                                decoding="async"
+                                                                className={`w-full h-full object-contain filter drop-shadow-2xl relative z-10 ${!supportsViewTransition ? (navDirection === 'forward' ? 'gallery-fallback-forward' : 'gallery-fallback-backward') : ''}`} 
+                                                                onError={(ev) => { ev.currentTarget.src = `./images/${encodeURIComponent(currentFile)}`; }}
+                                                            />
+                                                        )
                                                     ) : (
                                                         <div className={`grid gap-2 sm:gap-4 p-2 w-full h-full relative z-10 items-center justify-items-center ${
                                                             viewMode === 'grid-3x4' 
@@ -958,16 +1430,24 @@ export default function PublicGallery({ images, metadata }) {
                                                         }`}>
                                                             {displayImages.slice(currentIndex, currentIndex + getGridSize()).map((file, idx) => {
                                                                 const webpFile = file.replace(/\.(jpg|jpeg|png)$/i, '.webp');
+                                                                const itemMeta = metadata[file];
+                                                                const itemHasNoText = Boolean(itemMeta?.noTextUrl);
+                                                                const thumbSrc = itemHasNoText
+                                                                    ? getImageSrc(file, itemMeta, false)
+                                                                    : `./thumbnails/${encodeURIComponent(webpFile)}?v=${itemMeta?.dateMillis || ''}`;
                                                                 return (
-                                                                    <div key={file} className="relative aspect-square w-full h-full flex items-center justify-center cursor-zoom-in group" onClick={(e) => { e.stopPropagation(); setCurrentIndex(currentIndex + idx); setViewMode('single'); openFullscreen(); }}>
+                                                                    <div key={file} className="relative aspect-square w-full h-full flex items-center justify-center cursor-zoom-in group" onClick={(e) => { e.stopPropagation(); setCurrentIndex(currentIndex + idx); setViewMode('single'); }}>
                                                                         <img 
-                                                                            src={`./thumbnails/${encodeURIComponent(webpFile)}?v=${metadata[file]?.dateMillis || ''}`} 
-                                                                            alt={metadata[file]?.title || ''}
+                                                                            src={thumbSrc} 
+                                                                            alt={itemHasNoText ? 'חידה' : (itemMeta?.title || '')}
                                                                             loading="lazy"
                                                                             decoding="async"
                                                                             className="w-full h-full object-contain filter drop-shadow-md rounded-xl transition-transform group-hover:scale-105" 
                                                                             onError={(ev) => { ev.currentTarget.src = `./images/${encodeURIComponent(webpFile)}`; }}
                                                                         />
+                                                                        {itemHasNoText && (
+                                                                            <span className="absolute top-1.5 right-1.5 z-20 px-1.5 py-0.5 rounded-full bg-black/70 text-[10px] font-bold text-white border border-white/20">🧩</span>
+                                                                        )}
                                                                     </div>
                                                                 );
                                                             })}
@@ -1006,58 +1486,127 @@ export default function PublicGallery({ images, metadata }) {
                                             </div>
                                         </div>
 
-                                        {/* Tag Footer - Strictly Fixed Height to Prevent Layout Shift */}
-                                        <div className={`bg-black/50 backdrop-blur-md border-t border-white/10 p-3 sm:p-4 rounded-b-[1.8rem] sm:rounded-b-[2.2rem] flex flex-col sm:flex-row items-center justify-center sm:justify-between gap-4 relative z-30 shrink-0 flex-none ${viewMode === 'single' ? 'h-[110px] lg:h-[90px]' : ''}`}>
-                                            <div className="flex flex-wrap gap-2 items-center justify-center flex-1">
-                                                <span className="text-white/60 text-sm font-bold">תגיות:</span>
+                                        {/* Tag Footer - Strictly Uniform Height with Native Popover Overflow */}
+                                        <div className={`backdrop-blur-md border-t px-3 sm:px-4 h-[52px] rounded-b-[1.8rem] sm:rounded-b-[2.2rem] flex items-center justify-between gap-2.5 relative z-30 shrink-0 flex-none ${theme.footerBgCls}`}>
+                                            <div className="flex items-center gap-1.5 flex-1 min-w-0">
                                                 {(() => {
                                                     const rawTags = fileMetadata?.tags || fileMetadata?.topic || '';
                                                     const tagsList = Array.isArray(rawTags) ? rawTags : rawTags.split(',').map(t => t.trim()).filter(Boolean);
-                                                    if (tagsList.length === 0 || viewMode !== 'single') return <span className="text-white/30 text-sm italic">אין תגיות</span>;
-                                                    // Advanced Tag Compression to prevent layout shifts
-                                                    const finalTags = isMobile ? tagsList.slice(0, 5) : tagsList;
-                                                    const tagsCount = finalTags.length;
-                                                    // Advanced Tag Compression to prevent layout shifts
-                                                    const tagSizeClass = !isMobile 
-                                                        ? (tagsCount > 15 ? 'text-[9px] px-1.5 py-0.5' : (tagsCount > 10 ? 'text-[10px] px-2 py-0.5' : (tagsCount > 6 ? 'text-xs px-2.5 py-1' : 'text-sm px-3 py-1'))) 
-                                                        : 'text-sm px-3 py-1';
-                                                    
-                                                    return finalTags.map(tag => (
-                                                        <button
-                                                            key={tag}
-                                                            onClick={(e) => { e.stopPropagation(); setSearchQuery(searchQuery === tag ? '' : tag); }}
-                                                            className={`rounded-full text-white font-bold transition-all hover:scale-105 shadow-sm z-40 relative border shrink-0 ${tagSizeClass} ${
-                                                                searchQuery === tag 
-                                                                    ? 'bg-emerald-500/80 hover:bg-emerald-400 border-emerald-400 drop-shadow-[0_0_10px_rgba(16,185,129,0.5)]' 
-                                                                    : 'bg-white/10 hover:bg-white/20 border-white/10 font-medium'
-                                                            }`}
-                                                            title={searchQuery === tag ? "נקה סינון זה" : "לחץ כדי להציג את כל התמונות עם תג זה"}
-                                                        >
-                                                            {tag}
-                                                        </button>
-                                                    ));
+                                                    if (tagsList.length === 0 || viewMode !== 'single') {
+                                                        return (
+                                                            <div className="flex flex-nowrap gap-1.5 items-center justify-start min-w-0 overflow-hidden">
+                                                                <span className={`text-xs font-bold shrink-0 ${theme.isLight ? 'text-slate-500' : 'text-white/60'}`}>תגיות:</span>
+                                                                <span className={`text-xs italic ${theme.isLight ? 'text-slate-400' : 'text-white/30'}`}>אין תגיות</span>
+                                                            </div>
+                                                        );
+                                                    }
+                                                    const inlineCap = isMobile ? 2 : (sidebarH < 780 ? 2 : 3);
+                                                    const visibleTags = tagsList.slice(0, inlineCap);
+                                                    const hiddenCount = tagsList.length - visibleTags.length;
+
+                                                    return (
+                                                        <>
+                                                            <div className="flex flex-nowrap gap-1.5 items-center justify-start min-w-0 overflow-hidden">
+                                                                <span className={`text-xs font-bold shrink-0 ${theme.isLight ? 'text-slate-500' : 'text-white/60'}`}>תגיות:</span>
+                                                                {visibleTags.map(tag => (
+                                                                    <button
+                                                                        key={tag}
+                                                                        type="button"
+                                                                        onClick={(e) => { e.stopPropagation(); setSearchQuery(searchQuery === tag ? '' : tag); }}
+                                                                        style={{ WebkitTapHighlightColor: 'transparent' }}
+                                                                        className={`rounded-full text-xs px-2.5 py-0.5 transition-all shadow-sm z-40 relative border shrink-0 whitespace-nowrap truncate max-w-[125px] ${
+                                                                            searchQuery === tag
+                                                                                ? 'bg-emerald-500/90 hover:bg-emerald-400 border-emerald-400 text-white font-bold drop-shadow-[0_0_10px_rgba(16,185,129,0.5)]'
+                                                                                : `${theme.tagPillCls} font-medium`
+                                                                        }`}
+                                                                        title={searchQuery === tag ? "נקה סינון זה" : tag}
+                                                                    >
+                                                                        {tag}
+                                                                    </button>
+                                                                ))}
+                                                            </div>
+                                                            {hiddenCount > 0 && (
+                                                                <>
+                                                                    <button
+                                                                        type="button"
+                                                                        popoverTarget={tagsPopoverId}
+                                                                        onClick={(e) => e.stopPropagation()}
+                                                                        style={{ WebkitTapHighlightColor: 'transparent' }}
+                                                                        aria-label={`הצג עוד ${hiddenCount} תגיות`}
+                                                                        title={`כל ${tagsList.length} התגיות`}
+                                                                        className={`rounded-full text-xs px-2.5 py-0.5 border font-bold shrink-0 whitespace-nowrap transition-colors ${theme.tagMoreBtnCls}`}
+                                                                    >
+                                                                        +{hiddenCount}
+                                                                    </button>
+                                                                    <div
+                                                                        id={tagsPopoverId}
+                                                                        popover="auto"
+                                                                        dir="rtl"
+                                                                        onClick={(e) => e.stopPropagation()}
+                                                                        className="tags-popover"
+                                                                    >
+                                                                        <div className="text-xs font-bold text-slate-300 mb-2">
+                                                                            כל התגיות ({tagsList.length}):
+                                                                        </div>
+                                                                        <div className="flex flex-wrap gap-1.5">
+                                                                            {tagsList.map(tag => (
+                                                                                <button
+                                                                                    key={tag}
+                                                                                    type="button"
+                                                                                    onClick={() => {
+                                                                                        setSearchQuery(searchQuery === tag ? '' : tag);
+                                                                                        try { document.getElementById(tagsPopoverId)?.hidePopover?.(); } catch { }
+                                                                                    }}
+                                                                                    style={{ WebkitTapHighlightColor: 'transparent' }}
+                                                                                    className={`rounded-full text-white text-xs px-2.5 py-1 transition-colors border whitespace-nowrap ${
+                                                                                        searchQuery === tag
+                                                                                            ? 'bg-emerald-500/80 hover:bg-emerald-400 border-emerald-400 font-bold'
+                                                                                            : 'bg-white/10 hover:bg-white/20 border-white/15 font-medium'
+                                                                                    }`}
+                                                                                >
+                                                                                    {tag}
+                                                                                </button>
+                                                                            ))}
+                                                                        </div>
+                                                                    </div>
+                                                                </>
+                                                            )}
+                                                        </>
+                                                    );
                                                 })()}
                                             </div>
 
-                                            <div className="hidden sm:flex items-center gap-4 shrink-0 bg-white/5 px-2 py-1.5 rounded-xl border border-white/5 z-40 relative">
+                                            <div className={`hidden sm:flex items-center gap-3 shrink-0 px-2 py-1.5 rounded-xl border z-40 relative ${theme.footerControlBgCls}`}>
                                                 {/* View Mode Icons */}
                                                 {/* Search Icon visible in Grid mode */}
                                                 {viewMode !== 'single' && (
                                                     <button
                                                         onClick={() => setIsSearchOpen(true)}
                                                         data-tour="search"
-                                                        className={`p-1.5 bg-white/10 hover:bg-white/20 rounded-lg text-white transition-colors duration-300 mr-2`}
+                                                        className={`p-1.5 rounded-lg transition-colors duration-300 mr-2 ${theme.isLight ? 'bg-slate-200 hover:bg-slate-300 text-slate-800' : 'bg-white/10 hover:bg-white/20 text-white'}`}
                                                         title="חיפוש"
                                                     >
                                                         <Search size={18} />
                                                     </button>
                                                 )}
 
-                                                <div className="flex items-center gap-1 border-l border-white/20 pl-3" data-tour="view-modes">
-                                                    <button onClick={() => setViewMode('single')} className={`p-1 rounded transition-colors ${viewMode === 'single' ? 'bg-white/20 text-white' : 'text-white/50 hover:text-white'}`} title="תמונה אחת">
+                                                <div className={`flex items-center gap-1 border-l pl-3 ${theme.isLight ? 'border-slate-300' : 'border-white/20'}`} data-tour="view-modes">
+                                                    {viewMode === 'single' && (
+                                                        <button
+                                                            type="button"
+                                                            onClick={(e) => { e.stopPropagation(); openFullscreen(); }}
+                                                            aria-label="תצוגה במסך מלא"
+                                                            title="תצוגה במסך מלא"
+                                                            style={{ WebkitTapHighlightColor: 'transparent' }}
+                                                            className={`p-1 rounded transition-colors ml-1 ${theme.isLight ? 'text-slate-600 hover:text-slate-900 hover:bg-slate-200/80' : 'text-white/70 hover:text-white hover:bg-white/15'}`}
+                                                        >
+                                                            <Maximize2 size={17} />
+                                                        </button>
+                                                    )}
+                                                    <button onClick={() => setViewMode('single')} className={`p-1 rounded transition-colors ${viewMode === 'single' ? (theme.isLight ? 'bg-indigo-600 text-white' : 'bg-white/20 text-white') : (theme.isLight ? 'text-slate-500 hover:text-slate-900' : 'text-white/50 hover:text-white')}`} title="תמונה אחת">
                                                         <div className="w-5 h-5 border-[2px] border-current rounded-sm"></div>
                                                     </button>
-                                                    <button onClick={() => setViewMode('grid-2x3')} className={`p-1 rounded transition-colors ${viewMode === 'grid-2x3' ? 'bg-white/20 text-white' : 'text-white/50 hover:text-white'}`} title={`רשת ${galleryAspectRatio < 1.35 ? '2x2' : '2x3'}`}>
+                                                    <button onClick={() => setViewMode('grid-2x3')} className={`p-1 rounded transition-colors ${viewMode === 'grid-2x3' ? (theme.isLight ? 'bg-indigo-600 text-white' : 'bg-white/20 text-white') : (theme.isLight ? 'text-slate-500 hover:text-slate-900' : 'text-white/50 hover:text-white')}`} title={`רשת ${galleryAspectRatio < 1.35 ? '2x2' : '2x3'}`}>
                                                         <div className={`w-5 h-5 grid ${galleryAspectRatio < 1.35 ? 'grid-cols-2 grid-rows-2' : 'grid-cols-3 grid-rows-2'} gap-[2px]`}>
                                                             <div className="bg-current rounded-[1px] aspect-square"></div><div className="bg-current rounded-[1px] aspect-square"></div>
                                                             {galleryAspectRatio >= 1.35 && <div className="bg-current rounded-[1px] aspect-square"></div>}
@@ -1065,7 +1614,7 @@ export default function PublicGallery({ images, metadata }) {
                                                             {galleryAspectRatio >= 1.35 && <div className="bg-current rounded-[1px] aspect-square"></div>}
                                                         </div>
                                                     </button>
-                                                    <button onClick={() => setViewMode('grid-3x4')} className={`p-1 rounded transition-colors ${viewMode === 'grid-3x4' ? 'bg-white/20 text-white' : 'text-white/50 hover:text-white'}`} title={`רשת ${galleryAspectRatio < 1.35 ? '3x3' : '3x4'}`}>
+                                                    <button onClick={() => setViewMode('grid-3x4')} className={`p-1 rounded transition-colors ${viewMode === 'grid-3x4' ? (theme.isLight ? 'bg-indigo-600 text-white' : 'bg-white/20 text-white') : (theme.isLight ? 'text-slate-500 hover:text-slate-900' : 'text-white/50 hover:text-white')}`} title={`רשת ${galleryAspectRatio < 1.35 ? '3x3' : '3x4'}`}>
                                                         <div className={`w-5 h-5 grid ${galleryAspectRatio < 1.35 ? 'grid-cols-3 grid-rows-3' : 'grid-cols-4 grid-rows-3'} gap-[1px]`}>
                                                             <div className="bg-current rounded-[1px] aspect-square"></div><div className="bg-current rounded-[1px] aspect-square"></div><div className="bg-current rounded-[1px] aspect-square"></div>
                                                             {galleryAspectRatio >= 1.35 && <div className="bg-current rounded-[1px] aspect-square"></div>}
@@ -1090,24 +1639,24 @@ export default function PublicGallery({ images, metadata }) {
                                                         setIsSortOpen(!isSortOpen);
                                                     }}
                                                 >
-                                                    <span className="text-white/70 text-sm font-bold pointer-events-none">מיון:</span>
-                                                    <div className="relative flex items-center bg-transparent text-white text-sm font-medium pr-1 pl-6 hover:text-white/80 transition-colors z-10 w-[110px] justify-start whitespace-nowrap">
+                                                    <span className={`text-sm font-bold pointer-events-none ${theme.isLight ? 'text-slate-600' : 'text-white/70'}`}>מיון:</span>
+                                                    <div className={`relative flex items-center bg-transparent text-sm font-medium pr-1 pl-6 transition-colors z-10 w-[110px] justify-start whitespace-nowrap ${theme.isLight ? 'text-slate-900 hover:text-indigo-700' : 'text-white hover:text-white/80'}`}>
                                                         <span>{sortOrder === 'newest' ? 'הכי חדש' : (sortOrder === 'oldest' ? 'הכי ישן' : 'אקראי')}</span>
-                                                        <div className={`absolute left-1 text-white/50 text-[10px] transition-transform ${isSortOpen ? 'rotate-180' : ''}`}>▼</div>
+                                                        <div className={`absolute left-1 text-[10px] transition-transform ${theme.isLight ? 'text-slate-500' : 'text-white/50'} ${isSortOpen ? 'rotate-180' : ''}`}>▼</div>
 
                                                         {/* Upwards Dropdown Menu (Click based) */}
                                                         {isSortOpen && (
-                                                            <div className="absolute bottom-full left-0 mb-2 w-32 bg-slate-800/95 backdrop-blur-md rounded-xl border border-white/10 shadow-[0_5px_20px_rgba(0,0,0,0.5)] animate-in fade-in zoom-in-95 duration-200 z-50 flex flex-col overflow-hidden origin-bottom">
+                                                            <div className={`absolute bottom-full left-0 mb-2 w-32 backdrop-blur-md rounded-xl border shadow-[0_5px_20px_rgba(0,0,0,0.4)] animate-in fade-in zoom-in-95 duration-200 z-50 flex flex-col overflow-hidden origin-bottom ${theme.menuSurfaceCls}`}>
                                                                 <div
-                                                                    className={`px-4 py-2.5 text-sm text-right transition-colors ${sortOrder === 'newest' ? 'text-white font-bold bg-white/10' : 'text-white/70 hover:bg-white/5'}`}
+                                                                    className={`px-4 py-2.5 text-sm text-right transition-colors ${sortOrder === 'newest' ? (theme.isLight ? 'text-indigo-700 font-bold bg-indigo-50' : 'text-white font-bold bg-white/10') : (theme.isLight ? 'text-slate-600 hover:bg-slate-100' : 'text-white/70 hover:bg-white/5')}`}
                                                                     onClick={(e) => { e.stopPropagation(); setSortOrder('newest'); setIsSortOpen(false); }}
                                                                 >הכי חדש</div>
                                                                 <div
-                                                                    className={`px-4 py-2.5 text-sm text-right transition-colors ${sortOrder === 'oldest' ? 'text-white font-bold bg-white/10' : 'text-white/70 hover:bg-white/5'}`}
+                                                                    className={`px-4 py-2.5 text-sm text-right transition-colors ${sortOrder === 'oldest' ? (theme.isLight ? 'text-indigo-700 font-bold bg-indigo-50' : 'text-white font-bold bg-white/10') : (theme.isLight ? 'text-slate-600 hover:bg-slate-100' : 'text-white/70 hover:bg-white/5')}`}
                                                                     onClick={(e) => { e.stopPropagation(); setSortOrder('oldest'); setIsSortOpen(false); }}
                                                                 >הכי ישן</div>
                                                                 <div
-                                                                    className={`px-4 py-2.5 text-sm text-right transition-colors ${sortOrder === 'random' ? 'text-white font-bold bg-white/10' : 'text-white/70 hover:bg-white/5'}`}
+                                                                    className={`px-4 py-2.5 text-sm text-right transition-colors ${sortOrder === 'random' ? (theme.isLight ? 'text-indigo-700 font-bold bg-indigo-50' : 'text-white font-bold bg-white/10') : (theme.isLight ? 'text-slate-600 hover:bg-slate-100' : 'text-white/70 hover:bg-white/5')}`}
                                                                     onClick={(e) => { e.stopPropagation(); setSortOrder('random'); setIsSortOpen(false); }}
                                                                 >אקראי</div>
                                                             </div>
@@ -1123,13 +1672,13 @@ export default function PublicGallery({ images, metadata }) {
                     </div>
 
                 {!isMobile && (
-                    <div ref={sidebarRef} className={`w-full lg:w-[340px] xl:w-[420px] shrink-0 mt-0 lg:mt-0 flex flex-col bg-slate-900/60 backdrop-blur-xl border border-white/10 rounded-[2.5rem] shadow-2xl relative min-h-0 lg:self-stretch`}>
+                    <div ref={sidebarRef} className={`w-full lg:w-[310px] xl:w-[355px] shrink-0 mt-0 lg:mt-0 flex flex-col backdrop-blur-xl border rounded-[2.5rem] relative min-h-0 lg:self-stretch transition-colors duration-300 ${theme.sidebarBgCls}`}>
                         <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent pointer-events-none rounded-[2.5rem]" />
 
                         {/* Desktop Floating Explanation View */}
                         {showExplanation && (
-                            <div className="hidden lg:flex absolute inset-0 z-[100] bg-slate-900/95 backdrop-blur-3xl rounded-[2.5rem] p-6 lg:p-8 border border-white/20 shadow-[0_0_40px_rgba(0,0,0,0.6)] animate-in fade-in zoom-in-95 duration-200 flex flex-col overflow-y-auto">
-                                <button onClick={() => setShowExplanation(false)} className="self-end p-2 bg-white/10 hover:bg-white/20 rounded-full text-white transition-colors mb-4 shrink-0">
+                            <div className={`hidden lg:flex absolute inset-0 z-[100] backdrop-blur-3xl rounded-[2.5rem] p-6 lg:p-8 border shadow-[0_0_40px_rgba(0,0,0,0.4)] animate-in fade-in zoom-in-95 duration-200 flex-col overflow-y-auto ${theme.explainOverlayCls}`}>
+                                <button onClick={() => setShowExplanation(false)} className={`self-end p-2 rounded-full transition-colors mb-4 shrink-0 ${theme.isLight ? 'bg-slate-200 hover:bg-slate-300 text-slate-800' : 'bg-white/10 hover:bg-white/20 text-white'}`}>
                                     <X size={20} />
                                 </button>
                                 <div className="text-center pb-4 flex-1 flex flex-col justify-between">
@@ -1139,68 +1688,146 @@ export default function PublicGallery({ images, metadata }) {
                                             {fileMetadata?.explanation}
                                         </p>
                                     </div>
-                                    <div className="mt-8 pt-4 border-t border-white/10 text-white/40 text-xs sm:text-sm font-medium text-right dir-rtl">
+                                    <div className={`mt-8 pt-4 border-t text-xs sm:text-sm font-medium text-right dir-rtl ${theme.isLight ? 'border-slate-200 text-slate-500' : 'border-white/10 text-white/40'}`}>
                                         * ההסבר נוסח ע"י בינה מלאכותית (AI) ועלול להכיל אי דיוקים.
                                     </div>
                                 </div>
                             </div>
                         )}
 
-                        <div className="flex flex-col items-center justify-between flex-1 w-full lg:overflow-hidden no-scrollbar" style={{ height: '100%', padding: `${sidebarH * 0.032}px ${sidebarH * 0.03}px` }}>
-                            <div className="flex flex-col items-center w-full flex-1">
+                        <div className="flex flex-col items-center justify-between flex-1 w-full lg:overflow-hidden no-scrollbar" style={{ height: '100%', padding: `${sidebarH * 0.024}px ${sidebarH * 0.028}px` }}>
+                            <div className="flex flex-col items-center w-full flex-1 justify-center">
                                 <div className="flex flex-col items-center justify-around w-full flex-1 text-right dir-rtl">
                                     <div className="flex justify-center w-full shrink-0">
-                                        <img src="./logo.webp" alt="כפלשון" className="object-contain drop-shadow-[0_0_32px_rgba(236,72,153,0.7)] transition-transform hover:scale-105" style={{ height: `${sidebarH * 0.23}px`, maxHeight: '160px' }} onError={(e) => { e.target.onerror = null; e.target.src = './logo.png'; }} />
+                                        <img src="./logo.webp" alt="כפלשון" className="object-contain drop-shadow-[0_0_32px_rgba(236,72,153,0.7)] transition-transform hover:scale-105" style={{ height: `${sidebarH * 0.185}px`, maxHeight: '136px' }} onError={(e) => { e.target.onerror = null; e.target.src = './logo.png'; }} />
                                     </div>
-                                    <div className="flex flex-col items-center text-slate-300 w-full shrink-0" style={{ gap: `${sidebarH * 0.008}px` }}>
-                                        <div className="leading-relaxed text-center font-medium" style={{ fontSize: `${sidebarH * 0.024}px` }}>
-                                            ברוכים הבאים ל<strong className="text-white mx-1 drop-shadow-md">'כפלשון'</strong>!
+                                    <div className={`flex flex-col items-center w-full shrink-0 ${theme.sidebarMutedTextCls}`} style={{ gap: `${sidebarH * 0.008}px` }}>
+                                        <div className="leading-relaxed text-center font-medium" style={{ fontSize: `${sidebarH * 0.022}px` }}>
+                                            ברוכים הבאים ל<strong className={`mx-1 drop-shadow-sm ${theme.sidebarStrongTextCls}`}>'כפלשון'</strong>!
                                             <br />
                                             <span>
                                                 <span className="mr-[3px]">{shuffledImages.length}</span> איורים דיגיטליים ויצירות AI הממחישים ביטויים, כפל לשון ומשחקי מילים בעברית – להעלות חיוך ולחגוג את השפה.
                                             </span>
                                             <br />
-                                            <span className="text-purple-400 font-semibold flex items-center justify-center gap-1.5" style={{ marginTop: `${sidebarH * 0.008}px`, fontSize: `${sidebarH * 0.024}px` }}>הכל ביצירת מוחי הקודח... 😊</span>
-                                            <span className="flex items-center justify-center gap-2 text-indigo-300 font-bold" style={{ marginTop: `${sidebarH * 0.008}px`, fontSize: `${sidebarH * 0.024}px` }}>
+                                            <span className={`font-semibold flex items-center justify-center gap-1.5 ${theme.sidebarAccentTextCls}`} style={{ marginTop: `${sidebarH * 0.006}px`, fontSize: `${sidebarH * 0.022}px` }}>הכל ביצירת מוחי הקודח... 😊</span>
+                                            <span className={`flex items-center justify-center gap-2 font-bold ${theme.sidebarNameTextCls}`} style={{ marginTop: `${sidebarH * 0.006}px`, fontSize: `${sidebarH * 0.022}px` }}>
                                                 ספי רייכקינד
-                                                <a href="https://www.linkedin.com/in/sefi-riechkind-679b67136" target="_blank" rel="noreferrer" className="text-[#0077b5] hover:text-white hover:bg-[#0077b5] transition-all hover:scale-110 drop-shadow-md border border-[#0077b5] rounded-lg flex items-center justify-center bg-white/5 shrink-0" style={{ width: `${sidebarH * 0.038}px`, height: `${sidebarH * 0.038}px` }} title="לינקדאין">
-                                                    <Linkedin style={{ width: `${sidebarH * 0.023}px`, height: `${sidebarH * 0.023}px` }} fill="currentColor" strokeWidth={1} className="shrink-0" />
+                                                <a href="https://www.linkedin.com/in/sefi-riechkind-679b67136" target="_blank" rel="noreferrer" className="text-[#0077b5] hover:text-white hover:bg-[#0077b5] transition-all hover:scale-110 drop-shadow-md border border-[#0077b5] rounded-lg flex items-center justify-center bg-white/10 shrink-0" style={{ width: `${sidebarH * 0.036}px`, height: `${sidebarH * 0.036}px` }} title="לינקדאין">
+                                                    <Linkedin style={{ width: `${sidebarH * 0.021}px`, height: `${sidebarH * 0.021}px` }} fill="currentColor" strokeWidth={1} className="shrink-0" />
                                                 </a>
                                             </span>
                                         </div>
-                                        <div className="w-full mt-4 px-2">
-                                            <a href="https://links.payboxapp.com/pKXjNclWz1b" target="_blank" rel="noreferrer" className="flex items-center justify-between w-full rounded-2xl overflow-hidden transition-all hover:scale-[1.03] hover:brightness-110 shadow-[0_6px_24px_rgba(0,174,239,0.5)] border border-[#00d4ff]/30" style={{ background: 'linear-gradient(135deg, #0096CC 0%, #00AEEF 50%, #00C8F0 100%)', boxShadow: '0 6px 24px rgba(0,174,239,0.5), inset 0 1px 0 rgba(255,255,255,0.25)', padding: `${Math.max(10, sidebarH * 0.014)}px ${Math.max(14, sidebarH * 0.02)}px` }}>
-                                                <div className="flex flex-col items-center text-center leading-tight flex-1">
-                                                    <span className="text-white font-bold" style={{ fontSize: `${Math.max(13, sidebarH * 0.02)}px` }}>תנו טיפ בפייבוקס 💙</span>
-                                                    <span className="text-white/80 font-medium" style={{ fontSize: `${Math.max(10, sidebarH * 0.015)}px` }}>האתר חינמי - תמכו בו!</span>
+                                        {/* 2-Column Interactive Tools Grid (Riddles Mode + PDF Booklet) */}
+                                        <div className="grid grid-cols-2 gap-2 w-full mt-2 px-1">
+                                            {riddlesCount > 0 && (
+                                                <button
+                                                    type="button"
+                                                    aria-pressed={riddlesOnly}
+                                                    onClick={() => toggleRiddlesOnly(false)}
+                                                    style={{ WebkitTapHighlightColor: 'transparent' }}
+                                                    className={`group flex flex-col justify-between rounded-2xl p-2.5 text-right transition-all hover:scale-[1.03] active:scale-[0.98] border ${
+                                                        riddlesOnly
+                                                            ? 'bg-gradient-to-br from-amber-400 via-orange-500 to-pink-500 text-slate-950 border-amber-200/80 shadow-[0_6px_22px_rgba(251,191,36,0.4)]'
+                                                            : theme.isLight
+                                                                ? 'bg-gradient-to-br from-fuchsia-100 via-purple-100 to-amber-100 hover:from-fuchsia-200 hover:to-amber-200 text-slate-900 border-amber-400/70 shadow-sm'
+                                                                : 'bg-gradient-to-br from-fuchsia-600/30 via-purple-600/30 to-amber-500/30 hover:from-fuchsia-500/40 hover:to-amber-400/40 text-white border-amber-400/50 shadow-[0_6px_18px_rgba(245,158,11,0.18)]'
+                                                    }`}
+                                                >
+                                                    <div className="flex items-center justify-between w-full gap-1 mb-1">
+                                                        <span className={`w-7 h-7 rounded-xl flex items-center justify-center shrink-0 transition-transform group-hover:rotate-12 ${
+                                                            riddlesOnly
+                                                                ? 'bg-slate-950/15 text-slate-950'
+                                                                : theme.isLight ? 'bg-amber-500/25 text-amber-900' : 'bg-amber-400/20 text-amber-300'
+                                                        }`}>
+                                                            {riddlesOnly ? <Sparkles size={15} /> : <Puzzle size={15} />}
+                                                        </span>
+                                                        <span className={`px-2 py-0.5 rounded-full text-[11px] font-extrabold whitespace-nowrap ${
+                                                            riddlesOnly
+                                                                ? 'bg-slate-950/20 text-slate-950'
+                                                                : theme.isLight ? 'bg-amber-500/20 border border-amber-500/40 text-amber-900' : 'bg-amber-400/25 border border-amber-300/40 text-amber-200'
+                                                        }`}>
+                                                            {riddlesOnly ? 'הצג הכל ✕' : riddlesCount}
+                                                        </span>
+                                                    </div>
+                                                    <div className="leading-tight">
+                                                        <div className="font-bold text-xs truncate">
+                                                            {riddlesOnly ? 'חידות פעיל' : 'מצב חידות'}
+                                                        </div>
+                                                        <div className={`text-[10px] font-medium truncate ${
+                                                            riddlesOnly ? 'text-slate-900/80' : theme.isLight ? 'text-slate-700' : 'text-amber-100/80'
+                                                        }`}>
+                                                            {riddlesOnly ? `${riddlesCount} תמונות ניחוש` : 'ללא כיתוב'}
+                                                        </div>
+                                                    </div>
+                                                </button>
+                                            )}
+                                            <button
+                                                type="button"
+                                                onClick={() => setIsPrintDialogOpen(true)}
+                                                style={{ WebkitTapHighlightColor: 'transparent' }}
+                                                className={`group flex flex-col justify-between rounded-2xl p-2.5 text-right transition-all hover:scale-[1.03] active:scale-[0.98] border ${
+                                                    riddlesCount === 0 ? 'col-span-2' : ''
+                                                } ${
+                                                    theme.isLight
+                                                        ? 'bg-gradient-to-br from-sky-100 via-indigo-100 to-cyan-100 hover:from-sky-200 hover:to-cyan-200 text-slate-900 border-sky-400/70 shadow-sm'
+                                                        : 'bg-gradient-to-br from-sky-600/30 via-indigo-600/30 to-cyan-500/30 hover:from-sky-500/40 hover:to-cyan-400/40 text-white border-sky-400/45 shadow-[0_6px_18px_rgba(56,189,248,0.18)]'
+                                                }`}
+                                                title="הדפס חוברת PDF לפי נושא"
+                                                aria-label="הפק חוברת PDF להדפסה"
+                                            >
+                                                <div className="flex items-center justify-between w-full gap-1 mb-1">
+                                                    <span className={`w-7 h-7 rounded-xl flex items-center justify-center shrink-0 transition-transform group-hover:-rotate-6 ${
+                                                        theme.isLight ? 'bg-sky-500/25 text-sky-900' : 'bg-sky-400/20 text-sky-300'
+                                                    }`}>
+                                                        <Printer size={15} />
+                                                    </span>
+                                                    <span className={`px-2 py-0.5 rounded-full text-[10px] font-bold whitespace-nowrap ${
+                                                        theme.isLight ? 'bg-sky-500/20 border border-sky-500/40 text-sky-900' : 'bg-sky-400/20 border border-sky-300/35 text-sky-200'
+                                                    }`}>
+                                                        PDF
+                                                    </span>
                                                 </div>
-                                                <img src="./paybox-logo.webp" alt="Paybox" className="h-8 w-auto shrink-0 brightness-0 invert" onError={(e) => { e.target.onerror = null; e.target.src = './paybox-logo.png'; }} />
+                                                <div className="leading-tight">
+                                                    <div className="font-bold text-xs truncate">חוברת PDF</div>
+                                                    <div className={`text-[10px] font-medium truncate ${theme.isLight ? 'text-slate-700' : 'text-sky-100/80'}`}>
+                                                        הדפסה לפי נושא
+                                                    </div>
+                                                </div>
+                                            </button>
+                                        </div>
+                                        <div className="w-full mt-1.5 px-1">
+                                            <a href="https://links.payboxapp.com/pKXjNclWz1b" target="_blank" rel="noreferrer" className="flex items-center justify-between w-full rounded-2xl overflow-hidden transition-all hover:scale-[1.03] hover:brightness-110 shadow-[0_6px_24px_rgba(0,174,239,0.5)] border border-[#00d4ff]/30" style={{ background: 'linear-gradient(135deg, #0096CC 0%, #00AEEF 50%, #00C8F0 100%)', boxShadow: '0 6px 24px rgba(0,174,239,0.5), inset 0 1px 0 rgba(255,255,255,0.25)', padding: `${Math.max(9, sidebarH * 0.012)}px ${Math.max(14, sidebarH * 0.02)}px` }}>
+                                                <div className="flex flex-col items-center text-center leading-tight flex-1">
+                                                    <span className="text-white font-bold" style={{ fontSize: `${Math.max(13, sidebarH * 0.019)}px` }}>תנו טיפ בפייבוקס 💙</span>
+                                                    <span className="text-white/80 font-medium" style={{ fontSize: `${Math.max(10, sidebarH * 0.014)}px` }}>האתר חינמי - תמכו בו!</span>
+                                                </div>
+                                                <img src="./paybox-logo.webp" alt="Paybox" className="h-7 w-auto shrink-0 brightness-0 invert" onError={(e) => { e.target.onerror = null; e.target.src = './paybox-logo.png'; }} />
                                             </a>
                                         </div>
                                     </div>
                                 </div>
                             </div>
-                            <div className="flex flex-col items-center text-slate-300 w-full shrink-0" style={{ gap: `${sidebarH * 0.008}px` }}>
-                                <div className="flex flex-row justify-center items-center bg-black/30 rounded-3xl border border-white/5 shadow-inner w-full" style={{ gap: `${sidebarH * 0.02}px`, padding: `${sidebarH * 0.02}px` }}>
-                                    <div className="relative group cursor-pointer rounded-2xl shadow-lg bg-white overflow-hidden shrink-0 flex items-center justify-center border-[3px] border-white/80 transition-all duration-500 hover:scale-[1.03]" style={{ width: `${sidebarH * 0.23}px`, height: `${sidebarH * 0.23}px` }} onClick={handleQRCodeClick}>
+                            <div className={`flex flex-col items-center w-full shrink-0 ${theme.sidebarMutedTextCls}`} style={{ gap: `${sidebarH * 0.008}px` }}>
+                                <div className={`flex flex-row justify-center items-center rounded-3xl border shadow-inner w-full ${theme.sidebarSubBoxCls}`} style={{ gap: `${sidebarH * 0.02}px`, padding: `${sidebarH * 0.016}px` }}>
+                                    <div className="relative group cursor-pointer rounded-2xl shadow-lg bg-white overflow-hidden shrink-0 flex items-center justify-center border-[3px] border-white/80 transition-all duration-500 hover:scale-[1.03]" style={{ width: `${sidebarH * 0.195}px`, height: `${sidebarH * 0.195}px` }} onClick={handleQRCodeClick}>
                                         <img src="./qrcode.webp" alt="QR Code" className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-110" onError={(e) => { e.target.onerror = null; e.target.src = './qrcode.png'; }} />
                                         <div className="absolute inset-0 bg-black/75 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white backdrop-blur-sm z-10">
                                             <Share2 size={28} className="mb-2 text-pink-400" />
                                             <span className="text-[11px] font-bold text-center leading-tight px-2">לשיתוף האתר<br />לחץ כאן</span>
                                         </div>
                                     </div>
-                                    <div className="flex flex-col justify-between shrink-0" style={{ height: `${sidebarH * 0.23}px` }}>
-                                        <a href="https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20" target="_blank" rel="noreferrer" className="group flex flex-col items-center justify-center text-[#128C7E] border-[2.5px] border-[#128C7E] rounded-xl hover:bg-[#128C7E] hover:text-white transition-all" style={{ width: `${sidebarH * 0.095}px`, height: `${sidebarH * 0.105}px` }}>
-                                            <MessageCircle style={{ width: `${sidebarH * 0.042}px`, height: `${sidebarH * 0.042}px` }} strokeWidth={1.5} />
-                                            <span className="font-bold" style={{ fontSize: `${sidebarH * 0.018}px` }}>ערוץ</span>
+                                    <div className="flex flex-col justify-between shrink-0" style={{ height: `${sidebarH * 0.195}px` }}>
+                                        <a href="https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20" target="_blank" rel="noreferrer" className="group flex flex-col items-center justify-center text-[#128C7E] border-[2.5px] border-[#128C7E] rounded-xl hover:bg-[#128C7E] hover:text-white transition-all" style={{ width: `${sidebarH * 0.088}px`, height: `${sidebarH * 0.09}px` }}>
+                                            <MessageCircle style={{ width: `${sidebarH * 0.036}px`, height: `${sidebarH * 0.036}px` }} strokeWidth={1.5} />
+                                            <span className="font-bold" style={{ fontSize: `${sidebarH * 0.016}px` }}>ערוץ</span>
                                         </a>
-                                        <a href="https://chat.whatsapp.com/LN6nwJ8cYiLHaj5uhTum9P" target="_blank" rel="noreferrer" className="group flex flex-col items-center justify-center text-[#25D366] border-[2.5px] border-[#25D366] rounded-xl hover:bg-[#25D366] hover:text-white transition-all" style={{ width: `${sidebarH * 0.095}px`, height: `${sidebarH * 0.105}px` }}>
-                                            <MessageCircle style={{ width: `${sidebarH * 0.042}px`, height: `${sidebarH * 0.042}px` }} strokeWidth={1.5} />
-                                            <span className="font-bold" style={{ fontSize: `${sidebarH * 0.018}px` }}>קבוצה</span>
+                                        <a href="https://chat.whatsapp.com/LN6nwJ8cYiLHaj5uhTum9P" target="_blank" rel="noreferrer" className="group flex flex-col items-center justify-center text-[#25D366] border-[2.5px] border-[#25D366] rounded-xl hover:bg-[#25D366] hover:text-white transition-all" style={{ width: `${sidebarH * 0.088}px`, height: `${sidebarH * 0.09}px` }}>
+                                            <MessageCircle style={{ width: `${sidebarH * 0.036}px`, height: `${sidebarH * 0.036}px` }} strokeWidth={1.5} />
+                                            <span className="font-bold" style={{ fontSize: `${sidebarH * 0.016}px` }}>קבוצה</span>
                                         </a>
                                     </div>
                                 </div>
-                                <p className="text-white/60 italic font-medium px-2 text-center leading-snug" style={{ fontSize: `${sidebarH * 0.018}px`, marginTop: `${sidebarH * 0.005}px` }}>
+                                <p className={`italic font-medium px-2 text-center leading-snug ${theme.sidebarFooterNoteCls}`} style={{ fontSize: `${sidebarH * 0.0175}px`, marginTop: `${sidebarH * 0.004}px` }}>
                                     אם יש לכם רעיון ליצירה, אל תהססו ליצור בעצמכם!<br />
                                     עזרה תמיד תינתן... צרו קשר באישי 
                                     <a 
@@ -1219,29 +1846,88 @@ export default function PublicGallery({ images, metadata }) {
 
                 {/* Mobile: Dynamic Tabs Section */}
                 {isMobile && (
-                    <div ref={sidebarRef} className={`w-full lg:w-[340px] xl:w-[420px] shrink-0 flex flex-col bg-slate-900/60 backdrop-blur-xl border border-white/10 rounded-3xl relative h-full max-h-full min-h-0 overflow-hidden ${activeMobileTab === 'gallery' ? 'hidden' : 'flex'}`}>
+                    <div ref={sidebarRef} className={`w-full lg:w-[310px] xl:w-[355px] shrink-0 flex flex-col backdrop-blur-xl border rounded-3xl relative h-full max-h-full min-h-0 overflow-hidden transition-colors duration-300 ${theme.sidebarBgCls} ${activeMobileTab === 'gallery' ? 'hidden' : 'flex'}`}>
                         <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent pointer-events-none rounded-3xl" />
                         <div className="flex flex-col items-center justify-between flex-1 w-full overflow-hidden no-scrollbar p-4 md:p-6 h-full">
                             <div className="flex flex-col items-center w-full flex-1 justify-start">
-                                <div className="flex flex-col items-center flex-1 mb-6 bg-slate-950/40 border border-white/10 rounded-3xl p-4 sm:p-6 shadow-xl w-full text-right dir-rtl justify-evenly">
-                                    <img src="./logo.webp" alt="כפלשון" className="h-[clamp(80px,18vh,115px)] object-contain mb-2 drop-shadow-[0_0_20px_rgba(236,72,153,0.4)]" onError={(e) => { e.target.onerror = null; e.target.src = './logo.png'; }} />
-                                    <div className="leading-relaxed text-center font-medium text-[clamp(14px,4.1vw,18px)] sm:text-lg text-slate-300">
-                                        ברוכים הבאים ל<strong className="text-white mx-1 drop-shadow-md">'כפלשון'</strong>!
+                                <div className={`flex flex-col items-center flex-1 mb-4 border rounded-3xl p-4 sm:p-5 shadow-xl w-full text-right dir-rtl justify-evenly ${theme.sidebarSubBoxCls}`}>
+                                    <img src="./logo.webp" alt="כפלשון" className="h-[clamp(74px,16vh,105px)] object-contain mb-1.5 drop-shadow-[0_0_20px_rgba(236,72,153,0.4)]" onError={(e) => { e.target.onerror = null; e.target.src = './logo.png'; }} />
+                                    <div className={`leading-relaxed text-center font-medium text-[clamp(13px,3.8vw,17px)] sm:text-base ${theme.sidebarMutedTextCls}`}>
+                                        ברוכים הבאים ל<strong className={`mx-1 drop-shadow-sm ${theme.sidebarStrongTextCls}`}>'כפלשון'</strong>!
                                         <br />
                                         <span>
                                             <span className="mr-[3px]">{shuffledImages.length}</span> איורים דיגיטליים ויצירות AI הממחישים ביטויים, כפל לשון ומשחקי מילים בעברית – להעלות חיוך ולחגוג את השפה.
                                         </span>
                                         <br />
-                                        <span className="text-purple-400 font-semibold flex items-center justify-center gap-1.5 mt-1">הכל ביצירת מוחי הקודח... 😊</span>
-                                        <span className="flex items-center justify-center gap-2 text-indigo-300 font-bold mt-0.5">
+                                        <span className={`font-semibold flex items-center justify-center gap-1.5 mt-1 ${theme.sidebarAccentTextCls}`}>הכל ביצירת מוחי הקודח... 😊</span>
+                                        <span className={`flex items-center justify-center gap-2 font-bold mt-0.5 ${theme.sidebarNameTextCls}`}>
                                             ספי רייכקינד
-                                            <a href="https://www.linkedin.com/in/sefi-riechkind-679b67136" target="_blank" rel="noreferrer" className="text-[#0077b5] hover:text-white hover:bg-[#0077b5] transition-all hover:scale-110 drop-shadow-md border border-[#0077b5] rounded-lg flex items-center justify-center bg-white/5 w-8 h-8 shrink-0" title="לינקדאין">
+                                            <a href="https://www.linkedin.com/in/sefi-riechkind-679b67136" target="_blank" rel="noreferrer" className="text-[#0077b5] hover:text-white hover:bg-[#0077b5] transition-all hover:scale-110 drop-shadow-md border border-[#0077b5] rounded-lg flex items-center justify-center bg-white/10 w-8 h-8 shrink-0" title="לינקדאין">
                                                 <Linkedin size={18} fill="currentColor" strokeWidth={1} />
                                             </a>
                                         </span>
                                     </div>
-                                    <div className="w-full mt-4">
-                                        <a href="https://links.payboxapp.com/pKXjNclWz1b" target="_blank" rel="noreferrer" className="flex items-center justify-between w-full rounded-2xl overflow-hidden shadow-lg p-3" style={{ background: 'linear-gradient(135deg, #0096CC 0%, #00AEEF 50%, #00C8F0 100%)' }}>
+                                    <div className="grid grid-cols-2 gap-2 w-full mt-2.5">
+                                        {riddlesCount > 0 && (
+                                            <button
+                                                type="button"
+                                                aria-pressed={riddlesOnly}
+                                                onClick={() => toggleRiddlesOnly(true)}
+                                                style={{ WebkitTapHighlightColor: 'transparent' }}
+                                                className={`flex flex-col justify-between rounded-2xl p-2 text-right transition-all active:scale-[0.98] border ${
+                                                    riddlesOnly
+                                                        ? 'bg-gradient-to-br from-amber-400 via-orange-500 to-pink-500 text-slate-950 border-amber-200/80 shadow-lg'
+                                                        : theme.isLight
+                                                            ? 'bg-gradient-to-br from-fuchsia-100 via-purple-100 to-amber-100 text-slate-900 border-amber-400/70 shadow-sm'
+                                                            : 'bg-gradient-to-br from-fuchsia-600/30 via-purple-600/30 to-amber-500/30 text-white border-amber-400/50 shadow-lg'
+                                                }`}
+                                            >
+                                                <div className="flex items-center justify-between w-full mb-1">
+                                                    <span className={`w-6 h-6 rounded-lg flex items-center justify-center ${
+                                                        riddlesOnly ? 'bg-slate-950/15 text-slate-950' : theme.isLight ? 'bg-amber-500/25 text-amber-900' : 'bg-amber-400/20 text-amber-300'
+                                                    }`}>
+                                                        {riddlesOnly ? <Sparkles size={14} /> : <Puzzle size={14} />}
+                                                    </span>
+                                                    <span className={`px-1.5 py-0.5 rounded-full text-[10px] font-extrabold ${
+                                                        riddlesOnly ? 'bg-slate-950/20 text-slate-950' : theme.isLight ? 'bg-amber-500/20 text-amber-900' : 'bg-amber-400/25 text-amber-200'
+                                                    }`}>
+                                                        {riddlesOnly ? 'הצג הכל ✕' : riddlesCount}
+                                                    </span>
+                                                </div>
+                                                <div className="leading-tight">
+                                                    <div className="font-bold text-xs truncate">{riddlesOnly ? 'חידות פעיל' : 'מצב חידות'}</div>
+                                                    <div className={`text-[10px] truncate ${riddlesOnly ? 'text-slate-900/80' : theme.isLight ? 'text-slate-700' : 'text-amber-100/80'}`}>ללא כיתוב</div>
+                                                </div>
+                                            </button>
+                                        )}
+                                        <button
+                                            type="button"
+                                            onClick={() => setIsPrintDialogOpen(true)}
+                                            style={{ WebkitTapHighlightColor: 'transparent' }}
+                                            className={`flex flex-col justify-between rounded-2xl p-2 text-right transition-all active:scale-[0.98] border ${
+                                                riddlesCount === 0 ? 'col-span-2' : ''
+                                            } ${
+                                                theme.isLight
+                                                    ? 'bg-gradient-to-br from-sky-100 via-indigo-100 to-cyan-100 text-slate-900 border-sky-400/70 shadow-sm'
+                                                    : 'bg-gradient-to-br from-sky-600/30 via-indigo-600/30 to-cyan-500/30 text-white border-sky-400/45 shadow-lg'
+                                            }`}
+                                        >
+                                            <div className="flex items-center justify-between w-full mb-1">
+                                                <span className={`w-6 h-6 rounded-lg flex items-center justify-center ${theme.isLight ? 'bg-sky-500/25 text-sky-900' : 'bg-sky-400/20 text-sky-300'}`}>
+                                                    <Printer size={14} />
+                                                </span>
+                                                <span className={`px-1.5 py-0.5 rounded-full text-[10px] font-bold ${theme.isLight ? 'bg-sky-500/20 text-sky-900' : 'bg-sky-400/20 text-sky-200'}`}>
+                                                    PDF
+                                                </span>
+                                            </div>
+                                            <div className="leading-tight">
+                                                <div className="font-bold text-xs truncate">חוברת PDF</div>
+                                                <div className={`text-[10px] truncate ${theme.isLight ? 'text-slate-700' : 'text-sky-100/80'}`}>הדפסה לפי נושא</div>
+                                            </div>
+                                        </button>
+                                    </div>
+                                    <div className="w-full mt-2.5">
+                                        <a href="https://links.payboxapp.com/pKXjNclWz1b" target="_blank" rel="noreferrer" className="flex items-center justify-between w-full rounded-2xl overflow-hidden shadow-lg p-2.5" style={{ background: 'linear-gradient(135deg, #0096CC 0%, #00AEEF 50%, #00C8F0 100%)' }}>
                                             <div className="flex flex-col items-center text-center leading-tight flex-1">
                                                 <span className="text-white font-bold text-sm">תנו טיפ בפייבוקס 💙</span>
                                                 <span className="text-white/80 font-medium text-[10px]">האתר חינמי - תמכו בו!</span>
@@ -1251,7 +1937,7 @@ export default function PublicGallery({ images, metadata }) {
                                     </div>
                                 </div>
                             </div>
-                            <div className="flex flex-col items-center text-slate-300 w-full shrink-0 gap-4">
+                            <div className={`flex flex-col items-center w-full shrink-0 gap-3 ${theme.sidebarMutedTextCls}`}>
                                 <div className="flex flex-row items-stretch gap-2 w-full px-1">
                                     <div className="relative group cursor-pointer rounded-2xl shadow-lg bg-white overflow-hidden flex-1 flex items-center justify-center border-2 border-white/80 aspect-square" onClick={handleQRCodeClick}>
                                         <img src="./qrcode.webp" alt="QR Code" className="w-full h-full object-contain" onError={(e) => { e.target.onerror = null; e.target.src = './qrcode.png'; }} />
@@ -1271,7 +1957,7 @@ export default function PublicGallery({ images, metadata }) {
                                         </a>
                                     </div>
                                 </div>
-                                <p className="text-white/60 italic font-medium px-2 text-center leading-snug text-xs mt-1">
+                                <p className={`italic font-medium px-2 text-center leading-snug text-xs mt-1 ${theme.sidebarFooterNoteCls}`}>
                                     אם יש לכם רעיון ליצירה, אל תהססו ליצור בעצמכם!<br />
                                     עזרה תמיד תינתן... צרו קשר באישי 
                                     <a 
@@ -1289,30 +1975,61 @@ export default function PublicGallery({ images, metadata }) {
                 )}
             </div>
 
-            {/* Theme Toggle & Tour Re-trigger */}
-            <div className="fixed bottom-6 left-6 z-50 flex items-center gap-2">
+            {/* Theme Palette Switcher & Tour Re-trigger */}
+            <div ref={themeMenuRef} className="fixed bottom-2.5 left-4 sm:left-6 z-50 flex items-center gap-2">
                 <button 
-                    onClick={() => setIsThemeMenuOpen(!isThemeMenuOpen)} 
-                    className={`${theme.themeBtnCls} ${isMobile ? 'p-2.5' : 'p-3'} rounded-full shadow-2xl transition-transform hover:scale-110 border-2`}
-                    title="ערכת נושא"
+                    type="button"
+                    aria-expanded={isThemeMenuOpen}
+                    onClick={() => setIsThemeMenuOpen(o => !o)} 
+                    className={`${theme.themeBtnCls} ${isMobile ? 'p-2' : 'px-2.5 py-1.5'} rounded-full shadow-2xl transition-transform hover:scale-105 border-2 flex items-center gap-1.5 font-bold text-xs`}
+                    title="צבעי האתר"
+                    aria-label="שנה צבעי האתר"
                 >
-                    <Palette size={isMobile ? 20 : 24} />
+                    <span
+                        className="w-3.5 h-3.5 rounded-full border border-white/40 shrink-0"
+                        style={{ background: `linear-gradient(135deg, ${theme.swatches[0]}, ${theme.swatches[1]}, ${theme.swatches[2]})` }}
+                    />
+                    <Palette size={16} />
+                    {!isMobile && <span>צבעים</span>}
                 </button>
                 <button
+                    type="button"
                     onClick={() => {
                         setTourStep(0);
                         setIsTourActive(true);
                     }}
-                    className={`${theme.themeBtnCls} ${isMobile ? 'p-2.5' : 'px-3 py-2.5'} rounded-full shadow-2xl transition-transform hover:scale-110 border-2 flex items-center gap-1.5 font-bold text-xs`}
+                    className={`${theme.themeBtnCls} ${isMobile ? 'p-2' : 'px-2.5 py-1.5'} rounded-full shadow-2xl transition-transform hover:scale-105 border-2 flex items-center gap-1.5 font-bold text-xs`}
                     title="הדרכה על האתר"
+                    aria-label="הפעל סיור באתר"
                 >
-                    <HelpCircle size={isMobile ? 20 : 22} />
+                    <HelpCircle size={17} />
                     {!isMobile && <span>סיור באתר</span>}
                 </button>
                 {isThemeMenuOpen && (
-                    <div className="absolute bottom-full left-0 mb-4 bg-slate-900/90 backdrop-blur-xl border border-white/20 rounded-2xl p-2 w-36 shadow-2xl flex flex-col gap-1 animate-in slide-in-from-bottom-2">
+                    <div className={`absolute bottom-full left-0 mb-3 backdrop-blur-xl border rounded-2xl p-2 w-48 shadow-2xl flex flex-col gap-1 animate-in fade-in slide-in-from-bottom-2 ${theme.menuSurfaceCls}`}>
+                        <div className={`text-[11px] font-bold px-2.5 py-1 ${theme.isLight ? 'text-slate-500' : 'text-white/55'}`}>
+                            בחירת ערכת צבעים
+                        </div>
                         {THEMES.map((t, i) => (
-                            <button key={t.id} onClick={() => setTheme(i)} className={`text-right px-3 py-2 rounded-xl text-xs font-bold ${themeIndex === i ? 'bg-white/20 text-white' : 'text-white/60 hover:text-white transition-colors'}`}>{t.label}</button>
+                            <button
+                                key={t.id}
+                                type="button"
+                                onClick={() => setTheme(i)}
+                                className={`flex items-center justify-between gap-2 text-right px-2.5 py-2 rounded-xl text-xs font-bold transition-colors ${
+                                    themeIndex === i
+                                        ? (theme.isLight ? 'bg-indigo-100 text-indigo-900' : 'bg-white/20 text-white')
+                                        : (theme.isLight ? 'text-slate-700 hover:bg-slate-100' : 'text-white/75 hover:bg-white/10 hover:text-white')
+                                }`}
+                            >
+                                <span className="flex items-center gap-2 min-w-0">
+                                    <span
+                                        className="w-5 h-3.5 rounded-full border border-black/20 shrink-0 shadow-sm"
+                                        style={{ background: `linear-gradient(135deg, ${t.swatches[0]} 0%, ${t.swatches[1]} 55%, ${t.swatches[2]} 100%)` }}
+                                    />
+                                    <span className="truncate">{t.label}</span>
+                                </span>
+                                {themeIndex === i && <Check size={14} className="shrink-0" />}
+                            </button>
                         ))}
                     </div>
                 )}
@@ -1343,15 +2060,59 @@ export default function PublicGallery({ images, metadata }) {
                         >
                             <X size={28} />
                         </button>
-                        <img
-                            src={`./images/${encodeURIComponent(currentFile.replace(/\.(jpg|jpeg|png)$/i, '.webp'))}`}
-                            alt={metadata[currentFile]?.title || 'תמונה בהגדלה מלאה'}
-                            fetchpriority="high"
-                            decoding="async"
-                            className="max-h-full max-w-full object-contain shadow-2xl rounded-lg cursor-default"
-                            onClick={(e) => e.stopPropagation()}
-                            onError={(ev) => { ev.currentTarget.src = `./images/${encodeURIComponent(currentFile)}`; }}
-                        />
+                        {hasNoText && (
+                            <div
+                                className="absolute top-4 left-1/2 -translate-x-1/2 z-[110]"
+                                onClick={(e) => e.stopPropagation()}
+                            >
+                                <CaptionToggleButton
+                                    tooltipPlacement="side"
+                                    isRiddleRevealed={isRiddleRevealed}
+                                    onToggle={() => setIsRiddleRevealed(r => !r)}
+                                />
+                            </div>
+                        )}
+                        {hasNoText ? (
+                            <div
+                                key={currentFile}
+                                className="relative w-full h-full max-h-[90vh] max-w-[90vw] flex items-center justify-center cursor-pointer"
+                                title={isRiddleRevealed ? 'לחצו על התמונה כדי להסתיר את הכיתוב' : 'לחצו על התמונה כדי לגלות את הכיתוב'}
+                                onClick={(e) => {
+                                    e.stopPropagation();
+                                    setIsRiddleRevealed(r => !r);
+                                }}
+                            >
+                                <img
+                                    src={getImageSrc(currentFile, fileMetadata, false)}
+                                    alt="חידה בהגדלה מלאה"
+                                    fetchpriority="high"
+                                    decoding="sync"
+                                    className="absolute inset-0 m-auto max-h-full max-w-full object-contain shadow-2xl rounded-lg opacity-100"
+                                    onError={(ev) => { ev.currentTarget.src = `./images/${encodeURIComponent(currentFile)}`; }}
+                                />
+                                <img
+                                    src={withTextSrc}
+                                    alt={metadata[currentFile]?.title || 'תמונה בהגדלה מלאה'}
+                                    loading="eager"
+                                    decoding="sync"
+                                    onLoad={() => setIsWithTextLoaded(true)}
+                                    className={`absolute inset-0 m-auto max-h-full max-w-full object-contain shadow-2xl rounded-lg transition-opacity duration-500 ease-in-out ${
+                                        isRiddleRevealed && isWithTextLoaded ? 'opacity-100' : 'opacity-0 pointer-events-none'
+                                    }`}
+                                    onError={(ev) => { ev.currentTarget.src = `./images/${encodeURIComponent(currentFile)}`; }}
+                                />
+                            </div>
+                        ) : (
+                            <img
+                                src={getImageSrc(currentFile, fileMetadata, false)}
+                                alt={metadata[currentFile]?.title || 'תמונה בהגדלה מלאה'}
+                                fetchpriority="high"
+                                decoding="async"
+                                className="max-h-full max-w-full object-contain shadow-2xl rounded-lg cursor-default"
+                                onClick={(e) => e.stopPropagation()}
+                                onError={(ev) => { ev.currentTarget.src = `./images/${encodeURIComponent(currentFile)}`; }}
+                            />
+                        )}
                         <button
                             type="button"
                             aria-label="התמונה הבאה"
@@ -1433,6 +2194,15 @@ export default function PublicGallery({ images, metadata }) {
                     </div>
                 )}
             </dialog>
+            {/* Printable PDF Booklet Dialog */}
+            <PrintBookletDialog
+                isOpen={isPrintDialogOpen}
+                onClose={() => setIsPrintDialogOpen(false)}
+                images={images}
+                metadata={metadata}
+                initialTopic={searchQuery}
+                theme={theme}
+            />
             {/* Guided Tour Component */}
             <SiteTour
                 isActive={isTourActive}
