@@ -42005,6 +42005,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796848916856,
-    "source_cid": "1621b298cdf5181a"
+    "source_cid": "1621b298cdf5181a",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-09T20:44:21Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-09T20:44:38Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-09T20:44:45.053Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-09T20:45:19.539Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-09T20:45:32.041Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-09T20:45:48.305Z"
+      }
+    ]
+  },
+  "אווו יוונים.webp": {
+    "title": "אווו יוונים",
+    "explanation": "הזמר שר את הפיוט \"הנרות הלט\" ובו המילים \"אווו יוונים נקבצו עלי\", והאיש המבוגר שואל בתמיהה \"או מה?!\" כמשחק מילים על צליל הביטוי.",
+    "topic": "יהדות ומסורת, מוזיקה ותרברת, חגים ומועדים, הומור ופנאי, מילים ומשחקי לשון",
+    "funny_caption": "עברית ודיקציה זה דבר חשוב",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1796849309932,
+    "source_cid": "b304263b0fea9a4c"
   }
 }
