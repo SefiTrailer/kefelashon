@@ -2100,7 +2100,8 @@
           "date": "2026-12-07T17:30:10.115Z"
         }
       ],
-      "dateMillis": 1796664195790
+      "dateMillis": 1796664195790,
+      "noTextUrl": "images-notext/Ad - לקת נרות.webp"
     },
     "AI בנאלי.webp": {
       "title": "AI בנאלי",
@@ -3598,7 +3599,8 @@
         "whatsapp_channel"
       ],
       "createdAt": 1796291449000,
-      "dateMillis": 1796291449000
+      "dateMillis": 1796291449000,
+      "noTextUrl": "images-notext/אהלן ניסים (חנוכה 2).webp"
     },
     "אהלן ניסים.webp": {
       "title": "אהלן ניסים",
@@ -3621,7 +3623,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/אהלן ניסים.webp"
     },
     "אובד בערבים.webp": {
       "title": "אובד בערבים",
@@ -3695,6 +3698,34 @@
       "isAIGenerated": true,
       "createdAt": 1796765249839,
       "source_cid": "f06176436f37b0d9",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-08T21:29:36Z",
+          "validated": true
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-08T21:29:51Z",
+          "validated": true
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-08T21:29:58.720Z"
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-08T21:30:33.735Z"
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-08T21:30:47.135Z"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-08T21:31:03.943Z"
+        }
+      ],
       "dateMillis": 1796765249839
     },
     "אוהד מושבע.webp": {
@@ -12367,7 +12398,8 @@
         "whatsapp_channel"
       ],
       "createdAt": 1796291496000,
-      "dateMillis": 1796291496000
+      "dateMillis": 1796291496000,
+      "noTextUrl": "images-notext/הנחה עושה מצווה (גרסה חדשה).webp"
     },
     "הנחה עושה מצווה.webp": {
       "title": "הנחה עושה מצווה",
@@ -12390,7 +12422,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/הנחה עושה מצווה.webp"
     },
     "הנחיות פיקוד העורף.webp": {
       "title": "הנחיות פיקוד העורף",
@@ -13285,7 +13318,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/הר בכוסות.webp"
     },
     "הר גז.webp": {
       "title": "הר גז",
@@ -13937,7 +13971,8 @@
           "date": "2026-11-28T20:44:27.546Z"
         }
       ],
-      "dateMillis": 1795898334205
+      "dateMillis": 1795898334205,
+      "noTextUrl": "images-notext/ו-TEMU כל השמנים.webp"
     },
     "ואדים אדריחסקי.webp": {
       "title": "ואדים אדריחסקי",
@@ -14306,7 +14341,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/זה נס גלוי.webp"
     },
     "זה צב השאה.webp": {
       "title": "זה צב השאה",
@@ -16445,7 +16481,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/חמץ גמור.webp"
     },
     "חמץ מכור.webp": {
       "title": "חמץ מכור",
@@ -16493,7 +16530,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/חמץ מכור.webp"
     },
     "חמש.webp": {
       "title": "חמש לעומר",
@@ -18771,7 +18809,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/כדורים נגד דיכאון.webp"
     },
     "כדורים פסיכיאטריים.webp": {
       "title": "כדורים פסיכיאטריים",
@@ -19740,7 +19779,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/כפפות לטקס.webp"
     },
     "כפרי בשל.webp": {
       "title": "כפרי בשל",
@@ -22252,7 +22292,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1733828424000
+      "dateMillis": 1733828424000,
+      "noTextUrl": "images-notext/מדליק נרות.webp"
     },
     "מדף הרומנים.webp": {
       "title": "מדף ספרים רומנטי",
@@ -22967,7 +23008,8 @@
         "whatsapp_channel"
       ],
       "createdAt": 1796291472000,
-      "dateMillis": 1796291472000
+      "dateMillis": 1796291472000,
+      "noTextUrl": "images-notext/מוסיף והולך (ישיבה).webp"
     },
     "מוסך דעת.webp": {
       "title": "מוסך דעת",
@@ -25959,7 +26001,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1735564233000
+      "dateMillis": 1735564233000,
+      "noTextUrl": "images-notext/מסי בת חנוקה.webp"
     },
     "מסי-בא!.webp": {
       "title": "מסי-בא!",
@@ -26488,7 +26531,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1750087068000
+      "dateMillis": 1750087068000,
+      "noTextUrl": "images-notext/מעלה על הנס.webp"
     },
     "מעלים מיסים.webp": {
       "title": "מעלים מיסים",
@@ -29263,7 +29307,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מתפללים לנס.webp"
     },
     "מתפלפל.webp": {
       "title": "מתפלפל",
@@ -29487,7 +29532,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/נאסא נס לשושנים.webp"
     },
     "נביא שהדיח.webp": {
       "title": "נביא שהדיח",
@@ -30712,7 +30758,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/נס רפואי.webp"
     },
     "נסיעה ב'הול'.webp": {
       "title": "נסיעה ב'הול'",
@@ -33766,7 +33813,8 @@
           "date": "2026-12-07T21:51:27.845Z"
         }
       ],
-      "dateMillis": 1796680058621
+      "dateMillis": 1796680058621,
+      "noTextUrl": "images-notext/על אניסים.webp"
     },
     "על הקלידים 1.webp": {
       "title": "על הקלידים",
@@ -39131,7 +39179,8 @@
         "whatsapp_channel"
       ],
       "createdAt": 1796489097000,
-      "dateMillis": 1796489097000
+      "dateMillis": 1796489097000,
+      "noTextUrl": "images-notext/רבים ביד מעטים (גרסה חדשה).webp"
     },
     "רבים ביד מעטים.webp": {
       "title": "רבים ביד מעטים",
@@ -41889,7 +41938,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/שיעור אכילת פרס.webp"
     },
     "שיעור בלשון.webp": {
       "title": "שיעור בלשון",
