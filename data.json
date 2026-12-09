@@ -41967,6 +41967,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796847354245,
-    "source_cid": "0c2a02312aa1de43"
+    "source_cid": "0c2a02312aa1de43",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-09T20:18:29Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-09T20:18:45Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-09T20:18:52.948Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-09T20:20:03.444Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-09T20:20:18.967Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-09T20:20:37.258Z"
+      }
+    ]
+  },
+  "שורש הבעיה.webp": {
+    "title": "שורש הבעיה",
+    "explanation": "הביטוי המוכר \"שורש הבעיה\" מקבל משמעות ויזואלית מילולית כאשר שורשי העץ העצום יוצרים את האותיות המרכיבות את המילה \"בעיה\", לצד שלט הסבר רשמי.",
+    "topic": "טבע וצומח, פתגמים וביטויים, מילים ומשחקי לשון, הומור ופנאי, בית ויומיום",
+    "funny_caption": "עושים 'שימור' לבעיה?",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1796848916856,
+    "source_cid": "1621b298cdf5181a"
   }
 }
