@@ -3322,7 +3322,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/אביו גפן.webp"
     },
     "אבינו מלקינו זכור כי עפר אנחנו.webp": {
       "title": "אבינו מלקינו זכור כי עפר אנחנו",
@@ -35900,7 +35901,8 @@
       ],
       "funny_caption": "משם התחיל הסיפור עם פאפא-ראצ'י",
       "channel_posted_at": "2026-10-04T05:09:47Z",
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/פפא-ראצ'י.webp"
     },
     "פצצה לגבה.webp": {
       "title": "פצצה לגבה",
@@ -42593,7 +42595,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/שירת הבקשות.webp"
     },
     "שישא השר.webp": {
       "title": "שישא השר",
