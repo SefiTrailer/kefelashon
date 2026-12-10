@@ -1969,7 +1969,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/2 ב-1.webp"
     },
     "2 לעומר.webp": {
       "title": "2 לעומר",
@@ -2016,7 +2017,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/21 לעומר.webp"
     },
     "23 לעומר.webp": {
       "title": "23 לעומר",
@@ -2501,7 +2503,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/dog walker.webp"
     },
     "DUDE שמש.webp": {
       "title": "DUDE שמש",
@@ -2557,7 +2560,8 @@
         }
       ],
       "funny_caption": "גם אתם חשבתם שהשיר הזה קצת משונה/משינה?",
-      "dateMillis": 1725014235000
+      "dateMillis": 1725014235000,
+      "noTextUrl": "images-notext/E היתה יפה קצת משונה.webp"
     },
     "E מלא.webp": {
       "title": "E מלא",
@@ -2760,7 +2764,8 @@
         }
       ],
       "funny_caption": "כל אחד מזומן להתעקש ולהציג את הטענות שלו!",
-      "dateMillis": 1724175382000
+      "dateMillis": 1724175382000,
+      "noTextUrl": "images-notext/MEET A CACH.webp"
     },
     "MEET לאבנים.webp": {
       "title": "MEET לאבנים",
@@ -2933,7 +2938,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/too bish watt.webp"
     },
     "TOYS הרס.webp": {
       "title": "TOYS הרס",
@@ -3145,7 +3151,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/אב טיפוס.webp"
     },
     "אב מתהלל.webp": {
       "title": "אב מתהלל",
@@ -3233,7 +3240,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/אב קרס.webp"
     },
     "אבא בתור.webp": {
       "title": "אבא בתור",
@@ -3287,7 +3295,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/אבות המזון.webp"
     },
     "אביו גפן.webp": {
       "title": "אביו גפן",
@@ -3659,7 +3668,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/אובד בערבים.webp"
     },
     "אוגר כוחות.webp": {
       "title": "אוגר כוחות",
@@ -3799,6 +3809,34 @@
       "isAIGenerated": true,
       "createdAt": 1796849309932,
       "source_cid": "b304263b0fea9a4c",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-09T20:51:03Z",
+          "validated": true
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-09T20:51:17Z",
+          "validated": true
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-09T20:51:24.074Z"
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-09T20:51:57.786Z"
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-09T20:52:09.577Z"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-09T20:52:27.276Z"
+        }
+      ],
       "dateMillis": 1796849309932
     },
     "אוטו דידקט.webp": {
@@ -4083,7 +4121,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/אופרת סבון.webp"
     },
     "אור ברווז.webp": {
       "title": "אור ברווז",
@@ -4577,7 +4616,8 @@
         }
       ],
       "funny_caption": "זהו 'שיר איום'... היום האחות הזו גם חות'ית.",
-      "dateMillis": 1724424961000
+      "dateMillis": 1724424961000,
+      "noTextUrl": "images-notext/אחותי מלא ענן הזה שעל פנייך.webp"
     },
     "אחים לצרה.webp": {
       "title": "אחים לצרה",
@@ -4755,7 +4795,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/אי בו פן.webp"
     },
     "אי הוואנה.webp": {
       "title": "אי הוואנה",
@@ -5824,7 +5865,8 @@
         }
       ],
       "funny_caption": "זוהי עונת הקינון בבתי הספר, 'בתור' הורה שהיה באסיפת הורים אני יכול לומר שזו לא 'תורה' גדולה. רק צריך לקחת מספר ולהמתין בתור.",
-      "dateMillis": 1724424998000
+      "dateMillis": 1724424998000,
+      "noTextUrl": "images-notext/אסיפת תורים.webp"
     },
     "אסיר תודה.webp": {
       "title": "אסיר תודה",
@@ -6250,7 +6292,8 @@
         }
       ],
       "funny_caption": "כלים חדשים זה מדהים, הכל תלוי בך.",
-      "dateMillis": 1741253016000
+      "dateMillis": 1741253016000,
+      "noTextUrl": "images-notext/אשלח לך כל מה שאתה צריך.webp"
     },
     "את רעה מקדימה.webp": {
       "title": "את רעה מקדימה",
@@ -6548,7 +6591,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/באפלובוסטר.webp"
     },
     "באתי לחמש דקות.webp": {
       "title": "באתי לחמש דקות",
@@ -6832,7 +6876,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/בוב מר לי.webp"
     },
     "בודי רוגע.webp": {
       "title": "בודי רוגע",
@@ -7175,7 +7220,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/בוש ונכלם.webp"
     },
     "בזבוז קולות.webp": {
       "title": "בזבוז קולות",
@@ -7290,7 +7336,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/בטטה קרה.webp"
     },
     "בטטה.webp": {
       "title": "בטטה",
@@ -7402,7 +7449,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/ביי רון, מחזיקים מעמד.webp"
     },
     "בין יושבין ובין מסובין.webp": {
       "title": "בין יושבין ובין מסובין",
@@ -7523,7 +7571,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/ביצה תרופה.webp"
     },
     "ביצוע מטורף.webp": {
       "title": "ביצוע מטורף",
@@ -7749,7 +7798,8 @@
         }
       ],
       "funny_caption": "עכשיו ברור למה בנו את ביתר עילית ליד ירושלים!",
-      "dateMillis": 1726348136000
+      "dateMillis": 1726348136000,
+      "noTextUrl": "images-notext/ביתר.webp"
     },
     "בכו שישי.webp": {
       "title": "בכו שישי",
@@ -8351,7 +8401,8 @@
         }
       ],
       "funny_caption": "זהו אחלה בר שבעולם...",
-      "dateMillis": 1724174930000
+      "dateMillis": 1724174930000,
+      "noTextUrl": "images-notext/בר יוחאי - נים, שאכטה, אשריך!.webp"
     },
     "בר יוחאי.webp": {
       "title": "בר יוחאי",
@@ -8384,7 +8435,8 @@
         }
       ],
       "funny_caption": "זהו 'בר יוחאי'- בר מלא קדושה, אפילו שיש שם קצת rubbish כמו הראביי ההוא שלבוש בתחפושת של rabbit.",
-      "dateMillis": 1724175019000
+      "dateMillis": 1724175019000,
+      "noTextUrl": "images-notext/בר יוחאי.webp"
     },
     "בר מיץ ווה.webp": {
       "title": "בר מיץ ווה",
@@ -8846,7 +8898,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/גדינוזאור.webp"
     },
     "גוגל לום.webp": {
       "title": "גוגל לום",
@@ -8919,7 +8972,8 @@
         }
       ],
       "funny_caption": "קצת נישתי, למי שמחפש היכן לתלות חולצות, כדאי להכיר את הכלים התיכנותיים של גוגל... Google colab",
-      "dateMillis": 1725014324000
+      "dateMillis": 1725014324000,
+      "noTextUrl": "images-notext/גוגל קולב.webp"
     },
     "גוזר רווחים.webp": {
       "title": "גוזר רווחים",
@@ -9169,7 +9223,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/גיוס כספים.webp"
     },
     "גילוי מרעיש.webp": {
       "title": "גילוי מרעיש",
@@ -9538,7 +9593,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/גרעין תורני.webp"
     },
     "גש הלום.webp": {
       "title": "גש הלום",
@@ -9692,7 +9748,8 @@
         }
       ],
       "funny_caption": "אני לא סגור אם הוא מהקוטב הדרומי או מהצפוני...",
-      "dateMillis": 1725014797000
+      "dateMillis": 1725014797000,
+      "noTextUrl": "images-notext/דב כותב.webp"
     },
     "דב עלה.webp": {
       "title": "דב עלה",
@@ -9878,7 +9935,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/דגל שק.webp"
     },
     "דגן.webp": {
       "title": "דגן",
@@ -10153,7 +10211,8 @@
         }
       ],
       "funny_caption": "הוא דייקן, הזמן עוד לא הגיע.",
-      "dateMillis": 1725014716000
+      "dateMillis": 1725014716000,
+      "noTextUrl": "images-notext/די כאן.webp"
     },
     "דיוק רב.webp": {
       "title": "דיוק רב",
@@ -10207,7 +10266,8 @@
         }
       ],
       "channel_posted_at": "2026-11-13T06:15:04Z",
-      "dateMillis": 1794550504000
+      "dateMillis": 1794550504000,
+      "noTextUrl": "images-notext/דיסוננס של שקט ורעש ויזואלי.webp"
     },
     "דיפ סטייט.webp": {
       "title": "דיפ סטייט",
@@ -10274,7 +10334,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/דליפקאן.webp"
     },
     "דלת אש.webp": {
       "title": "דלת אש",
@@ -10378,7 +10439,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/דף נחיתה.webp"
     },
     "דפיקות לב.webp": {
       "title": "דפיקות לב",
@@ -10830,7 +10892,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/הארי פותר.webp"
     },
     "האשפה פ'יז.webp": {
       "title": "האשפה פ'יז",
@@ -11275,7 +11338,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/החטף שיק.webp"
     },
     "החלקה על הכביש.webp": {
       "title": "החלקה על הכביש",
@@ -13762,7 +13826,8 @@
         }
       ],
       "funny_caption": "האם ככה בוחרים רמטכ\"ל?",
-      "dateMillis": 1725743929000
+      "dateMillis": 1725743929000,
+      "noTextUrl": "images-notext/הרמת קל.webp"
     },
     "הרשת שפתינו.webp": {
       "title": "הרשת שפתינו",
@@ -13932,7 +13997,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/התחזית 'סוהר'.webp"
     },
     "התנין טעם.webp": {
       "title": "התנין טעם",
@@ -14873,7 +14939,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/חברים בחול מיני צבעים.webp"
     },
     "חגורת אש.webp": {
       "title": "חגורת אש",
@@ -15339,7 +15406,8 @@
         }
       ],
       "funny_caption": "משחק מילים ישן בטעם טוב, לכן היא עדיין משתמשת בטרנזיסטור על החילוץ...",
-      "dateMillis": 1724175518000
+      "dateMillis": 1724175518000,
+      "noTextUrl": "images-notext/חולצה מטיילת במדבר יהודה.webp"
     },
     "חולצות לבנות.webp": {
       "title": "חולצות לבנות",
@@ -15963,7 +16031,8 @@
         }
       ],
       "funny_caption": "תספורט תמיד יכולה לעזור עם קשיים בקשרים.",
-      "dateMillis": 1724426376000
+      "dateMillis": 1724426376000,
+      "noTextUrl": "images-notext/חילוץ הצמות.webp"
     },
     "חימת בוטנים.webp": {
       "title": "חימת בוטנים",
@@ -16434,7 +16503,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/חלת מפתח.webp"
     },
     "חם-סין.webp": {
       "title": "חם-סין",
@@ -16967,7 +17037,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/חתולוטרה.webp"
     },
     "חתונת הזהב.webp": {
       "title": "חתונת הזהב",
@@ -17154,7 +17225,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/טווסוס.webp"
     },
     "טוחן לא קשור.webp": {
       "title": "טוחן לא קשור",
@@ -17200,7 +17272,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/טום לב.webp"
     },
     "טוראי.webp": {
       "title": "טוראי",
@@ -17809,7 +17882,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/טעות סופר.webp"
     },
     "טעם נרכש.webp": {
       "title": "טעם נרכש",
@@ -18447,7 +18521,8 @@
           "note": "assumed_from_channel"
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/ירושה ליים.webp"
     },
     "ירידה במשקל.webp": {
       "title": "ירידה במשקל",
@@ -19009,7 +19084,8 @@
         }
       ],
       "funny_caption": "שיכורים מניצחון...",
-      "dateMillis": 1724426059000
+      "dateMillis": 1724426059000,
+      "noTextUrl": "images-notext/כוהליציה.webp"
     },
     "כוח הדם.webp": {
       "title": "כוח הדם",
@@ -19139,7 +19215,8 @@
         }
       ],
       "funny_caption": "מקום מעולה לפיצוח גרעינים.",
-      "dateMillis": 1725015058000
+      "dateMillis": 1725015058000,
+      "noTextUrl": "images-notext/כור סע.webp"
     },
     "כור קום 1.webp": {
       "title": "כור קום",
@@ -20483,7 +20560,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/לוחם קלייה.webp"
     },
     "לוחמי גרילה.webp": {
       "title": "לוחמי גרילה",
@@ -21046,7 +21124,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/לקוחות מספרים.webp"
     },
     "לקול זמן ועט.webp": {
       "title": "לקול זמן ועט",
@@ -21655,7 +21734,8 @@
         }
       ],
       "funny_caption": "לפני הריאליטי בישול...",
-      "dateMillis": 1714555262000
+      "dateMillis": 1714555262000,
+      "noTextUrl": "images-notext/מבזק חדשות.webp"
     },
     "מבחן מיון ש'מונה' מאתיים 1.webp": {
       "title": "מבחן מיון ש'מונה' מאתיים",
@@ -21711,7 +21791,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מבחן ריסוק.webp"
     },
     "מבלבל ת'מוח.webp": {
       "title": "מבלבל ת'מוח",
@@ -21895,7 +21976,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מגבונים.webp"
     },
     "מגבות ידיים.webp": {
       "title": "מגבות ידיים",
@@ -22011,7 +22093,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מגדלי השקים.webp"
     },
     "מגדלי התאומים 1.webp": {
       "title": "מגדלי התאומים",
@@ -22583,7 +22666,8 @@
         }
       ],
       "funny_caption": "''זהו סוף השבוע... ומחר יום שישי...''",
-      "dateMillis": 1724175118000
+      "dateMillis": 1724175118000,
+      "noTextUrl": "images-notext/מה צב רוח חופשי.webp"
     },
     "מה רק ירקות.webp": {
       "title": "מה רק ירקות?",
@@ -22625,7 +22709,8 @@
         }
       ],
       "funny_caption": "הם ציפו לעוף או בשר!",
-      "dateMillis": 1714077005000
+      "dateMillis": 1714077005000,
+      "noTextUrl": "images-notext/מה רק ירקות.webp"
     },
     "מה שבע 1.webp": {
       "title": "מה שבע",
@@ -23031,7 +23116,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מונה ליזה.webp"
     },
     "מוניות נשר.webp": {
       "title": "מוניות נשר",
@@ -23809,7 +23895,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מחסני תאורה.webp"
     },
     "מחפש בנרות.webp": {
       "title": "מחפש בנרות",
@@ -23946,7 +24033,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מטבע לשון.webp"
     },
     "מטוס חם כאן.webp": {
       "title": "מטוס חם כאן",
@@ -24067,7 +24155,8 @@
       ],
       "funny_caption": "זה בהחלט מטיל אימה",
       "channel_posted_at": "2026-09-28T11:57:46Z",
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מטיל היי מה.webp"
     },
     "מטיל עוגן.webp": {
       "title": "מטיל עוגן",
@@ -24346,7 +24435,8 @@
         }
       ],
       "funny_caption": "לפעמים הוא מרגיש COOLLL לצעוק ב'קול' ברחוב שאלות.",
-      "dateMillis": 1725014205000
+      "dateMillis": 1725014205000,
+      "noTextUrl": "images-notext/מי למעלה.webp"
     },
     "מיג דל דוד.webp": {
       "title": "מיג דל דוד",
@@ -24667,7 +24757,8 @@
       ],
       "channel_posted_at": "2026-11-22T10:20:38Z",
       "source_cid": "c91c77ddc025ca74",
-      "dateMillis": 1795342703913
+      "dateMillis": 1795342703913,
+      "noTextUrl": "images-notext/מים קרים.webp"
     },
     "מימון המונים.webp": {
       "title": "מימון המונים",
@@ -24986,7 +25077,8 @@
         }
       ],
       "funny_caption": "בדיחה שלי, קצת פנים מגזרית-חרדית, אבל כמעט ברור שמירון היא ישיבת 'מיר' בקטנה...",
-      "dateMillis": 1724174967000
+      "dateMillis": 1724174967000,
+      "noTextUrl": "images-notext/מירון.webp"
     },
     "מכבד אווז.webp": {
       "title": "מכבד אווז",
@@ -25458,7 +25550,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מלך אחיות.webp"
     },
     "מלצרצר.webp": {
       "title": "מלצרצר",
@@ -26537,7 +26630,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מעלה אחת.webp"
     },
     "מעלה את האימור.webp": {
       "title": "מעלה את האימור",
@@ -26804,7 +26898,8 @@
         }
       ],
       "funny_caption": "בינה (מלאכותית) זה שם של בת!",
-      "dateMillis": 1724175492000
+      "dateMillis": 1724175492000,
+      "noTextUrl": "images-notext/מעצבת.webp"
     },
     "מעריך בתפילה 1.webp": {
       "title": "מעריך בתפילה",
@@ -27201,7 +27296,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מפתח ציפיות.webp"
     },
     "מצא הגולה.webp": {
       "title": "מצא הגולה",
@@ -28330,7 +28426,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מרת שערות.webp"
     },
     "משא שורשים.webp": {
       "title": "משא שורשים",
@@ -28542,7 +28639,8 @@
         }
       ],
       "funny_caption": "הוא מומחה לכל דבר!",
-      "dateMillis": 1725014148000
+      "dateMillis": 1725014148000,
+      "noTextUrl": "images-notext/משוגע עם תעודות.webp"
     },
     "משוגע קולני קלאסי.webp": {
       "title": "משוגע קולני קלאסי",
@@ -29218,7 +29316,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/משרת החלומות.webp"
     },
     "משתנה.webp": {
       "title": "משתנה",
@@ -29572,7 +29671,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/נאמן למקור.webp"
     },
     "נאמת לי מאוד.webp": {
       "title": "נאמת לי מאוד",
@@ -31172,7 +31272,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/נקודה חמה.webp"
     },
     "נקודה למחשבה.webp": {
       "title": "נקודה למחשבה",
@@ -31354,7 +31455,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/סבון ידיים.webp"
     },
     "סבון.webp": {
       "title": "סבון",
@@ -31409,7 +31511,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/סגולה לפר נסה.webp"
     },
     "סדר א.webp": {
       "title": "סדר א",
@@ -31543,7 +31646,8 @@
       ],
       "funny_caption": "הוא לא שוכר בית כבר שנים...",
       "channel_posted_at": "2026-10-05T07:26:45Z",
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/סוחר בית.webp"
     },
     "סוטר את עצמו.webp": {
       "title": "סוטר את עצמו",
@@ -31947,7 +32051,8 @@
         }
       ],
       "funny_caption": "כבן לקהילה הדרוזית, הוא מאוד אוהב לתת שירות, אין מספר שהוא לא ימצא ויזהה!",
-      "dateMillis": 1728234292000
+      "dateMillis": 1728234292000,
+      "noTextUrl": "images-notext/סיחאם זוהע.webp"
     },
     "סיירת מט קל.webp": {
       "title": "סיירת מט קל",
@@ -32117,7 +32222,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/סיפור חייב.webp"
     },
     "סיפור יציאת מצרים.webp": {
       "title": "סיפור יציאת מצרים",
@@ -34447,7 +34553,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/עקרב ערסי.webp"
     },
     "עקרבן הקרבן.webp": {
       "title": "עקרבן הקרבן",
@@ -34991,7 +35098,8 @@
         }
       ],
       "funny_caption": "מישהו מחפש לפרוט כסף קטן?",
-      "dateMillis": 1725014689000
+      "dateMillis": 1725014689000,
+      "noTextUrl": "images-notext/פורט על הגיטרה.webp"
     },
     "פורט על הקלידים 1.webp": {
       "title": "פורט על הקלידים",
@@ -35450,7 +35558,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/פיסטוק חלבי.webp"
     },
     "פיצוחים כלואים.webp": {
       "title": "פיצוחים כלואים",
@@ -35754,7 +35863,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/פצצה לגבה.webp"
     },
     "פקיד שומה.webp": {
       "title": "פקיד שומה",
@@ -36494,7 +36604,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/צאט הכוכבים.webp"
     },
     "צאר בעלי חיים.webp": {
       "title": "צאר בעלי חיים",
@@ -36631,7 +36742,8 @@
         }
       ],
       "funny_caption": "זה ממש צב שמונה...",
-      "dateMillis": 1724426164000
+      "dateMillis": 1724426164000,
+      "noTextUrl": "images-notext/צב שמונה.webp"
     },
     "צבי אומר שקר לו בראש.webp": {
       "title": "צבי אומר שקר לו בראש",
@@ -36789,7 +36901,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/צדיק גוזר.webp"
     },
     "צוות טקילה.webp": {
       "title": "צוות טקילה",
@@ -38513,7 +38626,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/קן-גורו.webp"
     },
     "קנגורוף.webp": {
       "title": "קנגורוף",
@@ -39140,7 +39254,8 @@
         }
       ],
       "funny_caption": "הדת הזו היתה נפוצה בעיקר באיזור השבר הסורי-אפריקאי.",
-      "dateMillis": 1724177072000
+      "dateMillis": 1724177072000,
+      "noTextUrl": "images-notext/ראי דת אדמה.webp"
     },
     "ראקונדיטור.webp": {
       "title": "ראקונדיטור",
@@ -40951,7 +41066,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/שוטף את העיניים בכחול ובירוק.webp"
     },
     "שוטר.webp": {
       "title": "שוטר",
@@ -41128,7 +41244,8 @@
       ],
       "channel_posted_at": "2026-11-19T14:01:21Z",
       "source_cid": "b5111aa66d53a918",
-      "dateMillis": 1795096777305
+      "dateMillis": 1795096777305,
+      "noTextUrl": "images-notext/שומר על רשת נקייה.webp"
     },
     "שורום זורום.webp": {
       "title": "שורום זורום",
@@ -41151,7 +41268,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/שורום זורום.webp"
     },
     "שורקן.webp": {
       "title": "שורקן",
@@ -41739,7 +41857,8 @@
         }
       ],
       "funny_caption": "חשוב מאוד לטפח את השיח הזה.",
-      "dateMillis": 1714137104000
+      "dateMillis": 1714137104000,
+      "noTextUrl": "images-notext/שיח מכבד.webp"
     },
     "שיח משותף.webp": {
       "title": "שיח משותף",
@@ -41857,7 +41976,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/שיחה שלא נהנתה.webp"
     },
     "שיכור כלוט.webp": {
       "title": "שיכור כלוט",
@@ -41983,7 +42103,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/שינה תרופה.webp"
     },
     "שיני חלב.webp": {
       "title": "שיני חלב",
@@ -42650,7 +42771,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/שליש.webp"
     },
     "שם-חוט.webp": {
       "title": "שם-חוט",
@@ -43127,7 +43249,8 @@
         }
       ],
       "funny_caption": "לא סתם בתקשורת של @kan_israel כתבו עליו 'השר הדהים בשירה בפסטיבל קאן'.",
-      "dateMillis": 1725014769000
+      "dateMillis": 1725014769000,
+      "noTextUrl": "images-notext/שר כאן.webp"
     },
     "שר לי הבדו.webp": {
       "title": "שר לי הבדו",
@@ -43510,7 +43633,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/תבנית פאי-רקס.webp"
     },
     "תבשיל א-סיסי.webp": {
       "title": "תבשיל א-סיסי",
@@ -43885,7 +44009,8 @@
         }
       ],
       "funny_caption": "התאריך תפוגה שלו מתקרב,",
-      "dateMillis": 1725014656000
+      "dateMillis": 1725014656000,
+      "noTextUrl": "images-notext/תוקף בנשק קר.webp"
     },
     "תורת הניסטר.webp": {
       "title": "תורת הניסטר",
@@ -44291,7 +44416,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/תליון מוזהב.webp"
     },
     "תלת ממד.webp": {
       "title": "תלת ממד",
@@ -44370,7 +44496,8 @@
         }
       ],
       "funny_caption": "כל אחד מהם צריך שיפוץ! @tambour_il",
-      "dateMillis": 1725014277000
+      "dateMillis": 1725014277000,
+      "noTextUrl": "images-notext/תם בור.webp"
     },
     "תמונה אחת שבה אלף מילים.webp": {
       "title": "תמונה אחת שבה אלף מילים",
