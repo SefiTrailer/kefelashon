@@ -6208,7 +6208,8 @@
         }
       ],
       "funny_caption": "הוא מוכר בחו\"ל אריזות של 'אוויר מארץ ישראל'.",
-      "dateMillis": 1720526800000
+      "dateMillis": 1720526800000,
+      "noTextUrl": "images-notext/ארז הבל.webp"
     },
     "ארכיון יון.webp": {
       "title": "ארכיון יון",
@@ -6463,7 +6464,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/אתרוגים פסולים.webp"
     },
     "בְּרוֹ-גֶז.webp": {
       "title": "בְּרוֹ-גֶז",
@@ -7295,7 +7297,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/בחול מחיר.webp"
     },
     "בחור כובש.webp": {
       "title": "בחור כובש",
@@ -18131,7 +18134,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/יועצת יופי.webp"
     },
     "יופי טופי.webp": {
       "title": "יופי טופי",
