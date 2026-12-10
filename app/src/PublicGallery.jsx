@@ -905,28 +905,30 @@ export default function PublicGallery({ images, metadata }) {
         }
     }, [currentFile, fileMetadata, hasNoText, withTextSrc, getImageSrc]);
 
+    // Windowed progressive preloading based on current active view and user selection order
     useEffect(() => {
         if (!displayImages.length) return;
-        const indices = [currentIndex - 1, currentIndex + 1, currentIndex + 2].filter(i => i >= 0 && i < displayImages.length);
+        const gridSize = getGridSize();
+        // Look ahead based on user order: current visible slice, plus next page/items, plus previous
+        const lookAhead = viewMode === 'single' ? 4 : gridSize * 2;
+        const lookBehind = viewMode === 'single' ? 2 : gridSize;
+        
+        const indices = [];
+        for (let i = Math.max(0, currentIndex - lookBehind); i < Math.min(displayImages.length, currentIndex + lookAhead); i++) {
+            indices.push(i);
+        }
+
+        // Prioritize current image(s) first, then immediate next
         for (const idx of indices) {
             const f = displayImages[idx];
             const m = metadata[f];
             preloadAndDecode(getImageSrc(f, m, false));
+            // Preload the answer/withText counterpart for seamless riddle toggle
             if (m?.noTextUrl) {
                 preloadAndDecode(getImageSrc(f, m, true));
             }
         }
-    }, [currentIndex, displayImages, metadata, getImageSrc]);
-
-    useEffect(() => {
-        if (!riddlesOnly || !images.length) return;
-        for (const f of images) {
-            const m = metadata[f];
-            if (!m?.noTextUrl) continue;
-            preloadAndDecode(getImageSrc(f, m, false));
-            preloadAndDecode(getImageSrc(f, m, true));
-        }
-    }, [riddlesOnly, images, metadata, getImageSrc]);
+    }, [currentIndex, displayImages, metadata, getImageSrc, viewMode, galleryAspectRatio]);
 
     const getGridSize = () => {
         if (viewMode === 'single') return 1;
@@ -1433,7 +1435,7 @@ export default function PublicGallery({ images, metadata }) {
                                                                 const itemMeta = metadata[file];
                                                                 const itemHasNoText = Boolean(itemMeta?.noTextUrl);
                                                                 const thumbSrc = itemHasNoText
-                                                                    ? getImageSrc(file, itemMeta, false)
+                                                                    ? `./thumbnails-notext/${encodeURIComponent(webpFile)}?v=${itemMeta?.dateMillis || ''}`
                                                                     : `./thumbnails/${encodeURIComponent(webpFile)}?v=${itemMeta?.dateMillis || ''}`;
                                                                 return (
                                                                     <div key={file} className="relative aspect-square w-full h-full flex items-center justify-center cursor-zoom-in group" onClick={(e) => { e.stopPropagation(); setCurrentIndex(currentIndex + idx); setViewMode('single'); }}>
@@ -1443,7 +1445,11 @@ export default function PublicGallery({ images, metadata }) {
                                                                             loading="lazy"
                                                                             decoding="async"
                                                                             className="w-full h-full object-contain filter drop-shadow-md rounded-xl transition-transform group-hover:scale-105" 
-                                                                            onError={(ev) => { ev.currentTarget.src = `./images/${encodeURIComponent(webpFile)}`; }}
+                                                                            onError={(ev) => { 
+                                                                                ev.currentTarget.src = itemHasNoText 
+                                                                                    ? getImageSrc(file, itemMeta, false)
+                                                                                    : `./images/${encodeURIComponent(webpFile)}`; 
+                                                                            }}
                                                                         />
                                                                         {itemHasNoText && (
                                                                             <span className="absolute top-1.5 right-1.5 z-20 px-1.5 py-0.5 rounded-full bg-black/70 text-[10px] font-bold text-white border border-white/20">🧩</span>

@@ -691,7 +691,7 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
         >
             {isOpen && (
                 <div
-                    className="w-full max-w-4xl h-[min(90dvh,680px)] overflow-hidden bg-slate-900 border border-white/15 rounded-3xl p-4 sm:p-5 shadow-2xl text-white flex flex-col gap-2.5"
+                    className="w-full max-w-4xl h-[92dvh] sm:h-[min(90dvh,680px)] overflow-hidden bg-slate-900 border border-white/15 rounded-2xl sm:rounded-3xl p-3 sm:p-5 shadow-2xl text-white flex flex-col gap-2 sm:gap-2.5"
                     dir="rtl"
                     onClick={(e) => e.stopPropagation()}
                 >
@@ -752,12 +752,12 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                         })}
                     </nav>
 
-                    {/* STEP 1: Tag/Topic Filter + Specific Image Multi-Select (Zero Outer Scroll) */}
+                    {/* STEP 1: Tag/Topic Filter + Specific Image Multi-Select (Responsive) */}
                     {step === 1 && (
-                        <div className="flex-1 min-h-0 flex flex-col gap-2.5 overflow-hidden">
-                            <div className="grid grid-cols-1 md:grid-cols-[265px_1fr] gap-2.5 flex-1 min-h-0 overflow-hidden">
+                        <div className="flex-1 min-h-0 flex flex-col gap-2 sm:gap-2.5 overflow-hidden">
+                            <div className="flex flex-col md:grid md:grid-cols-[265px_1fr] gap-2 sm:gap-2.5 flex-1 min-h-0 overflow-hidden">
                                 {/* Right Panel: Filter Tags & Mode */}
-                                <div className="flex flex-col gap-2 bg-slate-800/40 p-2.5 rounded-2xl border border-white/10 overflow-hidden">
+                                <div className="flex flex-col gap-1.5 sm:gap-2 bg-slate-800/40 p-2 sm:p-2.5 rounded-xl sm:rounded-2xl border border-white/10 shrink-0 max-h-[140px] sm:max-h-none overflow-hidden">
                                     <div className="relative shrink-0">
                                         <Search size={13} className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none" />
                                         <input
@@ -765,7 +765,7 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                             value={filterSearch}
                                             onChange={(e) => setFilterSearch(e.target.value)}
                                             placeholder="סנן לפי תגית או שם..."
-                                            className="w-full bg-slate-900/90 border border-white/15 rounded-xl pr-8 pl-2.5 py-1.5 text-xs text-white placeholder:text-slate-400 outline-none focus:border-pink-400"
+                                            className="w-full bg-slate-900/90 border border-white/15 rounded-xl pr-8 pl-2.5 py-1 sm:py-1.5 text-xs text-white placeholder:text-slate-400 outline-none focus:border-pink-400"
                                         />
                                     </div>
 
@@ -796,7 +796,7 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                         )}
                                     </div>
 
-                                    <div className="flex-1 min-h-0 flex flex-wrap content-start gap-1 overflow-hidden">
+                                    <div className="flex-1 min-h-0 flex flex-wrap content-start gap-1 overflow-y-auto sm:overflow-hidden">
                                         <button
                                             type="button"
                                             aria-pressed={activeFilterTag === '__ALL__'}
@@ -835,19 +835,19 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                     </div>
 
                                     {/* Mode selector compact */}
-                                    <div className="grid grid-cols-2 gap-1.5 pt-1.5 border-t border-white/10 shrink-0">
+                                    <div className="grid grid-cols-2 gap-1.5 pt-1 sm:pt-1.5 border-t border-white/10 shrink-0">
                                         <button
                                             type="button"
                                             aria-pressed={printMode === 'notext'}
                                             onClick={() => setPrintMode('notext')}
                                             style={{ WebkitTapHighlightColor: 'transparent' }}
-                                            className={`p-1.5 rounded-xl border text-center text-[11px] font-bold transition-colors flex items-center justify-center gap-1 ${
+                                            className={`p-1 sm:p-1.5 rounded-xl border text-center text-[10px] sm:text-[11px] font-bold transition-colors flex items-center justify-center gap-1 ${
                                                 printMode === 'notext'
                                                     ? 'bg-pink-500/25 border-pink-400 text-white'
                                                     : 'bg-slate-800/70 border-white/10 text-slate-300'
                                             }`}
                                         >
-                                            <Sparkles size={13} className="text-pink-400" />
+                                            <Sparkles size={12} className="text-pink-400" />
                                             <span>🧩 חידות</span>
                                         </button>
                                         <button
@@ -855,19 +855,19 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                             aria-pressed={printMode === 'withtext'}
                                             onClick={() => setPrintMode('withtext')}
                                             style={{ WebkitTapHighlightColor: 'transparent' }}
-                                            className={`p-1.5 rounded-xl border text-center text-[11px] font-bold transition-colors flex items-center justify-center gap-1 ${
+                                            className={`p-1 sm:p-1.5 rounded-xl border text-center text-[10px] sm:text-[11px] font-bold transition-colors flex items-center justify-center gap-1 ${
                                                 printMode === 'withtext'
                                                     ? 'bg-cyan-500/25 border-cyan-400 text-white'
                                                     : 'bg-slate-800/70 border-white/10 text-slate-300'
                                             }`}
                                         >
-                                            <BookOpen size={13} className="text-cyan-400" />
+                                            <BookOpen size={12} className="text-cyan-400" />
                                             <span>💬 עם כיתוב</span>
                                         </button>
                                     </div>
 
                                     {printMode === 'notext' && (
-                                        <label className="flex items-center gap-1.5 cursor-pointer text-[11px] text-slate-200 shrink-0">
+                                        <label className="flex items-center gap-1.5 cursor-pointer text-[10px] sm:text-[11px] text-slate-200 shrink-0">
                                             <input
                                                 type="checkbox"
                                                 checked={onlyWithNoText}
@@ -880,7 +880,7 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                 </div>
 
                                 {/* Left Panel: Visual Multi-Select Image Picker */}
-                                <div className="flex flex-col gap-2 bg-slate-950/50 p-2.5 rounded-2xl border border-white/10 min-h-0 overflow-hidden">
+                                <div className="flex flex-col gap-1.5 sm:gap-2 bg-slate-950/50 p-2 sm:p-2.5 rounded-xl sm:rounded-2xl border border-white/10 flex-1 min-h-0 overflow-hidden">
                                     <div className="flex flex-wrap items-center justify-between gap-1.5 shrink-0">
                                         <span className="text-xs font-bold text-slate-200 truncate">
                                             {activeFilterTag === '__ALL__' ? 'כל הגלריה' : activeFilterTag} ({browseCandidates.length})
@@ -1135,10 +1135,10 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                         </div>
                     )}
 
-                    {/* STEP 3: Page Layout + Live A4 Preview + Export PDF (zero scroll) */}
+                    {/* STEP 3: Page Layout + Live A4 Preview + Export PDF (Responsive) */}
                     {step === 3 && (
-                        <div className="flex-1 min-h-0 flex flex-col gap-2.5 overflow-hidden">
-                            <div className="grid grid-cols-1 md:grid-cols-[260px_1fr] gap-3 flex-1 min-h-0 overflow-hidden">
+                        <div className="flex-1 min-h-0 flex flex-col gap-2 sm:gap-2.5 overflow-hidden">
+                            <div className="flex flex-col md:grid md:grid-cols-[260px_1fr] gap-2 sm:gap-3 flex-1 min-h-0 overflow-y-auto md:overflow-hidden">
                                 {/* Print Settings Column */}
                                 <div className="flex flex-col gap-2.5 bg-slate-800/40 p-3 rounded-2xl border border-white/10 shrink-0">
                                     <div className="flex flex-col gap-1.5">
