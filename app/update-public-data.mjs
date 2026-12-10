@@ -78,7 +78,11 @@ for (const filename of publicImages) {
             }
         }
         const baseNoSuffix = base.replace(/\s+1$/, '').trim();
-        const noTextUrl = noTextMap.get(base) || noTextMap.get(baseNoSuffix) || null;
+        // Only match exact base name, or baseNoSuffix IF there is no conflicting separate source file
+        let noTextUrl = noTextMap.get(base) || null;
+        if (!noTextUrl && base !== baseNoSuffix && !data[baseNoSuffix + '.webp'] && !data[baseNoSuffix + '.png'] && !data[baseNoSuffix + '.jpg']) {
+            noTextUrl = noTextMap.get(baseNoSuffix) || null;
+        }
         publicData[filename] = {
             ...meta,
             dateMillis,
