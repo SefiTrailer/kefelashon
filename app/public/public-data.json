@@ -5693,7 +5693,8 @@
         }
       ],
       "funny_caption": "פשוט התנהגות דוחה! שייקח את הסנדוויץ שהיא הכינה, יגיד תודה, ומקסימום לא יאכל...",
-      "dateMillis": 1721400048000
+      "dateMillis": 1721400048000,
+      "noTextUrl": "images-notext/אנטי פת.webp"
     },
     "אני גר IN.webp": {
       "title": "אני גר IN",
@@ -5750,7 +5751,8 @@
         }
       ],
       "funny_caption": "אם הוא נשמע ככה, אז הוא באמת צריך דחוף!",
-      "dateMillis": 1726348588000
+      "dateMillis": 1726348588000,
+      "noTextUrl": "images-notext/אני ציריך.webp"
     },
     "אני קופא.webp": {
       "title": "אני קופא",
@@ -18739,7 +18741,8 @@
       ],
       "funny_caption": "הם חלקו על שיטת הרב קלווין, לא יכול בחור שהוא אפס מוחלט!",
       "channel_posted_at": "2026-09-16T05:37:16Z",
-      "dateMillis": 1724425127000
+      "dateMillis": 1724425127000,
+      "noTextUrl": "images-notext/ישיבה של מעלה.webp"
     },
     "ישיבת העגווארטעס.webp": {
       "title": "ישיבת העגווארטעס",
@@ -30375,7 +30378,8 @@
         }
       ],
       "funny_caption": "הוא חתיכת בטטה, הוא לא עושה שום מסלול-שטח אמיתי...",
-      "dateMillis": 1724425470000
+      "dateMillis": 1724425470000,
+      "noTextUrl": "images-notext/נח על עמוד.webp"
     },
     "נחיל דבורים.webp": {
       "title": "נחיל דבורים",
@@ -31424,7 +31428,8 @@
         }
       ],
       "funny_caption": "הוא אף פעם לא משחק הוגן שבויים,",
-      "dateMillis": 1723128242000
+      "dateMillis": 1723128242000,
+      "noTextUrl": "images-notext/נשבה לשוא.webp"
     },
     "נשרקן.webp": {
       "title": "נשרקן",
@@ -34673,7 +34678,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/ערוב הדומם.webp"
     },
     "ערוב כובע.webp": {
       "title": "ערוב כובע",
@@ -37827,7 +37833,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/קולי קולות.webp"
     },
     "קולע מהחצי.webp": {
       "title": "קולע מהחצי",
@@ -43607,7 +43614,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/תא לח.webp"
     },
     "תא עלומה.webp": {
       "title": "תא עלומה",
