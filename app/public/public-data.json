@@ -12010,7 +12010,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/הלך לו המנוע.webp"
     },
     "הלם חמודות.webp": {
       "title": "הלם חמודות",
@@ -12093,7 +12094,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/המודח הראשון.webp"
     },
     "המוציא לחם מן הארץ.webp": {
       "title": "המוציא לחם מן הארץ",
@@ -12175,7 +12177,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/המחיר נמוך מידי.webp"
     },
     "המחירים בריצפה.webp": {
       "title": "המחירים בריצפה",
@@ -40209,7 +40212,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/רחפן.webp"
     },
     "ריח ירח.webp": {
       "title": "ריח ירח",
