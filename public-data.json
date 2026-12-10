@@ -9233,7 +9233,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/גיבוש חברתי.webp"
     },
     "גיוס כספים.webp": {
       "title": "גיוס כספים",
@@ -37250,7 +37251,8 @@
         }
       ],
       "funny_caption": "הראשונה הריחה קצת 'גז', השניה נבהלה מהמחשבה על הסכנה בשילוב עם 'חשמל'...",
-      "dateMillis": 1724424876000
+      "dateMillis": 1724424876000,
+      "noTextUrl": "images-notext/צריחת גז, צריחת חשמל.webp"
     },
     "צריחת יתר.webp": {
       "title": "צריחת יתר",
