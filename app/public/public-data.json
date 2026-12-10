@@ -3346,7 +3346,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/אבינו מלקינו זכור כי עפר אנחנו.webp"
     },
     "אבן ירושלמית.webp": {
       "title": "אבן ירושלמית",
@@ -25482,7 +25483,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/מל-שין.webp"
     },
     "מלאכת מהמר.webp": {
       "title": "מלאכת מהמר",
