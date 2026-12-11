@@ -42043,6 +42043,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1796849309932,
-    "source_cid": "b304263b0fea9a4c"
+    "source_cid": "b304263b0fea9a4c",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-09T20:51:03Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-09T20:51:17Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-09T20:51:24.074Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-09T20:51:57.786Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-09T20:52:09.577Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-09T20:52:27.276Z"
+      }
+    ]
+  },
+  "הרואה את הנולד.webp": {
+    "title": "הרואה את הנולד",
+    "explanation": "משחק לשון בין הפתגם המוכר 'איזהו חכם הרואה את הנולד' לבין המציאות המילולית: רופא נשים בשם ד\"ר חכם שממש מסתכל באולטרסאונד על תינוקות שעוד לא נולדו.",
+    "topic": "פתגמים וביטויים, מקצועות ועבודה, רפואה, הומור ופנאי, משחקי לשון",
+    "funny_caption": "",
+    "isApproved": false,
+    "isAIGenerated": true,
+    "createdAt": 1796886288751,
+    "source_cid": "6f0c3dafda86df8c"
   }
 }

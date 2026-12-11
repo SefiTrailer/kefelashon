@@ -7570,7 +7570,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/ביצה הלומה.webp"
     },
     "ביצה טרופה.webp": {
       "title": "ביצה טרופה",
@@ -8038,7 +8039,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/בלע רינה.webp"
     },
     "במבה חרטא.webp": {
       "title": "במבה חרטא",
@@ -8120,7 +8122,8 @@
           "inferred_from_website": true
         }
       ],
-      "dateMillis": 1772468311000
+      "dateMillis": 1772468311000,
+      "noTextUrl": "images-notext/בני ברבי.webp"
     },
     "בניחוח מאסק.webp": {
       "title": "בניחוח מאסק",
