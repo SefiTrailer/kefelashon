@@ -42090,6 +42090,43 @@
     "funny_caption": "אין לתאר איזה שיעור נפלא החשמונאים מלמדים!",
     "isApproved": true,
     "isAIGenerated": true,
-    "createdAt": 1796995960067
+    "createdAt": 1796995960067,
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-11T13:34:34Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-11T13:34:47Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-11T13:34:53.175Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-11T13:35:30.425Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-11T13:35:42.191Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-11T13:35:59.374Z"
+      }
+    ]
+  },
+  "אנחה עושה מצווה.webp": {
+    "title": "אנחה עושה מצווה",
+    "explanation": "המשחק משלב בין \"אנחה\" במובן של נאנקים מכובד משא הקניות הכבד, לבין \"עושה מצווה\" במובן של מצוות צדקה או מעשה טוב.",
+    "topic": "יהדות ומסורת, בית ויומיום, הומור ופנאי, פתגמים וביטויים",
+    "funny_caption": "הוא עוזר לזקן תוך כדי אנחה ירושלמית טיפוסית",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1796996215004
   }
 }
