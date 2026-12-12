@@ -94,6 +94,7 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
     }, [initialTopic, tagStats.tags]);
 
     const [step, setStep] = useState(1); // 1 | 2 | 3
+    const [mobileSubStep, setMobileSubStep] = useState('settings'); // 'settings' | 'images' (mobile step 1)
     const [activeFilterTag, setActiveFilterTag] = useState(defaultTopic);
     const [filterSearch, setFilterSearch] = useState('');
     const [tagPage, setTagPage] = useState(0);
@@ -111,6 +112,7 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
     useEffect(() => {
         if (!isOpen) return;
         setStep(1);
+        setMobileSubStep('settings');
         setActiveFilterTag(defaultTopic);
         setFilterSearch('');
         setTagPage(0);
@@ -755,9 +757,42 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                     {/* STEP 1: Tag/Topic Filter + Specific Image Multi-Select (Responsive) */}
                     {step === 1 && (
                         <div className="flex-1 min-h-0 flex flex-col gap-2 sm:gap-2.5 overflow-hidden">
+                            {/* Mobile Sub-step toggle: Settings/Tags vs Image Selection */}
+                            <div className="flex sm:hidden items-center p-1 bg-slate-800/80 rounded-xl border border-white/10 shrink-0 gap-1">
+                                <button
+                                    type="button"
+                                    onClick={() => setMobileSubStep('settings')}
+                                    className={`flex-1 py-1 px-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
+                                        mobileSubStep === 'settings'
+                                            ? 'bg-gradient-to-r from-pink-500 to-purple-500 text-white shadow'
+                                            : 'text-slate-400 hover:text-white'
+                                    }`}
+                                >
+                                    <span>⚙️</span>
+                                    <span>א. הגדרות ונושאים</span>
+                                </button>
+                                <button
+                                    type="button"
+                                    onClick={() => setMobileSubStep('images')}
+                                    className={`flex-1 py-1 px-2 rounded-lg text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
+                                        mobileSubStep === 'images'
+                                            ? 'bg-gradient-to-r from-pink-500 to-purple-500 text-white shadow'
+                                            : 'text-slate-400 hover:text-white'
+                                    }`}
+                                >
+                                    <span>🖼️</span>
+                                    <span>ב. בחירת תמונות</span>
+                                    <span className="text-[10px] bg-white/20 px-1.5 py-0.2 rounded-full tabular-nums">
+                                        {orderedFiles.length}
+                                    </span>
+                                </button>
+                            </div>
+
                             <div className="flex flex-col md:grid md:grid-cols-[265px_1fr] gap-2 sm:gap-2.5 flex-1 min-h-0 overflow-hidden">
                                 {/* Right Panel: Filter Tags & Mode */}
-                                <div className="flex flex-col gap-1.5 sm:gap-2 bg-slate-800/40 p-1.5 sm:p-2.5 rounded-xl sm:rounded-2xl border border-white/10 shrink-0 max-h-[110px] sm:max-h-none overflow-hidden">
+                                <div className={`flex flex-col gap-2 bg-slate-800/40 p-2.5 sm:p-3 rounded-xl sm:rounded-2xl border border-white/10 shrink-0 overflow-hidden ${
+                                    mobileSubStep === 'settings' ? 'flex-1 min-h-0' : 'hidden sm:flex sm:flex-1'
+                                }`}>
                                     <div className="relative shrink-0">
                                         <Search size={13} className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none" />
                                         <input
@@ -765,11 +800,11 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                             value={filterSearch}
                                             onChange={(e) => setFilterSearch(e.target.value)}
                                             placeholder="סנן לפי תגית או שם..."
-                                            className="w-full bg-slate-900/90 border border-white/15 rounded-xl pr-8 pl-2.5 py-0.5 sm:py-1.5 text-xs text-white placeholder:text-slate-400 outline-none focus:border-pink-400"
+                                            className="w-full bg-slate-900/90 border border-white/15 rounded-xl pr-8 pl-2.5 py-1.5 text-xs text-white placeholder:text-slate-400 outline-none focus:border-pink-400"
                                         />
                                     </div>
 
-                                    <div className="flex items-center justify-between text-[10px] sm:text-[11px] text-slate-300 shrink-0">
+                                    <div className="flex items-center justify-between text-xs text-slate-300 shrink-0">
                                         <span className="font-bold">נושאים ותיוגים:</span>
                                         {totalTagPages > 1 && (
                                             <div className="flex items-center gap-1 tabular-nums">
@@ -778,9 +813,9 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                                     disabled={tagPage === 0}
                                                     onClick={() => setTagPage(p => Math.max(0, p - 1))}
                                                     aria-label="עמוד תגיות קודם"
-                                                    className="p-0.5 rounded-full bg-white/10 hover:bg-white/20 disabled:opacity-30"
+                                                    className="p-1 rounded-full bg-white/10 hover:bg-white/20 disabled:opacity-30"
                                                 >
-                                                    <ChevronRight size={12} />
+                                                    <ChevronRight size={13} />
                                                 </button>
                                                 <span>{tagPage + 1}/{totalTagPages}</span>
                                                 <button
@@ -788,21 +823,21 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                                     disabled={tagPage >= totalTagPages - 1}
                                                     onClick={() => setTagPage(p => Math.min(totalTagPages - 1, p + 1))}
                                                     aria-label="עמוד תגיות הבא"
-                                                    className="p-0.5 rounded-full bg-white/10 hover:bg-white/20 disabled:opacity-30"
+                                                    className="p-1 rounded-full bg-white/10 hover:bg-white/20 disabled:opacity-30"
                                                 >
-                                                    <ChevronLeft size={12} />
+                                                    <ChevronLeft size={13} />
                                                 </button>
                                             </div>
                                         )}
                                     </div>
 
-                                    <div className="flex-1 min-h-0 flex flex-wrap content-start gap-1 overflow-y-auto sm:overflow-hidden">
+                                    <div className="flex-1 min-h-0 flex flex-wrap content-start gap-1.5 overflow-y-auto no-scrollbar">
                                         <button
                                             type="button"
                                             aria-pressed={activeFilterTag === '__ALL__'}
                                             onClick={() => setActiveFilterTag('__ALL__')}
                                             style={{ WebkitTapHighlightColor: 'transparent' }}
-                                            className={`px-2 py-0.5 rounded-full border text-[11px] transition-colors ${
+                                            className={`px-2.5 py-1 rounded-full border text-xs transition-colors ${
                                                 activeFilterTag === '__ALL__'
                                                     ? 'bg-emerald-500/25 border-emerald-400 text-white font-bold'
                                                     : 'bg-slate-800/80 border-white/10 text-slate-300 hover:bg-slate-700'
@@ -819,14 +854,14 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                                     aria-pressed={active}
                                                     onClick={() => setActiveFilterTag(t.name)}
                                                     style={{ WebkitTapHighlightColor: 'transparent' }}
-                                                    className={`px-2 py-0.5 rounded-full border text-[11px] transition-colors flex items-center gap-1 ${
+                                                    className={`px-2.5 py-1 rounded-full border text-xs transition-colors flex items-center gap-1.5 ${
                                                         active
                                                             ? 'bg-pink-500/30 border-pink-400 text-white font-bold'
                                                             : 'bg-slate-800/80 border-white/10 text-slate-300 hover:bg-slate-700'
                                                     }`}
                                                 >
-                                                    <span className="truncate max-w-[115px]">{t.name}</span>
-                                                    <span className="text-[9px] text-slate-300/80 tabular-nums">
+                                                    <span className="truncate max-w-[125px]">{t.name}</span>
+                                                    <span className="text-[10px] text-slate-300/80 tabular-nums">
                                                         {t.total}{t.noTextCount > 0 ? `·🧩${t.noTextCount}` : ''}
                                                     </span>
                                                 </button>
@@ -834,20 +869,20 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                         })}
                                     </div>
 
-                                    {/* Mode selector compact */}
-                                    <div className="grid grid-cols-2 gap-1.5 pt-1 sm:pt-1.5 border-t border-white/10 shrink-0">
+                                    {/* Mode selector */}
+                                    <div className="grid grid-cols-2 gap-2 pt-2 border-t border-white/10 shrink-0">
                                         <button
                                             type="button"
                                             aria-pressed={printMode === 'notext'}
                                             onClick={() => setPrintMode('notext')}
                                             style={{ WebkitTapHighlightColor: 'transparent' }}
-                                            className={`p-1 sm:p-1.5 rounded-xl border text-center text-[10px] sm:text-[11px] font-bold transition-colors flex items-center justify-center gap-1 ${
+                                            className={`p-2 rounded-xl border text-center text-xs font-bold transition-colors flex items-center justify-center gap-1.5 ${
                                                 printMode === 'notext'
                                                     ? 'bg-pink-500/25 border-pink-400 text-white'
                                                     : 'bg-slate-800/70 border-white/10 text-slate-300'
                                             }`}
                                         >
-                                            <Sparkles size={12} className="text-pink-400" />
+                                            <Sparkles size={14} className="text-pink-400" />
                                             <span>🧩 חידות</span>
                                         </button>
                                         <button
@@ -855,32 +890,46 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                             aria-pressed={printMode === 'withtext'}
                                             onClick={() => setPrintMode('withtext')}
                                             style={{ WebkitTapHighlightColor: 'transparent' }}
-                                            className={`p-1 sm:p-1.5 rounded-xl border text-center text-[10px] sm:text-[11px] font-bold transition-colors flex items-center justify-center gap-1 ${
+                                            className={`p-2 rounded-xl border text-center text-xs font-bold transition-colors flex items-center justify-center gap-1.5 ${
                                                 printMode === 'withtext'
                                                     ? 'bg-cyan-500/25 border-cyan-400 text-white'
                                                     : 'bg-slate-800/70 border-white/10 text-slate-300'
                                             }`}
                                         >
-                                            <BookOpen size={12} className="text-cyan-400" />
+                                            <BookOpen size={14} className="text-cyan-400" />
                                             <span>💬 עם כיתוב</span>
                                         </button>
                                     </div>
 
                                     {printMode === 'notext' && (
-                                        <label className="flex items-center gap-1.5 cursor-pointer text-[10px] sm:text-[11px] text-slate-200 shrink-0">
+                                        <label className="flex items-center gap-2 cursor-pointer text-xs text-slate-200 shrink-0">
                                             <input
                                                 type="checkbox"
                                                 checked={onlyWithNoText}
                                                 onChange={(e) => setOnlyWithNoText(e.target.checked)}
-                                                className="w-3.5 h-3.5 accent-pink-500 shrink-0"
+                                                className="w-4 h-4 accent-pink-500 shrink-0"
                                             />
                                             <span className="truncate">רק עם גרסה ללא כיתוב ({tagStats.totalWithNoText})</span>
                                         </label>
                                     )}
+
+                                    {/* Mobile: button to advance to image picking */}
+                                    <div className="sm:hidden pt-2 border-t border-white/10 shrink-0">
+                                        <button
+                                            type="button"
+                                            onClick={() => setMobileSubStep('images')}
+                                            className="w-full py-2 px-3 rounded-xl bg-pink-500/30 hover:bg-pink-500/40 border border-pink-400 text-white font-bold text-xs flex items-center justify-center gap-1.5"
+                                        >
+                                            <span>עבור לבחירת תמונות</span>
+                                            <ChevronLeft size={15} />
+                                        </button>
+                                    </div>
                                 </div>
 
                                 {/* Left Panel: Visual Multi-Select Image Picker */}
-                                <div className="flex flex-col gap-1.5 sm:gap-2 bg-slate-950/50 p-2 sm:p-2.5 rounded-xl sm:rounded-2xl border border-white/10 flex-1 min-h-0 overflow-hidden">
+                                <div className={`flex flex-col gap-1.5 sm:gap-2 bg-slate-950/50 p-2 sm:p-2.5 rounded-xl sm:rounded-2xl border border-white/10 flex-1 min-h-0 overflow-hidden ${
+                                    mobileSubStep === 'images' ? 'flex' : 'hidden sm:flex'
+                                }`}>
                                     <div className="flex flex-wrap items-center justify-between gap-1.5 shrink-0">
                                         <span className="text-xs font-bold text-slate-200 truncate">
                                             {activeFilterTag === '__ALL__' ? 'כל הגלריה' : activeFilterTag} ({browseCandidates.length})
@@ -980,20 +1029,31 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                             </div>
 
                             <div className="flex items-center justify-between pt-2 border-t border-white/10 shrink-0">
-                                <div className="flex items-center gap-1.5 text-xs sm:text-sm font-bold text-emerald-400">
-                                    <CheckCircle2 size={17} />
-                                    <span>נבחרו {orderedFiles.length} תמונות להדפסה (ניתן לשלב מכמה נושאים)</span>
+                                <div className="flex items-center gap-1.5 text-xs sm:text-sm font-bold text-emerald-400 truncate">
+                                    <CheckCircle2 size={17} className="shrink-0" />
+                                    <span className="truncate">נבחרו {orderedFiles.length} תמונות להדפסה</span>
                                 </div>
-                                <button
-                                    type="button"
-                                    disabled={orderedFiles.length === 0}
-                                    onClick={() => setStep(2)}
-                                    style={{ WebkitTapHighlightColor: 'transparent' }}
-                                    className={`px-4 py-2 rounded-full font-bold text-xs sm:text-sm flex items-center gap-1.5 transition-all bg-gradient-to-r ${theme?.frameGrad || 'from-pink-500 to-purple-500'} text-white shadow-lg hover:scale-105 active:scale-95 disabled:opacity-40 disabled:pointer-events-none`}
-                                >
-                                    <span>המשך לסידור</span>
-                                    <ChevronLeft size={16} />
-                                </button>
+                                <div className="flex items-center gap-1.5 shrink-0">
+                                    {mobileSubStep === 'images' && (
+                                        <button
+                                            type="button"
+                                            onClick={() => setMobileSubStep('settings')}
+                                            className="sm:hidden px-2.5 py-1.5 rounded-full border border-white/20 text-slate-300 text-xs font-semibold"
+                                        >
+                                            חזרה להגדרות
+                                        </button>
+                                    )}
+                                    <button
+                                        type="button"
+                                        disabled={orderedFiles.length === 0}
+                                        onClick={() => setStep(2)}
+                                        style={{ WebkitTapHighlightColor: 'transparent' }}
+                                        className={`px-3.5 sm:px-4 py-1.5 sm:py-2 rounded-full font-bold text-xs sm:text-sm flex items-center gap-1.5 transition-all bg-gradient-to-r ${theme?.frameGrad || 'from-pink-500 to-purple-500'} text-white shadow-lg hover:scale-105 active:scale-95 disabled:opacity-40 disabled:pointer-events-none`}
+                                    >
+                                        <span>המשך לסידור</span>
+                                        <ChevronLeft size={16} />
+                                    </button>
+                                </div>
                             </div>
                         </div>
                     )}

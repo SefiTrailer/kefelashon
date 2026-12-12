@@ -1852,118 +1852,118 @@ export default function PublicGallery({ images, metadata }) {
 
                 {/* Mobile: Dynamic Tabs Section */}
                 {isMobile && (
-                    <div ref={sidebarRef} className={`w-full shrink-0 flex flex-col backdrop-blur-xl border rounded-3xl relative h-full max-h-full min-h-0 overflow-y-auto no-scrollbar transition-colors duration-300 ${theme.sidebarBgCls} ${activeMobileTab === 'gallery' ? 'hidden' : 'flex'}`}>
+                    <div ref={sidebarRef} className={`w-full shrink-0 flex flex-col backdrop-blur-xl border rounded-3xl relative h-full max-h-full min-h-0 overflow-hidden transition-colors duration-300 ${theme.sidebarBgCls} ${activeMobileTab === 'gallery' ? 'hidden' : 'flex'}`}>
                         <div className="absolute inset-0 bg-gradient-to-br from-white/5 to-transparent pointer-events-none rounded-3xl" />
-                        <div className="flex flex-col items-center justify-between flex-1 w-full p-2.5 sm:p-4 min-h-full gap-2">
-                            <div className="flex flex-col items-center w-full flex-1 justify-start">
-                                <div className={`flex flex-col items-center flex-1 border rounded-2xl p-2.5 sm:p-3.5 shadow-xl w-full text-right dir-rtl justify-evenly ${theme.sidebarSubBoxCls}`}>
-                                    <img src="./logo.webp" alt="כפלשון" className="h-[clamp(52px,10vh,75px)] object-contain mb-1 drop-shadow-[0_0_15px_rgba(236,72,153,0.35)]" onError={(e) => { e.target.onerror = null; e.target.src = './logo.png'; }} />
-                                    <div className={`leading-snug text-center font-medium text-xs sm:text-sm ${theme.sidebarMutedTextCls}`}>
+                        <div className="flex flex-col items-center justify-between flex-1 w-full p-2.5 sm:p-3 h-full overflow-hidden">
+                            <div className="flex flex-col items-center w-full flex-1 justify-start min-h-0 overflow-hidden">
+                                <div className={`flex flex-col items-center flex-1 border rounded-2xl p-2.5 sm:p-3 shadow-xl w-full text-right dir-rtl justify-between min-h-0 overflow-hidden ${theme.sidebarSubBoxCls}`}>
+                                    <img src="./logo.webp" alt="כפלשון" className="h-[clamp(58px,11vh,80px)] object-contain drop-shadow-[0_0_18px_rgba(236,72,153,0.38)]" onError={(e) => { e.target.onerror = null; e.target.src = './logo.png'; }} />
+                                    <div className={`leading-relaxed text-center font-medium text-[clamp(12px,3.3vw,14px)] ${theme.sidebarMutedTextCls}`}>
                                         ברוכים הבאים ל<strong className={`mx-1 drop-shadow-sm ${theme.sidebarStrongTextCls}`}>'כפלשון'</strong>!
                                         <br />
                                         <span>
                                             <span className="mr-[3px]">{shuffledImages.length}</span> איורים דיגיטליים ויצירות AI הממחישים ביטויים, כפל לשון ומשחקי מילים בעברית – להעלות חיוך ולחגוג את השפה.
                                         </span>
                                         <br />
-                                        <span className={`font-semibold flex items-center justify-center gap-1 mt-0.5 text-[11px] sm:text-xs ${theme.sidebarAccentTextCls}`}>הכל ביצירת מוחי הקודח... 😊</span>
-                                        <span className={`flex items-center justify-center gap-1.5 font-bold mt-0.5 text-xs sm:text-sm ${theme.sidebarNameTextCls}`}>
+                                        <span className={`font-semibold flex items-center justify-center gap-1.5 mt-0.5 ${theme.sidebarAccentTextCls}`}>הכל ביצירת מוחי הקודח... 😊</span>
+                                        <span className={`flex items-center justify-center gap-2 font-bold mt-0.5 ${theme.sidebarNameTextCls}`}>
                                             ספי רייכקינד
-                                            <a href="https://www.linkedin.com/in/sefi-riechkind-679b67136" target="_blank" rel="noreferrer" className="text-[#0077b5] hover:text-white hover:bg-[#0077b5] transition-all hover:scale-110 drop-shadow-md border border-[#0077b5] rounded-md flex items-center justify-center bg-white/10 w-6 h-6 shrink-0" title="לינקדאין">
-                                                <Linkedin size={14} fill="currentColor" strokeWidth={1} />
+                                            <a href="https://www.linkedin.com/in/sefi-riechkind-679b67136" target="_blank" rel="noreferrer" className="text-[#0077b5] hover:text-white hover:bg-[#0077b5] transition-all hover:scale-110 drop-shadow-md border border-[#0077b5] rounded-lg flex items-center justify-center bg-white/10 w-7 h-7 shrink-0" title="לינקדאין">
+                                                <Linkedin size={16} fill="currentColor" strokeWidth={1} />
                                             </a>
                                         </span>
                                     </div>
-                                    <div className="grid grid-cols-2 gap-1.5 w-full mt-1.5">
+                                    <div className="grid grid-cols-2 gap-2 w-full mt-1">
                                         {riddlesCount > 0 && (
                                             <button
                                                 type="button"
                                                 aria-pressed={riddlesOnly}
                                                 onClick={() => toggleRiddlesOnly(true)}
                                                 style={{ WebkitTapHighlightColor: 'transparent' }}
-                                                className={`flex items-center justify-between rounded-xl px-2 py-1.5 text-right transition-all active:scale-[0.98] border ${
+                                                className={`flex flex-col justify-between rounded-2xl p-2 text-right transition-all active:scale-[0.98] border ${
                                                     riddlesOnly
-                                                        ? 'bg-gradient-to-br from-amber-400 via-orange-500 to-pink-500 text-slate-950 border-amber-200/80 shadow-md'
+                                                        ? 'bg-gradient-to-br from-amber-400 via-orange-500 to-pink-500 text-slate-950 border-amber-200/80 shadow-lg'
                                                         : theme.isLight
                                                             ? 'bg-gradient-to-br from-fuchsia-100 via-purple-100 to-amber-100 text-slate-900 border-amber-400/70 shadow-sm'
-                                                            : 'bg-gradient-to-br from-fuchsia-600/30 via-purple-600/30 to-amber-500/30 text-white border-amber-400/50 shadow-md'
+                                                            : 'bg-gradient-to-br from-fuchsia-600/30 via-purple-600/30 to-amber-500/30 text-white border-amber-400/50 shadow-lg'
                                                 }`}
                                             >
-                                                <div className="flex items-center gap-1.5 min-w-0">
-                                                    <span className={`w-5 h-5 rounded-md flex items-center justify-center shrink-0 ${
+                                                <div className="flex items-center justify-between w-full mb-1">
+                                                    <span className={`w-6 h-6 rounded-lg flex items-center justify-center ${
                                                         riddlesOnly ? 'bg-slate-950/15 text-slate-950' : theme.isLight ? 'bg-amber-500/25 text-amber-900' : 'bg-amber-400/20 text-amber-300'
                                                     }`}>
-                                                        {riddlesOnly ? <Sparkles size={12} /> : <Puzzle size={12} />}
+                                                        {riddlesOnly ? <Sparkles size={14} /> : <Puzzle size={14} />}
                                                     </span>
-                                                    <div className="leading-none min-w-0">
-                                                        <div className="font-bold text-[11px] truncate">{riddlesOnly ? 'חידות פעיל' : 'מצב חידות'}</div>
-                                                        <div className={`text-[9px] truncate ${riddlesOnly ? 'text-slate-900/80' : theme.isLight ? 'text-slate-700' : 'text-amber-100/80'}`}>ללא כיתוב</div>
-                                                    </div>
+                                                    <span className={`px-1.5 py-0.5 rounded-full text-[10px] font-extrabold ${
+                                                        riddlesOnly ? 'bg-slate-950/20 text-slate-950' : theme.isLight ? 'bg-amber-500/20 text-amber-900' : 'bg-amber-400/25 text-amber-200'
+                                                    }`}>
+                                                        {riddlesOnly ? 'הצג הכל ✕' : riddlesCount}
+                                                    </span>
                                                 </div>
-                                                <span className={`px-1.5 py-0.5 rounded-full text-[9px] font-extrabold shrink-0 ${
-                                                    riddlesOnly ? 'bg-slate-950/20 text-slate-950' : theme.isLight ? 'bg-amber-500/20 text-amber-900' : 'bg-amber-400/25 text-amber-200'
-                                                }`}>
-                                                    {riddlesOnly ? '✕' : riddlesCount}
-                                                </span>
+                                                <div className="leading-tight">
+                                                    <div className="font-bold text-xs truncate">{riddlesOnly ? 'חידות פעיל' : 'מצב חידות'}</div>
+                                                    <div className={`text-[10px] truncate ${riddlesOnly ? 'text-slate-900/80' : theme.isLight ? 'text-slate-700' : 'text-amber-100/80'}`}>ללא כיתוב</div>
+                                                </div>
                                             </button>
                                         )}
                                         <button
                                             type="button"
                                             onClick={() => setIsPrintDialogOpen(true)}
                                             style={{ WebkitTapHighlightColor: 'transparent' }}
-                                            className={`flex items-center justify-between rounded-xl px-2 py-1.5 text-right transition-all active:scale-[0.98] border ${
+                                            className={`flex flex-col justify-between rounded-2xl p-2 text-right transition-all active:scale-[0.98] border ${
                                                 riddlesCount === 0 ? 'col-span-2' : ''
                                             } ${
                                                 theme.isLight
                                                     ? 'bg-gradient-to-br from-sky-100 via-indigo-100 to-cyan-100 text-slate-900 border-sky-400/70 shadow-sm'
-                                                    : 'bg-gradient-to-br from-sky-600/30 via-indigo-600/30 to-cyan-500/30 text-white border-sky-400/45 shadow-md'
+                                                    : 'bg-gradient-to-br from-sky-600/30 via-indigo-600/30 to-cyan-500/30 text-white border-sky-400/45 shadow-lg'
                                             }`}
                                         >
-                                            <div className="flex items-center gap-1.5 min-w-0">
-                                                <span className={`w-5 h-5 rounded-md flex items-center justify-center shrink-0 ${theme.isLight ? 'bg-sky-500/25 text-sky-900' : 'bg-sky-400/20 text-sky-300'}`}>
-                                                    <Printer size={12} />
+                                            <div className="flex items-center justify-between w-full mb-1">
+                                                <span className={`w-6 h-6 rounded-lg flex items-center justify-center ${theme.isLight ? 'bg-sky-500/25 text-sky-900' : 'bg-sky-400/20 text-sky-300'}`}>
+                                                    <Printer size={14} />
                                                 </span>
-                                                <div className="leading-none min-w-0">
-                                                    <div className="font-bold text-[11px] truncate">חוברת PDF</div>
-                                                    <div className={`text-[9px] truncate ${theme.isLight ? 'text-slate-700' : 'text-sky-100/80'}`}>הדפסה לפי נושא</div>
-                                                </div>
+                                                <span className={`px-1.5 py-0.5 rounded-full text-[10px] font-bold ${theme.isLight ? 'bg-sky-500/20 text-sky-900' : 'bg-sky-400/20 text-sky-200'}`}>
+                                                    PDF
+                                                </span>
                                             </div>
-                                            <span className={`px-1.5 py-0.5 rounded-full text-[9px] font-bold shrink-0 ${theme.isLight ? 'bg-sky-500/20 text-sky-900' : 'bg-sky-400/20 text-sky-200'}`}>
-                                                PDF
-                                            </span>
+                                            <div className="leading-tight">
+                                                <div className="font-bold text-xs truncate">חוברת PDF</div>
+                                                <div className={`text-[10px] truncate ${theme.isLight ? 'text-slate-700' : 'text-sky-100/80'}`}>הדפסה לפי נושא</div>
+                                            </div>
                                         </button>
                                     </div>
                                     <div className="w-full mt-1.5">
-                                        <a href="https://links.payboxapp.com/pKXjNclWz1b" target="_blank" rel="noreferrer" className="flex items-center justify-between w-full rounded-xl overflow-hidden shadow-md px-2.5 py-1.5" style={{ background: 'linear-gradient(135deg, #0096CC 0%, #00AEEF 50%, #00C8F0 100%)' }}>
+                                        <a href="https://links.payboxapp.com/pKXjNclWz1b" target="_blank" rel="noreferrer" className="flex items-center justify-between w-full rounded-2xl overflow-hidden shadow-lg p-2 sm:p-2.5" style={{ background: 'linear-gradient(135deg, #0096CC 0%, #00AEEF 50%, #00C8F0 100%)' }}>
                                             <div className="flex flex-col items-center text-center leading-tight flex-1">
-                                                <span className="text-white font-bold text-xs">תנו טיפ בפייבוקס 💙</span>
-                                                <span className="text-white/80 font-medium text-[9px]">האתר חינמי - תמכו בו!</span>
+                                                <span className="text-white font-bold text-xs sm:text-sm">תנו טיפ בפייבוקס 💙</span>
+                                                <span className="text-white/80 font-medium text-[10px]">האתר חינמי - תמכו בו!</span>
                                             </div>
-                                            <img src="./paybox-logo.webp" alt="Paybox" className="h-5 w-auto shrink-0 brightness-0 invert" onError={(e) => { e.target.onerror = null; e.target.src = './paybox-logo.png'; }} />
+                                            <img src="./paybox-logo.webp" alt="Paybox" className="h-6 w-auto shrink-0 brightness-0 invert" onError={(e) => { e.target.onerror = null; e.target.src = './paybox-logo.png'; }} />
                                         </a>
                                     </div>
                                 </div>
                             </div>
-                            <div className={`flex flex-col items-center w-full shrink-0 gap-1.5 ${theme.sidebarMutedTextCls}`}>
-                                <div className="flex flex-row items-stretch gap-1.5 w-full px-1">
-                                    <div className="relative group cursor-pointer rounded-xl shadow-md bg-white overflow-hidden flex-1 flex items-center justify-center border-2 border-white/80 aspect-square max-h-[90px]" onClick={handleQRCodeClick}>
+                            <div className={`flex flex-col items-center w-full shrink-0 gap-1 mt-1.5 ${theme.sidebarMutedTextCls}`}>
+                                <div className="flex flex-row items-stretch gap-2 w-full px-1">
+                                    <div className="relative group cursor-pointer rounded-2xl shadow-lg bg-white overflow-hidden flex-1 flex items-center justify-center border-2 border-white/80 aspect-square max-h-[82px]" onClick={handleQRCodeClick}>
                                         <img src="./qrcode.webp" alt="QR Code" className="w-full h-full object-contain" onError={(e) => { e.target.onerror = null; e.target.src = './qrcode.png'; }} />
                                         <div className="absolute inset-0 bg-black/75 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col items-center justify-center text-white backdrop-blur-sm z-10">
-                                            <Share2 size={18} className="mb-0.5 text-pink-400" />
-                                            <span className="text-[9px] font-bold text-center leading-tight">לשיתוף לחץ כאן</span>
+                                            <Share2 size={20} className="mb-0.5 text-pink-400" />
+                                            <span className="text-[10px] font-bold text-center leading-tight">לשיתוף לחץ כאן</span>
                                         </div>
                                     </div>
-                                    <div className="flex flex-col gap-1.5 flex-1 max-h-[90px]">
-                                        <a href="https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20" target="_blank" rel="noreferrer" className="group flex items-center justify-center gap-1.5 flex-1 text-[#128C7E] border-2 border-[#128C7E] rounded-xl py-0.5">
+                                    <div className="flex flex-col gap-1.5 flex-1 max-h-[82px]">
+                                        <a href="https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20" target="_blank" rel="noreferrer" className="group flex flex-col items-center justify-center flex-1 text-[#128C7E] border-2 border-[#128C7E] rounded-xl py-0.5">
                                             <MessageCircle size={18} strokeWidth={1.5} />
-                                            <span className="font-bold text-xs">ערוץ</span>
+                                            <span className="font-bold text-xs leading-none mt-0.5">ערוץ</span>
                                         </a>
-                                        <a href="https://chat.whatsapp.com/LN6nwJ8cYiLHaj5uhTum9P" target="_blank" rel="noreferrer" className="group flex items-center justify-center gap-1.5 flex-1 text-[#25D366] border-2 border-[#25D366] rounded-xl py-0.5">
+                                        <a href="https://chat.whatsapp.com/LN6nwJ8cYiLHaj5uhTum9P" target="_blank" rel="noreferrer" className="group flex flex-col items-center justify-center flex-1 text-[#25D366] border-2 border-[#25D366] rounded-xl py-0.5">
                                             <MessageCircle size={18} strokeWidth={1.5} />
-                                            <span className="font-bold text-xs">קבוצה</span>
+                                            <span className="font-bold text-xs leading-none mt-0.5">קבוצה</span>
                                         </a>
                                     </div>
                                 </div>
-                                <p className={`italic font-medium px-1 text-center leading-snug text-[10px] ${theme.sidebarFooterNoteCls}`}>
+                                <p className={`italic font-medium px-2 text-center leading-tight text-[11px] mt-0.5 ${theme.sidebarFooterNoteCls}`}>
                                     אם יש לכם רעיון ליצירה, אל תהססו ליצור בעצמכם!<br />
                                     עזרה תמיד תינתן... צרו קשר באישי 
                                     <a 
@@ -1972,7 +1972,7 @@ export default function PublicGallery({ images, metadata }) {
                                       rel="noreferrer"
                                       className="inline-flex align-middle mr-1 text-[#25D366] hover:scale-110 transition-transform"
                                     >
-                                      <MessageCircle size={12} fill="currentColor" stroke="white" strokeWidth={1} />
+                                      <MessageCircle size={13} fill="currentColor" stroke="white" strokeWidth={1} />
                                     </a>
                                 </p>
                             </div>
