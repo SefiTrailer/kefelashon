@@ -807,25 +807,25 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                     <div className="flex items-center justify-between text-xs text-slate-300 shrink-0">
                                         <span className="font-bold">נושאים ותיוגים:</span>
                                         {totalTagPages > 1 && (
-                                            <div className="flex items-center gap-1 tabular-nums">
+                                            <div className="flex items-center gap-1.5 tabular-nums">
                                                 <button
                                                     type="button"
                                                     disabled={tagPage === 0}
                                                     onClick={() => setTagPage(p => Math.max(0, p - 1))}
                                                     aria-label="עמוד תגיות קודם"
-                                                    className="p-1 rounded-full bg-white/10 hover:bg-white/20 disabled:opacity-30"
+                                                    className="px-2 py-1 rounded-lg bg-white/15 hover:bg-white/25 border border-white/25 text-white disabled:opacity-30 flex items-center justify-center active:scale-95 transition-all"
                                                 >
-                                                    <ChevronRight size={13} />
+                                                    <ChevronRight size={15} />
                                                 </button>
-                                                <span>{tagPage + 1}/{totalTagPages}</span>
+                                                <span className="font-bold text-white text-xs min-w-[38px] text-center">{tagPage + 1} / {totalTagPages}</span>
                                                 <button
                                                     type="button"
                                                     disabled={tagPage >= totalTagPages - 1}
                                                     onClick={() => setTagPage(p => Math.min(totalTagPages - 1, p + 1))}
                                                     aria-label="עמוד תגיות הבא"
-                                                    className="p-1 rounded-full bg-white/10 hover:bg-white/20 disabled:opacity-30"
+                                                    className="px-2 py-1 rounded-lg bg-white/15 hover:bg-white/25 border border-white/25 text-white disabled:opacity-30 flex items-center justify-center active:scale-95 transition-all"
                                                 >
-                                                    <ChevronLeft size={13} />
+                                                    <ChevronLeft size={15} />
                                                 </button>
                                             </div>
                                         )}
@@ -931,15 +931,15 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                     mobileSubStep === 'images' ? 'flex' : 'hidden sm:flex'
                                 }`}>
                                     <div className="flex flex-wrap items-center justify-between gap-1.5 shrink-0">
-                                        <span className="text-xs font-bold text-slate-200 truncate">
+                                        <span className="text-xs sm:text-sm font-bold text-slate-200 truncate">
                                             {activeFilterTag === '__ALL__' ? 'כל הגלריה' : activeFilterTag} ({browseCandidates.length})
                                         </span>
-                                        <div className="flex items-center gap-1.5 text-[11px]">
+                                        <div className="flex items-center gap-1.5 text-xs">
                                             <button
                                                 type="button"
                                                 disabled={browseCandidates.length === 0}
                                                 onClick={selectAllInBrowse}
-                                                className="px-2 py-0.5 rounded-full bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/40 text-emerald-200 font-bold disabled:opacity-35"
+                                                className="px-2.5 py-1 rounded-full bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-400/40 text-emerald-200 font-bold disabled:opacity-35"
                                             >
                                                 + בחר הכל מכאן
                                             </button>
@@ -947,33 +947,10 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                                 type="button"
                                                 disabled={orderedFiles.length === 0}
                                                 onClick={clearAllSelected}
-                                                className="px-2 py-0.5 rounded-full bg-rose-500/20 hover:bg-rose-500/30 border border-rose-400/35 text-rose-200 font-bold disabled:opacity-35"
+                                                className="px-2.5 py-1 rounded-full bg-rose-500/20 hover:bg-rose-500/30 border border-rose-400/35 text-rose-200 font-bold disabled:opacity-35"
                                             >
                                                 נקה בחירה
                                             </button>
-                                            {totalPickerPages > 1 && (
-                                                <div className="flex items-center gap-1 border-r border-white/15 pr-1.5 tabular-nums">
-                                                    <button
-                                                        type="button"
-                                                        disabled={pickerPage === 0}
-                                                        onClick={() => setPickerPage(p => Math.max(0, p - 1))}
-                                                        aria-label="עמוד תמונות קודם"
-                                                        className="p-0.5 rounded-full bg-white/10 hover:bg-white/20 disabled:opacity-30"
-                                                    >
-                                                        <ChevronRight size={13} />
-                                                    </button>
-                                                    <span>{pickerPage + 1}/{totalPickerPages}</span>
-                                                    <button
-                                                        type="button"
-                                                        disabled={pickerPage >= totalPickerPages - 1}
-                                                        onClick={() => setPickerPage(p => Math.min(totalPickerPages - 1, p + 1))}
-                                                        aria-label="עמוד תמונות הבא"
-                                                        className="p-0.5 rounded-full bg-white/10 hover:bg-white/20 disabled:opacity-30"
-                                                    >
-                                                        <ChevronLeft size={13} />
-                                                    </button>
-                                                </div>
-                                            )}
                                         </div>
                                     </div>
 
@@ -982,7 +959,7 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                             אין תמונות תואמות לסינון זה. נסו לבטל &quot;רק ללא כיתוב&quot; או לבחור תגית אחרת.
                                         </div>
                                     ) : (
-                                        <div className="flex-1 min-h-0 grid grid-cols-2 sm:grid-cols-3 grid-rows-2 gap-2 overflow-hidden">
+                                        <div className="flex-1 min-h-0 grid grid-cols-2 grid-rows-3 sm:grid-cols-3 sm:grid-rows-2 gap-2 overflow-hidden">
                                             {visiblePickerSlice.map(file => {
                                                 const meta = metadata[file] || {};
                                                 const selectedPos = selectedOrderMap.get(file);
@@ -995,7 +972,7 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                                         aria-pressed={isSelected}
                                                         onClick={() => toggleFileSelection(file)}
                                                         style={{ WebkitTapHighlightColor: 'transparent' }}
-                                                        className={`flex flex-col gap-1 p-1.5 rounded-xl border text-right transition-colors min-h-0 overflow-hidden ${
+                                                        className={`h-full flex flex-col gap-1 p-1.5 rounded-xl border text-right transition-colors min-h-0 overflow-hidden ${
                                                             isSelected
                                                                 ? 'bg-emerald-500/15 border-emerald-400 shadow-sm'
                                                                 : 'bg-slate-800/60 border-white/10 hover:bg-slate-800 opacity-80 hover:opacity-100'
@@ -1023,6 +1000,36 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                                     </button>
                                                 );
                                             })}
+                                        </div>
+                                    )}
+
+                                    {totalPickerPages > 1 && (
+                                        <div className="flex items-center justify-between gap-2 pt-1.5 border-t border-white/10 shrink-0 tabular-nums">
+                                            <button
+                                                type="button"
+                                                disabled={pickerPage === 0}
+                                                onClick={() => setPickerPage(p => Math.max(0, p - 1))}
+                                                aria-label="עמוד תמונות קודם"
+                                                style={{ WebkitTapHighlightColor: 'transparent' }}
+                                                className="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white text-xs font-bold flex items-center gap-1 disabled:opacity-30 active:scale-95 transition-all"
+                                            >
+                                                <ChevronRight size={16} />
+                                                <span>הקודם</span>
+                                            </button>
+                                            <span className="text-xs sm:text-sm font-bold text-white bg-slate-800/90 border border-white/15 px-3 py-1 rounded-full">
+                                                עמוד {pickerPage + 1} מתוך {totalPickerPages}
+                                            </span>
+                                            <button
+                                                type="button"
+                                                disabled={pickerPage >= totalPickerPages - 1}
+                                                onClick={() => setPickerPage(p => Math.min(totalPickerPages - 1, p + 1))}
+                                                aria-label="עמוד תמונות הבא"
+                                                style={{ WebkitTapHighlightColor: 'transparent' }}
+                                                className="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/25 text-white text-xs font-bold flex items-center gap-1 disabled:opacity-30 active:scale-95 transition-all"
+                                            >
+                                                <span>הבא</span>
+                                                <ChevronLeft size={16} />
+                                            </button>
                                         </div>
                                     )}
                                 </div>
@@ -1067,25 +1074,25 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                 </span>
                                 <div className="flex items-center gap-2">
                                     {totalOrderPages > 1 && (
-                                        <div className="flex items-center gap-1 text-xs font-bold tabular-nums">
+                                        <div className="flex items-center gap-1.5 text-xs font-bold tabular-nums">
                                             <button
                                                 type="button"
                                                 disabled={orderPage === 0}
                                                 onClick={() => setOrderPage(p => Math.max(0, p - 1))}
                                                 aria-label="עמוד סידור קודם"
-                                                className="p-1 rounded-full bg-white/10 hover:bg-white/20 disabled:opacity-30"
+                                                className="px-2 py-1 rounded-lg bg-white/15 hover:bg-white/25 border border-white/25 text-white disabled:opacity-30 active:scale-95 transition-all"
                                             >
-                                                <ChevronRight size={14} />
+                                                <ChevronRight size={15} />
                                             </button>
-                                            <span>{orderPage + 1}/{totalOrderPages}</span>
+                                            <span className="text-white px-1">{orderPage + 1} / {totalOrderPages}</span>
                                             <button
                                                 type="button"
                                                 disabled={orderPage >= totalOrderPages - 1}
                                                 onClick={() => setOrderPage(p => Math.min(totalOrderPages - 1, p + 1))}
                                                 aria-label="עמוד סידור הבא"
-                                                className="p-1 rounded-full bg-white/10 hover:bg-white/20 disabled:opacity-30"
+                                                className="px-2 py-1 rounded-lg bg-white/15 hover:bg-white/25 border border-white/25 text-white disabled:opacity-30 active:scale-95 transition-all"
                                             >
-                                                <ChevronLeft size={14} />
+                                                <ChevronLeft size={15} />
                                             </button>
                                         </div>
                                     )}
@@ -1106,7 +1113,7 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                     לא נותרו תמונות להדפסה. חזרו לשלב 1 לבחירה.
                                 </div>
                             ) : (
-                                <div className="flex-1 min-h-0 grid grid-cols-2 sm:grid-cols-4 grid-rows-2 gap-2.5 overflow-hidden">
+                                <div className="flex-1 min-h-0 grid grid-cols-2 grid-rows-4 sm:grid-cols-4 sm:grid-rows-2 gap-2 overflow-hidden">
                                     {step2Slice.map((file, localIdx) => {
                                         const idx = step2Start + localIdx;
                                         const meta = metadata[file] || {};
