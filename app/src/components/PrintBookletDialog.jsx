@@ -16,7 +16,8 @@ import {
 } from 'lucide-react';
 
 const TAGS_PER_PAGE = 8;
-const PICKER_IMAGES_PER_PAGE = 6;
+const PICKER_IMAGES_PER_PAGE_DESKTOP = 6;
+const PICKER_IMAGES_PER_PAGE_MOBILE = 4;
 const IMAGES_PER_STEP2_PAGE = 8;
 
 function parseAllTags(meta) {
@@ -99,6 +100,21 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
     const [filterSearch, setFilterSearch] = useState('');
     const [tagPage, setTagPage] = useState(0);
     const [pickerPage, setPickerPage] = useState(0);
+    const [isMobileScreen, setIsMobileScreen] = useState(() => {
+        if (typeof window === 'undefined') return false;
+        return window.innerWidth < 640;
+    });
+
+    useEffect(() => {
+        if (typeof window === 'undefined') return;
+        const handleResize = () => {
+            setIsMobileScreen(window.innerWidth < 640);
+        };
+        window.addEventListener('resize', handleResize);
+        return () => window.removeEventListener('resize', handleResize);
+    }, []);
+
+    const pickerPageSize = isMobileScreen ? PICKER_IMAGES_PER_PAGE_MOBILE : PICKER_IMAGES_PER_PAGE_DESKTOP;
     const [printMode, setPrintMode] = useState('notext'); // 'notext' | 'withtext'
     const [onlyWithNoText, setOnlyWithNoText] = useState(true);
     const [includeAnswers, setIncludeAnswers] = useState(true);
@@ -185,15 +201,21 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
         });
     }, [images, metadata, activeFilterTag, filterSearch, printMode, onlyWithNoText]);
 
-    const totalPickerPages = Math.max(1, Math.ceil(browseCandidates.length / PICKER_IMAGES_PER_PAGE));
+    const totalPickerPages = Math.max(1, Math.ceil(browseCandidates.length / pickerPageSize));
     useEffect(() => {
         setPickerPage(0);
     }, [activeFilterTag, filterSearch, printMode, onlyWithNoText]);
 
+    useEffect(() => {
+        if (pickerPage >= totalPickerPages) {
+            setPickerPage(Math.max(0, totalPickerPages - 1));
+        }
+    }, [totalPickerPages, pickerPage]);
+
     const visiblePickerSlice = useMemo(() => {
-        const start = pickerPage * PICKER_IMAGES_PER_PAGE;
-        return browseCandidates.slice(start, start + PICKER_IMAGES_PER_PAGE);
-    }, [browseCandidates, pickerPage]);
+        const start = pickerPage * pickerPageSize;
+        return browseCandidates.slice(start, start + pickerPageSize);
+    }, [browseCandidates, pickerPage, pickerPageSize]);
 
     const selectedOrderMap = useMemo(() => {
         const map = new Map();
@@ -959,7 +981,7 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                             אין תמונות תואמות לסינון זה. נסו לבטל &quot;רק ללא כיתוב&quot; או לבחור תגית אחרת.
                                         </div>
                                     ) : (
-                                        <div className="flex-1 min-h-0 grid grid-cols-2 grid-rows-3 sm:grid-cols-3 sm:grid-rows-2 gap-2 overflow-hidden">
+                                        <div className="flex-1 min-h-0 grid grid-cols-2 grid-rows-2 sm:grid-cols-3 sm:grid-rows-2 gap-2 overflow-hidden">
                                             {visiblePickerSlice.map(file => {
                                                 const meta = metadata[file] || {};
                                                 const selectedPos = selectedOrderMap.get(file);
