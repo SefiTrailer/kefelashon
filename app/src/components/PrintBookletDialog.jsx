@@ -757,7 +757,7 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                         <div className="flex-1 min-h-0 flex flex-col gap-2 sm:gap-2.5 overflow-hidden">
                             <div className="flex flex-col md:grid md:grid-cols-[265px_1fr] gap-2 sm:gap-2.5 flex-1 min-h-0 overflow-hidden">
                                 {/* Right Panel: Filter Tags & Mode */}
-                                <div className="flex flex-col gap-1.5 sm:gap-2 bg-slate-800/40 p-2 sm:p-2.5 rounded-xl sm:rounded-2xl border border-white/10 shrink-0 max-h-[140px] sm:max-h-none overflow-hidden">
+                                <div className="flex flex-col gap-1.5 sm:gap-2 bg-slate-800/40 p-1.5 sm:p-2.5 rounded-xl sm:rounded-2xl border border-white/10 shrink-0 max-h-[110px] sm:max-h-none overflow-hidden">
                                     <div className="relative shrink-0">
                                         <Search size={13} className="absolute right-2.5 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none" />
                                         <input
@@ -765,11 +765,11 @@ export default function PrintBookletDialog({ isOpen, onClose, images, metadata, 
                                             value={filterSearch}
                                             onChange={(e) => setFilterSearch(e.target.value)}
                                             placeholder="סנן לפי תגית או שם..."
-                                            className="w-full bg-slate-900/90 border border-white/15 rounded-xl pr-8 pl-2.5 py-1 sm:py-1.5 text-xs text-white placeholder:text-slate-400 outline-none focus:border-pink-400"
+                                            className="w-full bg-slate-900/90 border border-white/15 rounded-xl pr-8 pl-2.5 py-0.5 sm:py-1.5 text-xs text-white placeholder:text-slate-400 outline-none focus:border-pink-400"
                                         />
                                     </div>
 
-                                    <div className="flex items-center justify-between text-[11px] text-slate-300 shrink-0">
+                                    <div className="flex items-center justify-between text-[10px] sm:text-[11px] text-slate-300 shrink-0">
                                         <span className="font-bold">נושאים ותיוגים:</span>
                                         {totalTagPages > 1 && (
                                             <div className="flex items-center gap-1 tabular-nums">
