@@ -42080,7 +42080,35 @@
     "funny_caption": "זה בכלל לא חכמה, השם שלו כתוב על החלוק",
     "isApproved": true,
     "isAIGenerated": true,
-    "createdAt": 1796996480571
+    "createdAt": 1796996480571,
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-11T13:42:40Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-11T13:42:53Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-11T13:43:01.841Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-11T13:43:35.847Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-11T13:43:47.607Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-11T13:44:01.823Z"
+      }
+    ]
   },
   "תיארו בית מקדשך.webp": {
     "title": "תיארו בית מקדשך",
@@ -42155,5 +42183,15 @@
         "date": "2026-12-11T13:39:32.595Z"
       }
     ]
+  },
+  "כוח עליון.webp": {
+    "title": "כוח עליון",
+    "explanation": "משחק לשון בין הביטוי \"כוח עליון\" (במשמעות תיאולוגית או פיזיקלית) לבין זוחל מסוג \"כוח\" הנמצא בכלוב העליון.",
+    "topic": "חיות, פתגמים וביטויים, הומור ופנאי, טבע וצומח",
+    "funny_caption": "שמות גנריים?",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1797194733215,
+    "source_cid": "06e623bcc395734a"
   }
 }
