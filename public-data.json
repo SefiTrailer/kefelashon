@@ -1,5 +1,6 @@
 {
   "files": [
+    "כוח עליון.webp",
     "הרואה את הנולד.webp",
     "אנחה עושה מצווה.webp",
     "תיארו בית מקדשך.webp",
@@ -13868,6 +13869,34 @@
       "isApproved": true,
       "isAIGenerated": true,
       "createdAt": 1796996480571,
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-11T13:42:40Z",
+          "validated": true
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-11T13:42:53Z",
+          "validated": true
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-11T13:43:01.841Z"
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-11T13:43:35.847Z"
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-11T13:43:47.607Z"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-11T13:44:01.823Z"
+        }
+      ],
       "dateMillis": 1796996480571
     },
     "הרוחות סוהרות.webp": {
@@ -19288,6 +19317,17 @@
         }
       ],
       "dateMillis": 1772468311000
+    },
+    "כוח עליון.webp": {
+      "title": "כוח עליון",
+      "explanation": "משחק לשון בין הביטוי \"כוח עליון\" (במשמעות תיאולוגית או פיזיקלית) לבין זוחל מסוג \"כוח\" הנמצא בכלוב העליון.",
+      "topic": "חיות, פתגמים וביטויים, הומור ופנאי, טבע וצומח",
+      "funny_caption": "שמות גנריים?",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1797194733215,
+      "source_cid": "06e623bcc395734a",
+      "dateMillis": 1797194733215
     },
     "כונן מדא.webp": {
       "title": "כונן מד\"א",
@@ -46093,6 +46133,7 @@
     "כוהליציה.webp": 159272,
     "כוח הדם.webp": 328726,
     "כוח סוס.webp": 219296,
+    "כוח עליון.webp": 840242,
     "כונן מדא.webp": 172816,
     "כוס מתיקה.webp": 111918,
     "כור סע.webp": 120994,
