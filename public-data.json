@@ -1,5 +1,6 @@
 {
   "files": [
+    "משתיק הול.webp",
     "כדור שוער.webp",
     "כוח עליון.webp",
     "הרואה את הנולד.webp",
@@ -19134,6 +19135,34 @@
       "isAIGenerated": true,
       "createdAt": 1797195225106,
       "source_cid": "12620d906822fe6b",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-13T20:56:16Z",
+          "validated": true
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-13T20:56:30Z",
+          "validated": true
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-13T20:56:37.288Z"
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-13T20:57:14.756Z"
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-13T20:57:27.727Z"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-13T20:57:41.923Z"
+        }
+      ],
       "dateMillis": 1797195225106
     },
     "כדורים נגד דיכאון.webp": {
@@ -29559,6 +29588,17 @@
       ],
       "dateMillis": 1772468311000,
       "noTextUrl": "images-notext/משרת החלומות.webp"
+    },
+    "משתיק הול.webp": {
+      "title": "משתיק הול",
+      "explanation": "משחק מילים בין 'משתיק קול' (אביזר להפחתת רעש ירי) לבין 'משתיק הול' (אולם אירועים), המוצג ויזואלית כאדם שראשו הוא אקדח המבקש שקט באולם.",
+      "topic": "צבא וביטחון, הומור ופנאי, מילים ומשחקי לשון, בית ויומיום",
+      "funny_caption": "הוא משתיק את כל האולם, בלי משתיק קול",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1797196501294,
+      "source_cid": "327cd6a5ac7a80df",
+      "dateMillis": 1797196501294
     },
     "משתנה.webp": {
       "title": "משתנה",
@@ -46560,6 +46600,7 @@
     "משקים.קום.webp": 76520,
     "משרד והנעלה.webp": 119840,
     "משרת החלומות.webp": 98696,
+    "משתיק הול.webp": 490094,
     "משתנה.webp": 94492,
     "מתאר אוויר.webp": 126758,
     "מתגלגל מצחוק.webp": 145544,
