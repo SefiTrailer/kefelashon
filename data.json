@@ -42192,6 +42192,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1797194733215,
-    "source_cid": "06e623bcc395734a"
+    "source_cid": "06e623bcc395734a",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-13T20:48:03Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-13T20:48:19Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-13T20:48:26.454Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-13T20:49:03.613Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-13T20:49:17.738Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-13T20:49:33.691Z"
+      }
+    ]
+  },
+  "כדור שוער.webp": {
+    "title": "כדור שוער",
+    "explanation": "המשחק משלב בין כדורגל (כדור) לבין שוער בבניין יוקרה או מלון (שוער/דורמן), כך שהדמות היא ממש כדור בדמות שוער בכניסה.",
+    "topic": "ספורט, מקצועות ועבודה, בית ויומיום, הומור ופנאי, מילים ומשחקי לשון",
+    "funny_caption": "הוא שירותי מאוד!",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1797195225106,
+    "source_cid": "12620d906822fe6b"
   }
 }
