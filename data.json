@@ -42306,6 +42306,44 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1797363286525,
-    "source_cid": "22b4a5250086142e"
+    "source_cid": "22b4a5250086142e",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-15T19:37:01Z",
+        "validated": true
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-15T19:37:15Z",
+        "validated": true
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-15T19:37:25.150Z"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-15T19:38:02.214Z"
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-15T19:38:17.487Z"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-15T19:38:33.230Z"
+      }
+    ]
+  },
+  "טעות בכי-שוב.webp": {
+    "title": "טעות בכי-שוב",
+    "explanation": "המורה נוזפת בתלמידה הבוכה על תרגיל חשבון שגוי, ומשתמשת במשחק מילים על המונח המתמטי 'כפי כה' או 'ככה שוב' בהקשר של טעות חוזרת.",
+    "topic": "מקצועות ועבודה, בית ויומיום, הומור ופנאי, מילים ומשחקי לשון",
+    "funny_caption": "אכן! מבחן בחשבון זה מלחיץ, טעות אחת בחישוב...",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1797365162381,
+    "source_cid": "f81eea0e9415f646"
   }
 }
