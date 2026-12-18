@@ -1,5 +1,6 @@
 {
   "files": [
+    "תתאר לי את הלב.webp",
     "מנהל מוצר.webp",
     "מותח ביקורת.webp",
     "לחימה עורבנית.webp",
@@ -26129,6 +26130,51 @@
       "isAIGenerated": true,
       "createdAt": 1797592794380,
       "source_cid": "667c8dc9adcfcc45",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-18T11:21:40Z",
+          "validated": true,
+          "msg_id": "3EB0A1938540EE70C239B6",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-18T11:21:53Z",
+          "validated": true,
+          "msg_id": "3EB0C354CB68F305454203",
+          "server_id": "2670",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2670"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-18T11:21:59.949Z",
+          "post_id": "1138628442656171_122139797168884007",
+          "photo_id": "122139797144884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122139797168884007",
+          "validated": true
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-18T11:22:35.437Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122139797168884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-18T11:22:51.795Z",
+          "post_id": "18002849382013188",
+          "url": "https://www.instagram.com/p/DhFotv1DNLu/",
+          "validated": true
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-18T11:23:05.279Z",
+          "post_id": "2133885747854020935",
+          "url": "https://x.com/sefiTrailer/status/2133885747854020935",
+          "validated": true
+        }
+      ],
       "dateMillis": 1797592794380
     },
     "מנוי וגמור.webp": {
@@ -45759,6 +45805,17 @@
         }
       ],
       "dateMillis": 1785930168523
+    },
+    "תתאר לי את הלב.webp": {
+      "title": "תתאר לי את הלב",
+      "explanation": "משחק מילים המשלב את שיעור הביולוגיה על מבנה הלב יחד עם שורת המילים מתוך שירו המוכר והקצבי של הזמר יאיר אלייצור המופיע בתמונה.",
+      "topic": "מוזיקה ותרבות, אישים ומפורסמים, מילים ומשחקי לשון, הומור ופנאי, יהדות ומסורת",
+      "funny_caption": "ככה התלמידים יזכרו.",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1797593461327,
+      "source_cid": "f1987fe1b92c0bee",
+      "dateMillis": 1797593461327
     }
   },
   "fileStats": {
@@ -47383,6 +47440,7 @@
     "תשובה מאהבה.webp": 151694,
     "תשובת המשקל.webp": 136288,
     "תשלום בחינם.webp": 1270950,
-    "תשעת ה'ימים'.webp": 92020
+    "תשעת ה'ימים'.webp": 92020,
+    "תתאר לי את הלב.webp": 144626
   }
 }
