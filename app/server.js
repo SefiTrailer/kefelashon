@@ -753,9 +753,9 @@ app.post('/api/publish', async (req, res) => {
         // 7. Build and deploy to gh-pages branch locally so kefelashon.co.il updates immediately
         try {
             log.push('🚀 מעדכן אתר חי (gh-pages)...');
-            await runCmdAsync('node scripts/prepare-public.js && npx vite build', {
+            await runCmdAsync('node scripts/prepare-public.js && npx vite build && node scripts/generate-share-pages.js', {
                 cwd: path.resolve(__dirname),
-                timeout: 120000,
+                timeout: 240000,
                 env: { ...process.env, VITE_PUBLIC_VIEWER: 'true' }
             });
             await runCmdAsync('node scripts/manual-deploy.js', {

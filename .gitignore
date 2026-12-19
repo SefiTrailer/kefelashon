@@ -1,6 +1,7 @@
 node_modules/
 app/node_modules/
 app/dist/
+app/.share-cache/
 .env
 # Source images large raw PNGs, only needed locally
 app/תמונות מקור/

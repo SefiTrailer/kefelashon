@@ -7,6 +7,7 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { computeShareId } from './scripts/share-id.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_FILE = path.resolve(__dirname, '../data.json');
@@ -86,6 +87,7 @@ for (const filename of publicImages) {
         publicData[filename] = {
             ...meta,
             dateMillis,
+            shareId: computeShareId(filename),
             ...(noTextUrl ? { noTextUrl } : {})
         };
         try { fileStats[filename] = fs.statSync(path.join(PUBLIC_IMAGES_DIR, filename)).size; } catch { fileStats[filename] = 0; }

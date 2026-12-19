@@ -2,6 +2,7 @@ import { useState, useEffect, useMemo, useRef, useCallback, useId } from 'react'
 import { flushSync } from 'react-dom';
 import { ChevronRight, ChevronLeft, Search, X, MessageCircle, Info, Palette, Linkedin, Share2, HelpCircle, Printer, Maximize2, Sparkles, Puzzle, Eye, EyeOff, Check } from 'lucide-react';
 import PrintBookletDialog from './components/PrintBookletDialog';
+import ShareDialog from './components/ShareDialog';
 
 // ── Themes ────────────────────────────────────────────────────────────────────
 const THEMES = [
@@ -639,8 +640,21 @@ export default function PublicGallery({ images, metadata }) {
             localStorage.setItem('kefel-sort-order', sortOrder);
         } catch {}
     }, [sortOrder]);
+    const [initialDeepLink] = useState(() => {
+        if (typeof window === 'undefined') return null;
+        const params = new URLSearchParams(window.location.search);
+        const imgId = params.get('img')?.trim();
+        if (!imgId) return null;
+        return {
+            shareId: imgId,
+            isRiddleMode: params.get('mode') === 'riddle',
+        };
+    });
+    const deepLinkAppliedRef = useRef(false);
+    const pendingDeepLinkFileRef = useRef(null);
+    const preserveRevealOnNextFileRef = useRef(null);
     const [viewMode, setViewMode] = useState('single'); // 'single', 'grid-2x3', 'grid-3x4'
-    const [activeMobileTab, setActiveMobileTab] = useState('info');
+    const [activeMobileTab, setActiveMobileTab] = useState(() => initialDeepLink ? 'gallery' : 'info');
     const [themeIndex, setThemeIndex] = useState(() => {
         try {
             const saved = localStorage.getItem('kefel-theme');
@@ -659,6 +673,7 @@ export default function PublicGallery({ images, metadata }) {
     const tagsPopoverId = useId();
     const themeMenuRef = useRef(null);
     const [isPrintDialogOpen, setIsPrintDialogOpen] = useState(false);
+    const [isShareOpen, setIsShareOpen] = useState(false);
     const fullscreenDialogRef = useRef(null);
     const searchDialogRef = useRef(null);
 
@@ -722,7 +737,7 @@ export default function PublicGallery({ images, metadata }) {
     const [hasSeenTour, setHasSeenTour] = useState(() => {
         try { return localStorage.getItem('kefel-tour-seen') === 'true'; } catch { return false; }
     });
-    const [isTourActive, setIsTourActive] = useState(() => !hasSeenTour);
+    const [isTourActive, setIsTourActive] = useState(() => !hasSeenTour && !initialDeepLink);
     const [tourStep, setTourStep] = useState(0);
 
     const finishTour = useCallback(() => {
@@ -885,9 +900,65 @@ export default function PublicGallery({ images, metadata }) {
     const withTextSrc = currentFile && hasNoText ? getImageSrc(currentFile, fileMetadata, true) : '';
 
     useEffect(() => {
-        setIsRiddleRevealed(false);
+        if (!initialDeepLink || deepLinkAppliedRef.current || shuffledImages.length === 0) return;
+        const targetIdx = shuffledImages.findIndex(
+            (f) => metadata[f]?.shareId === initialDeepLink.shareId
+        );
+        deepLinkAppliedRef.current = true;
+        if (targetIdx >= 0) {
+            const targetFile = shuffledImages[targetIdx];
+            const targetHasNoText = Boolean(metadata[targetFile]?.noTextUrl);
+            pendingDeepLinkFileRef.current = targetFile;
+            if (targetFile !== currentFile) {
+                preserveRevealOnNextFileRef.current = {
+                    file: targetFile,
+                    reveal: targetHasNoText ? !initialDeepLink.isRiddleMode : false,
+                };
+            }
+            setViewMode('single');
+            setRiddlesOnly(false);
+            setSearchQuery('');
+            setCurrentIndex(targetIdx);
+            if (targetHasNoText) {
+                setIsRiddleRevealed(!initialDeepLink.isRiddleMode);
+            }
+            if (isMobile) setActiveMobileTab('gallery');
+        }
+    }, [initialDeepLink, shuffledImages, metadata, isMobile, currentFile]);
+
+    useEffect(() => {
+        const pending = preserveRevealOnNextFileRef.current;
+        if (currentFile && pending && pending.file === currentFile) {
+            preserveRevealOnNextFileRef.current = null;
+            setIsRiddleRevealed(pending.reveal);
+        } else {
+            setIsRiddleRevealed(false);
+        }
         try { document.getElementById(tagsPopoverId)?.hidePopover?.(); } catch { }
     }, [currentFile, tagsPopoverId]);
+
+    // Sync URL query param (?img=<shareId>) after initial navigation or deep-link landing
+    const hasNavigatedRef = useRef(false);
+    useEffect(() => {
+        if (typeof window === 'undefined' || !currentFile) return;
+        if (initialDeepLink && !deepLinkAppliedRef.current) return;
+        if (pendingDeepLinkFileRef.current) {
+            if (currentFile !== pendingDeepLinkFileRef.current) return;
+            pendingDeepLinkFileRef.current = null;
+            return;
+        }
+        const shareId = metadata[currentFile]?.shareId;
+        if (!shareId) return;
+        const url = new URL(window.location.href);
+        if (!initialDeepLink && !hasNavigatedRef.current) {
+            hasNavigatedRef.current = true;
+            return;
+        }
+        if (url.searchParams.get('img') === shareId) return;
+        url.searchParams.set('img', shareId);
+        url.searchParams.delete('mode');
+        window.history.replaceState(null, '', url.pathname + url.search + url.hash);
+    }, [currentFile, metadata, initialDeepLink]);
 
     useEffect(() => {
         if (!currentFile || !hasNoText) {
@@ -1082,7 +1153,7 @@ export default function PublicGallery({ images, metadata }) {
 
     useEffect(() => {
         const handleKeyDown = (e) => {
-            if (isSearchOpen || isPrintDialogOpen) return;
+            if (isSearchOpen || isPrintDialogOpen || isShareOpen) return;
             if (e.key === 'ArrowLeft') nextImage();
             if (e.key === 'ArrowRight') prevImage();
             if (e.code === 'Space' && viewMode === 'single' && hasNoText) {
@@ -1095,7 +1166,7 @@ export default function PublicGallery({ images, metadata }) {
         };
         window.addEventListener('keydown', handleKeyDown);
         return () => window.removeEventListener('keydown', handleKeyDown);
-    }, [currentIndex, displayImages.length, isSearchOpen, isPrintDialogOpen, viewMode, hasNoText]);
+    }, [currentIndex, displayImages.length, isSearchOpen, isPrintDialogOpen, isShareOpen, viewMode, hasNoText]);
 
     useEffect(() => {
         const handleClickOutside = () => setIsSortOpen(false);
@@ -1244,7 +1315,7 @@ export default function PublicGallery({ images, metadata }) {
                                             <div className="px-3 sm:px-5 py-1.5 flex items-center justify-between gap-2.5 relative flex-shrink-0 z-20 w-full h-[58px] overflow-hidden">
                                                 <div className={`absolute bottom-0 left-0 w-full h-[2px] bg-gradient-to-r ${theme.frameGrad} opacity-60`} />
                                                 {/* Right: Fixed-width slot with Search + Fixed-position Caption button */}
-                                                <div className="relative z-10 w-[132px] shrink-0 flex items-center justify-start gap-2">
+                                                <div className="relative z-10 w-[144px] shrink-0 flex items-center justify-start gap-2">
                                                     <button
                                                         type="button"
                                                         onClick={() => setIsSearchOpen(true)}
@@ -1294,8 +1365,22 @@ export default function PublicGallery({ images, metadata }) {
                                                     )}
                                                 </div>
 
-                                                {/* Left: Symmetric fixed-width slot for Explain button */}
-                                                <div className="relative z-50 w-[132px] flex items-center justify-end shrink-0">
+                                                {/* Left: Symmetric fixed-width slot for Share + Explain button */}
+                                                <div className="relative z-50 w-[144px] flex items-center justify-end gap-1.5 shrink-0">
+                                                    <button
+                                                        type="button"
+                                                        onClick={() => setIsShareOpen(true)}
+                                                        aria-label="שתף תמונה"
+                                                        title="שתף תמונה או חידה"
+                                                        style={{ WebkitTapHighlightColor: 'transparent' }}
+                                                        className={`w-9 h-9 rounded-full backdrop-blur-md border flex items-center justify-center shrink-0 transition-transform hover:scale-105 active:scale-95 ${
+                                                            theme.isLight
+                                                                ? 'bg-emerald-100 hover:bg-emerald-200 border-emerald-400/70 text-emerald-800 shadow-sm'
+                                                                : 'bg-emerald-500/20 hover:bg-emerald-500/35 border-emerald-400/50 text-emerald-200 shadow-[0_4px_12px_rgba(16,185,129,0.22)]'
+                                                        }`}
+                                                    >
+                                                        <Share2 size={16} aria-hidden="true" />
+                                                    </button>
                                                     {fileMetadata?.explanation ? (
                                                         <button
                                                             type="button"
@@ -1581,6 +1666,24 @@ export default function PublicGallery({ images, metadata }) {
                                                     );
                                                 })()}
                                             </div>
+
+                                            {/* Mobile Share Trigger inside Tag Footer (empty space on mobile) */}
+                                            {viewMode === 'single' && currentFile && (
+                                                <button
+                                                    type="button"
+                                                    onClick={(e) => { e.stopPropagation(); setIsShareOpen(true); }}
+                                                    aria-label="שתף תמונה"
+                                                    style={{ WebkitTapHighlightColor: 'transparent' }}
+                                                    className={`inline-flex sm:hidden items-center gap-1.5 px-3 py-1.5 rounded-full border text-xs font-bold shrink-0 whitespace-nowrap transition-transform active:scale-95 ${
+                                                        theme.isLight
+                                                            ? 'bg-emerald-100 hover:bg-emerald-200 border-emerald-400/70 text-emerald-800 shadow-sm'
+                                                            : 'bg-emerald-500/20 hover:bg-emerald-500/35 border-emerald-400/50 text-emerald-200'
+                                                    }`}
+                                                >
+                                                    <Share2 size={14} aria-hidden="true" />
+                                                    <span>שתף</span>
+                                                </button>
+                                            )}
 
                                             <div className={`hidden sm:flex items-center gap-3 shrink-0 px-2 py-1.5 rounded-xl border z-40 relative ${theme.footerControlBgCls}`}>
                                                 {/* View Mode Icons */}
@@ -2065,6 +2168,16 @@ export default function PublicGallery({ images, metadata }) {
                         >
                             <X size={28} />
                         </button>
+                        <button
+                            type="button"
+                            aria-label="שתף תמונה"
+                            title="שתף תמונה או חידה"
+                            onClick={(e) => { e.stopPropagation(); setIsShareOpen(true); }}
+                            className="absolute top-4 left-4 flex items-center gap-1.5 px-3.5 py-2 bg-emerald-500/25 hover:bg-emerald-500/40 border border-emerald-400/50 rounded-full text-emerald-100 text-sm font-bold z-[110] transition-colors"
+                        >
+                            <Share2 size={18} aria-hidden="true" />
+                            <span className="hidden sm:inline">שתף</span>
+                        </button>
                         {hasNoText && (
                             <div
                                 className="absolute top-4 left-1/2 -translate-x-1/2 z-[110]"
@@ -2206,6 +2319,17 @@ export default function PublicGallery({ images, metadata }) {
                 images={images}
                 metadata={metadata}
                 initialTopic={searchQuery}
+                theme={theme}
+            />
+            {/* Direct Share Dialog (WhatsApp preview card + clean image share) */}
+            <ShareDialog
+                isOpen={isShareOpen}
+                onClose={() => setIsShareOpen(false)}
+                file={currentFile}
+                meta={fileMetadata}
+                hasNoText={hasNoText}
+                isRiddleRevealed={isRiddleRevealed}
+                getImageSrc={getImageSrc}
                 theme={theme}
             />
             {/* Guided Tour Component */}

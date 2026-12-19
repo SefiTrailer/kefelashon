@@ -36,7 +36,7 @@ jobs:
 
       - name: Build Public Viewer
         working-directory: ./app
-        run: npx vite build
+        run: npx vite build && node scripts/generate-share-pages.js
         env:
           VITE_PUBLIC_VIEWER: "true"
 

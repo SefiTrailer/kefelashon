@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "build:public": "node scripts/prepare-public.js && vite build",
+    "build:public": "node scripts/prepare-public.js && vite build && node scripts/generate-share-pages.js",
     "deploy": "gh-pages -d dist",
     "lint": "eslint .",
     "preview": "vite preview"

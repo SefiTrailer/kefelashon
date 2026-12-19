@@ -2,6 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import sharp from 'sharp';
+import { computeShareId } from './share-id.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -156,6 +157,7 @@ async function buildPublicGallery() {
                 publicData[newFilename] = {
                     ...metadata,
                     dateMillis,
+                    shareId: computeShareId(newFilename),
                     ...(noTextUrl ? { noTextUrl } : {})
                 };
             }

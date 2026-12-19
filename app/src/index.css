@@ -350,3 +350,26 @@ html:active-view-transition-type(backward)::view-transition-new(gallery-artwork)
     position-try-fallbacks: flip-inline;
   }
 }
+
+/* Accessible live status text outside copy buttons (stays in a11y tree via opacity, not display:none) */
+.copy-sr-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.copy-action-btn {
+  min-inline-size: 24px;
+  min-block-size: 24px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .copy-action-btn {
+    transition: opacity 120ms ease;
+  }
+}
