@@ -42678,6 +42678,61 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1797698623259,
-    "source_cid": "2e14d7993d8cd7ac"
+    "source_cid": "2e14d7993d8cd7ac",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-19T16:46:07Z",
+        "validated": true,
+        "msg_id": "3EB07221BB9091D11972E8",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-19T16:46:20Z",
+        "validated": true,
+        "msg_id": "3EB07DE588E21C2FB51094",
+        "server_id": "2674",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2674"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-19T16:46:30.360Z",
+        "post_id": "1138628442656171_122139928448884007",
+        "photo_id": "122139928424884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122139928448884007",
+        "validated": true
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-19T16:47:05.694Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122139928448884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-19T16:47:17.847Z",
+        "post_id": "18151873897599747",
+        "url": "https://www.instagram.com/p/DhIypAujbQ_/",
+        "validated": true
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-19T16:47:31.512Z",
+        "post_id": "2134329784318804074",
+        "url": "https://x.com/sefiTrailer/status/2134329784318804074",
+        "validated": true
+      }
+    ]
+  },
+  "Wife - Hi.webp": {
+    "title": "Wife - Hi",
+    "explanation": "משחק מילים הומוריסטי על הדמיון הפונטי בין רשת ה-Wi-Fi לביטוי \"וואי פיי\" (Wife-Hi), המציג את האם כמרכז התקשורת המשפחתי שכולם מחוברים אליו.",
+    "topic": "טכנולוגיה ומדע, משפחה וילדים, בית ויומיום, הומור ופנאי, מילים ומשחקי לשון",
+    "funny_caption": "דווקא הם לא נראים מחוברים אליה... כל אחד עסוק בשלו",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1797707551032,
+    "source_cid": "1ea6709a2d37c73c"
   }
 }
