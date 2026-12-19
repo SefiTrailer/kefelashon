@@ -1,5 +1,6 @@
 {
   "files": [
+    "כלי מיתה.webp",
     "יד חמה.webp",
     "תתאר לי את הלב.webp",
     "מנהל מוצר.webp",
@@ -18226,6 +18227,51 @@
       "isAIGenerated": true,
       "createdAt": 1797594079319,
       "source_cid": "35dd7b7d4b73fe22",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-18T11:45:05Z",
+          "validated": true,
+          "msg_id": "3EB09932DEDB5308F54863",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-18T11:45:17Z",
+          "validated": true,
+          "msg_id": "3EB0E2BE2F0595F689EB5A",
+          "server_id": "2672",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2672"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-18T11:45:23.689Z",
+          "post_id": "1138628442656171_122139799412884007",
+          "photo_id": "122139799388884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122139799412884007",
+          "validated": true
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-18T11:45:57.487Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122139799412884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-18T11:46:12.149Z",
+          "post_id": "17921632203499879",
+          "url": "https://www.instagram.com/p/DhFrYwOjDnT/",
+          "validated": true
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-18T11:46:25.893Z",
+          "post_id": "2133891623847403667",
+          "url": "https://x.com/sefiTrailer/status/2133891623847403667",
+          "validated": true
+        }
+      ],
       "dateMillis": 1797594079319
     },
     "יום המוס.webp": {
@@ -19871,6 +19917,17 @@
         }
       ],
       "dateMillis": 1797363286525
+    },
+    "כלי מיתה.webp": {
+      "title": "כלי מיתה",
+      "explanation": "משחק לשון בין 'כלי מיטה' (מצעים) לבין 'כלי מיתה' (כלי נשק ואמצעים להוצאה להורג המודפסים על המצעים).",
+      "topic": "בית ויומיום, הומור ופנאי, מילים ומשחקי לשון",
+      "funny_caption": "אני לא מת לישון על זה...",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1797698226687,
+      "source_cid": "3c5c9f6d1aaf6891",
+      "dateMillis": 1797698226687
     },
     "כלי שאה.webp": {
       "title": "כלי שאה",
@@ -46547,6 +46604,7 @@
     "כיתת יורים.webp": 71204,
     "כל המתפלל על חבירו.webp": 71366,
     "כלב מאולף.webp": 605682,
+    "כלי מיתה.webp": 183486,
     "כלי שאה.webp": 133508,
     "כלים חד פעמיים.webp": 105994,
     "כלים שלובים.webp": 174764,
