@@ -24,7 +24,7 @@ const SYSTEM_PROMPT = `
 ${categories.join(', ')}
 
 חובה להחזיר אך ורק את שמות הקטגוריות מופרדים בפסיק.
-אם שום קטגוריה לא מתאימה במדויק, בחר "מילים ומשחקי לשון".
+בחר רק קטגוריות שמבדילות את התמונה באמת משאר התמונות באתר (אל תחזיר קטגוריות כלליות או טריוויאליות כמו הומור או משחקי לשון).
 `;
 
 async function getBestTags(title, explanation, retries = 3) {
@@ -52,7 +52,7 @@ async function getBestTags(title, explanation, retries = 3) {
             .map(t => t.trim())
             .filter(t => categories.includes(t));
             
-        return suggested.length > 0 ? suggested.join(', ') : "מילים ומשחקי לשון";
+        return suggested.length > 0 ? suggested.join(', ') : "";
     } catch (e) {
         if (retries > 0 && e.message.includes('429')) {
             console.log(`⚠️ Quota exceeded for "${title}". Waiting 30s... (Retries left: ${retries})`);
