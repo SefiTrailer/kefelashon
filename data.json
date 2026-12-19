@@ -42733,6 +42733,45 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1797707551032,
-    "source_cid": "1ea6709a2d37c73c"
+    "source_cid": "1ea6709a2d37c73c",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-19T19:14:59Z",
+        "validated": true,
+        "msg_id": "3EB0CF2B766F5144645912",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-19T19:15:13Z",
+        "validated": true,
+        "msg_id": "3EB0F19DF2A1EC2C154DC2",
+        "server_id": "2675",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2675"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-19T19:15:20.246Z",
+        "post_id": "1138628442656171_122139939572884007",
+        "photo_id": "122139939548884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122139939572884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-19T19:16:04.422Z",
+        "post_id": "18126026063053327",
+        "url": "https://www.instagram.com/p/DhJDqoRm8w_/",
+        "validated": true
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-19T19:16:21.589Z",
+        "post_id": "2134367236047646835",
+        "url": "https://x.com/sefiTrailer/status/2134367236047646835",
+        "validated": true
+      }
+    ]
   }
 }
