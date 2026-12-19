@@ -1,5 +1,6 @@
 {
   "files": [
+    "בישול של מסי.webp",
     "כלי מיתה.webp",
     "יד חמה.webp",
     "תתאר לי את הלב.webp",
@@ -7799,6 +7800,17 @@
       ],
       "dateMillis": 1772468311000,
       "noTextUrl": "images-notext/בירא עמיקתא.webp"
+    },
+    "בישול של מסי.webp": {
+      "title": "בישול של מסי",
+      "explanation": "המשחק בין המילה 'מסי' כשמו של כדורגלן העל ליאו מסי, לבין המילה 'מסי' (חגיגה או אירוע) או בישול במובן של הכנת אוכל ומסירת בישול על המגרש.",
+      "topic": "אוכל ושתייה, ספורט, אישים ומפורסמים, מקצועות ועבודה, מילים ומשחקי לשון",
+      "funny_caption": "לבשל עם הידיים זה אמור להיות כרטיס צהוב",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1797698623259,
+      "source_cid": "2e14d7993d8cd7ac",
+      "dateMillis": 1797698623259
     },
     "בית כברות.webp": {
       "title": "בית כברות",
@@ -19927,6 +19939,51 @@
       "isAIGenerated": true,
       "createdAt": 1797698226687,
       "source_cid": "3c5c9f6d1aaf6891",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-19T16:38:34Z",
+          "validated": true,
+          "msg_id": "3EB09B6AB208A646FF0BB2",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-19T16:38:47Z",
+          "validated": true,
+          "msg_id": "3EB06C7C6019FC4AED5604",
+          "server_id": "2673",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2673"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-19T16:38:53.140Z",
+          "post_id": "1138628442656171_122139927968884007",
+          "photo_id": "122139927944884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122139927968884007",
+          "validated": true
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-19T16:39:28.880Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122139927968884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-19T16:39:42.373Z",
+          "post_id": "18183200992379495",
+          "url": "https://www.instagram.com/p/DhIxxSiDScy/",
+          "validated": true
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-19T16:39:58.027Z",
+          "post_id": "2134327881988014427",
+          "url": "https://x.com/sefiTrailer/status/2134327881988014427",
+          "validated": true
+        }
+      ],
       "dateMillis": 1797698226687
     },
     "כלי שאה.webp": {
@@ -46155,6 +46212,7 @@
     "ביצת עין.webp": 104766,
     "ביקור בית.webp": 109970,
     "בירא עמיקתא.webp": 207980,
+    "בישול של מסי.webp": 167790,
     "בית כברות.webp": 158492,
     "בית לחם.webp": 1130450,
     "בית מדרש ביתר.webp": 1362976,
