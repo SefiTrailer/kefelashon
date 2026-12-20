@@ -1,5 +1,6 @@
 {
   "files": [
+    "שובר את הצום.webp",
     "נוהג לפנים משורת הדין.webp",
     "Wife - Hi.webp",
     "בישול של מסי.webp",
@@ -31705,6 +31706,51 @@
       "isAIGenerated": true,
       "createdAt": 1797754696927,
       "source_cid": "5bf2f94550ee15ba",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-20T08:22:03Z",
+          "validated": true,
+          "msg_id": "3EB01EB884B4007D5A5DF9",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-20T08:22:16Z",
+          "validated": true,
+          "msg_id": "3EB0720A6FE59A3135EECB",
+          "server_id": "2676",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2676"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-20T08:22:23.966Z",
+          "post_id": "1138628442656171_122139991238884007",
+          "photo_id": "122139991214884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122139991238884007",
+          "validated": true
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-20T08:22:59.770Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122139991238884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-20T08:23:13.821Z",
+          "post_id": "18396044470229596",
+          "url": "https://www.instagram.com/p/DhKdwJHG8EX/",
+          "validated": true
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-20T08:23:27.760Z",
+          "post_id": "2134565322107838800",
+          "url": "https://x.com/sefiTrailer/status/2134565322107838800",
+          "validated": true
+        }
+      ],
       "dateMillis": 1797754696927,
       "shareId": "ca9c49ac70",
       "noTextUrl": "images-notext/נוהג לפנים משורת הדין.webp"
@@ -43275,6 +43321,19 @@
       "dateMillis": 1772468311000,
       "shareId": "964669a003"
     },
+    "שובר את הצום.webp": {
+      "title": "שובר את הצום",
+      "explanation": "הביטוי \"שובר את הצום\" מתייחס בדרך כלל לאכילה אחרי צום (כמו ביום כיפור), אך כאן הוא מקבל משמעות ויזואלית ומילולית של אדם שפשוט לוקח פטיש ומנתץ לרסיסים מיצג בטון ענק של המילה \"הצום\".",
+      "topic": "יהדות ומסורת, אוכל ושתייה, פתגמים וביטויים, בית ויומיום, מקצועות ועבודה",
+      "funny_caption": "הצום לא קל גם עבורו",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1797755440833,
+      "source_cid": "851d6f905de29d25",
+      "dateMillis": 1797755440833,
+      "shareId": "ddac3afa8d",
+      "noTextUrl": "images-notext/שובר את הצום.webp"
+    },
     "שוטה קפהשוקו.webp": {
       "title": "שוטה קפה\\שוקו",
       "explanation": "משחק מילים שמיעתי על הפעולה \"שותה קפה/שוקו\". התמונה מציגה דמות של שוטה הכפר האוחזת בכוס גדולה המכילה שילוב מוזר של קפה ושוקו יחד, ושותה אותם בהנאה.",
@@ -49238,6 +49297,7 @@
     "שו על.webp": 85004,
     "שואב 'אבק רובוטי'.webp": 141884,
     "שואב שוטף.webp": 78028,
+    "שובר את הצום.webp": 182244,
     "שוטה קפהשוקו.webp": 94702,
     "שוטף את הבית.webp": 204374,
     "שוטף את העיניים בכחול ובירוק.webp": 76498,
