@@ -300,38 +300,16 @@ export default function ShareDialog({
                     </div>
                 )}
 
-                {/* WhatsApp-style link preview card (matches the 1200x630 generated OG image) */}
+                {/* WhatsApp-style link preview card (pure full-frame artwork, no logo panel) */}
                 <div className="rounded-2xl overflow-hidden border border-emerald-500/30 bg-[#0b141a] text-white shadow-lg">
-                    <div dir="ltr" className="aspect-[1200/630] relative flex items-center justify-between px-4 py-3 bg-gradient-to-r from-[#060b16] via-[#111827] to-[#1e1b4b] overflow-hidden">
-                        {/* Left visual: Branding logo + domain (matches generated 1200x630 OG card) */}
-                        <div dir="rtl" className="flex flex-col items-center justify-center gap-2 w-[45%] shrink-0">
+                    <div className="w-full p-2 bg-[#111b21] flex items-center justify-center">
+                        {activeImageSrc && (
                             <img
-                                src="./logo.webp"
-                                alt=""
-                                className="w-full max-w-[140px] h-auto object-contain drop-shadow-lg"
+                                src={activeImageSrc}
+                                alt={isRiddleShare ? 'תצוגה מקדימה של חידת כפלשון' : (title || 'תצוגה מקדימה')}
+                                className="max-h-[270px] w-auto max-w-full rounded-xl object-contain"
                             />
-                            <span
-                                dir="ltr"
-                                className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-900/90 border border-cyan-400/50 text-cyan-100 whitespace-nowrap"
-                            >
-                                kefelashon.co.il
-                            </span>
-                            {isRiddleShare && (
-                                <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-amber-900/80 border border-amber-400/80 text-amber-200 whitespace-nowrap">
-                                    מה כפל הלשון?
-                                </span>
-                            )}
-                        </div>
-                        {/* Artwork side: clean, uncropped square image */}
-                        <div className="h-full aspect-square p-[2px] rounded-xl bg-gradient-to-br from-cyan-400 via-purple-500 to-pink-500 shrink-0 shadow-xl">
-                            {activeImageSrc && (
-                                <img
-                                    src={activeImageSrc}
-                                    alt={isRiddleShare ? 'תצוגה מקדימה של חידת כפלשון' : (title || 'תצוגה מקדימה')}
-                                    className="w-full h-full object-contain rounded-[10px] bg-slate-950"
-                                />
-                            )}
-                        </div>
+                        )}
                     </div>
                     <div className="px-3.5 py-2.5 bg-[#1f2c34] border-t border-white/5 text-right">
                         <div className="text-sm font-bold text-slate-100 truncate">
