@@ -1,5 +1,6 @@
 {
   "files": [
+    "הסרה בטבת.webp",
     "שובר את הצום.webp",
     "נוהג לפנים משורת הדין.webp",
     "Wife - Hi.webp",
@@ -13419,6 +13420,19 @@
       ],
       "dateMillis": 1785929275044,
       "shareId": "d8f98dd45a"
+    },
+    "הסרה בטבת.webp": {
+      "title": "הסרה בטבת",
+      "explanation": "הביטוי משחק על הדמיון הפונטי בין \"עשרה בטבת\" (יום צום יהודי) לבין \"הסרה בטבת\" (קביעת תור להסרת משקפיים בחודש טבת).",
+      "topic": "יהדות ומסורת, מקצועות ועבודה, בית ויומיום, חגים ומועדים",
+      "funny_caption": "מה הוא בהלם... זה לא יהיה בעשרה בטבת, זה מתוכנן בכלל לסוף החודש",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1797762977334,
+      "source_cid": "58bddf095ee54930",
+      "dateMillis": 1797762977334,
+      "shareId": "1fdf2436d3",
+      "noTextUrl": "images-notext/הסרה בטבת.webp"
     },
     "הסרט 'בני המן'.webp": {
       "title": "הסרט 'בני המן'",
@@ -43330,6 +43344,51 @@
       "isAIGenerated": true,
       "createdAt": 1797755440833,
       "source_cid": "851d6f905de29d25",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-20T08:33:44Z",
+          "validated": true,
+          "msg_id": "3EB06F796F0CDFDA06A16B",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-20T08:33:57Z",
+          "validated": true,
+          "msg_id": "3EB0E80C49CF2937749A46",
+          "server_id": "2677",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2677"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-20T08:34:04.166Z",
+          "post_id": "1138628442656171_122139992414884007",
+          "photo_id": "122139992390884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122139992414884007",
+          "validated": true
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-20T08:34:42.922Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122139992414884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-20T08:34:55.992Z",
+          "post_id": "17901634554614594",
+          "url": "https://www.instagram.com/p/DhKfFtUG2_C/",
+          "validated": true
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-20T08:35:08.627Z",
+          "post_id": "2134568262297948480",
+          "url": "https://x.com/sefiTrailer/status/2134568262297948480",
+          "validated": true
+        }
+      ],
       "dateMillis": 1797755440833,
       "shareId": "ddac3afa8d",
       "noTextUrl": "images-notext/שובר את הצום.webp"
@@ -48228,6 +48287,7 @@
     "הסה ל'חרב' 1.webp": 98286,
     "הסיר עולם.webp": 148650,
     "הסף הרופא.webp": 106780,
+    "הסרה בטבת.webp": 107322,
     "הסרט 'בני המן'.webp": 203410,
     "הסרט 'המכות'.webp": 132352,
     "הסרט הדיברות.webp": 99174,
