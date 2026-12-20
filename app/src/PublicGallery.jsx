@@ -665,8 +665,19 @@ export default function PublicGallery({ images, metadata }) {
     const [isThemeMenuOpen, setIsThemeMenuOpen] = useState(false);
     const [isSortOpen, setIsSortOpen] = useState(false);
     const [isFullscreen, setIsFullscreen] = useState(false);
-    const [isRiddleRevealed, setIsRiddleRevealed] = useState(false);
-    const [isWithTextLoaded, setIsWithTextLoaded] = useState(false);
+    // Track reveal/loaded state per specific file/src so navigating to a new image
+    // NEVER flashes the next image's captioned answer for even a single frame (including View Transitions).
+    const [revealedFile, setRevealedFile] = useState(null);
+    const [loadedWithTextSrc, setLoadedWithTextSrc] = useState('');
+    const currentFileRef = useRef(null);
+    const setIsRiddleRevealed = useCallback((nextVal) => {
+        const activeFile = currentFileRef.current;
+        setRevealedFile((prev) => {
+            const prevBool = Boolean(activeFile && prev === activeFile);
+            const resolved = typeof nextVal === 'function' ? nextVal(prevBool) : Boolean(nextVal);
+            return resolved && activeFile ? activeFile : null;
+        });
+    }, []);
     const withTextImgRef = useRef(null);
     const [riddlesOnly, setRiddlesOnly] = useState(false);
     const [navDirection, setNavDirection] = useState('forward');
@@ -898,6 +909,9 @@ export default function PublicGallery({ images, metadata }) {
     }, []);
 
     const withTextSrc = currentFile && hasNoText ? getImageSrc(currentFile, fileMetadata, true) : '';
+    currentFileRef.current = currentFile || null;
+    const isRiddleRevealed = Boolean(currentFile && revealedFile === currentFile);
+    const isWithTextLoaded = Boolean(withTextSrc && loadedWithTextSrc === withTextSrc);
 
     useEffect(() => {
         if (!initialDeepLink || deepLinkAppliedRef.current || shuffledImages.length === 0) return;
@@ -920,7 +934,7 @@ export default function PublicGallery({ images, metadata }) {
             setSearchQuery('');
             setCurrentIndex(targetIdx);
             if (targetHasNoText) {
-                setIsRiddleRevealed(!initialDeepLink.isRiddleMode);
+                setRevealedFile(!initialDeepLink.isRiddleMode ? targetFile : null);
             }
             if (isMobile) setActiveMobileTab('gallery');
         }
@@ -930,9 +944,9 @@ export default function PublicGallery({ images, metadata }) {
         const pending = preserveRevealOnNextFileRef.current;
         if (currentFile && pending && pending.file === currentFile) {
             preserveRevealOnNextFileRef.current = null;
-            setIsRiddleRevealed(pending.reveal);
+            setRevealedFile(pending.reveal ? currentFile : null);
         } else {
-            setIsRiddleRevealed(false);
+            setRevealedFile(null);
         }
         try { document.getElementById(tagsPopoverId)?.hidePopover?.(); } catch { }
     }, [currentFile, tagsPopoverId]);
@@ -962,7 +976,7 @@ export default function PublicGallery({ images, metadata }) {
 
     useEffect(() => {
         if (!currentFile || !hasNoText) {
-            setIsWithTextLoaded(false);
+            setLoadedWithTextSrc('');
             return;
         }
         const noTextSrc = getImageSrc(currentFile, fileMetadata, false);
@@ -970,9 +984,9 @@ export default function PublicGallery({ images, metadata }) {
         preloadAndDecode(withTextSrc);
         const cached = preloadedImageCache.get(withTextSrc);
         if ((cached && cached.complete && cached.naturalWidth > 0) || (withTextImgRef.current?.complete && withTextImgRef.current?.naturalWidth > 0)) {
-            setIsWithTextLoaded(true);
+            setLoadedWithTextSrc(withTextSrc);
         } else {
-            setIsWithTextLoaded(false);
+            setLoadedWithTextSrc('');
         }
     }, [currentFile, fileMetadata, hasNoText, withTextSrc, getImageSrc]);
 
@@ -1491,7 +1505,7 @@ export default function PublicGallery({ images, metadata }) {
                                                                     alt={fileMetadata?.title || 'תמונה עם כיתוב'}
                                                                     loading="eager"
                                                                     decoding="sync"
-                                                                    onLoad={() => setIsWithTextLoaded(true)}
+                                                                    onLoad={() => setLoadedWithTextSrc(withTextSrc)}
                                                                     className={`absolute inset-0 m-auto w-full h-full object-contain filter drop-shadow-2xl transition-opacity duration-500 ease-in-out ${
                                                                         isRiddleRevealed && isWithTextLoaded ? 'opacity-100' : 'opacity-0 pointer-events-none'
                                                                     }`}
@@ -2213,7 +2227,7 @@ export default function PublicGallery({ images, metadata }) {
                                     alt={metadata[currentFile]?.title || 'תמונה בהגדלה מלאה'}
                                     loading="eager"
                                     decoding="sync"
-                                    onLoad={() => setIsWithTextLoaded(true)}
+                                    onLoad={() => setLoadedWithTextSrc(withTextSrc)}
                                     className={`absolute inset-0 m-auto max-h-full max-w-full object-contain shadow-2xl rounded-lg transition-opacity duration-500 ease-in-out ${
                                         isRiddleRevealed && isWithTextLoaded ? 'opacity-100' : 'opacity-0 pointer-events-none'
                                     }`}
