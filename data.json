@@ -42947,6 +42947,61 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1797876704525,
-    "source_cid": "152a119c7f432897"
+    "source_cid": "152a119c7f432897",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-21T18:15:47Z",
+        "validated": true,
+        "msg_id": "3EB0A1214B57B678736483",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-21T18:16:00Z",
+        "validated": true,
+        "msg_id": "3EB0BDE1D897678C26C0DA",
+        "server_id": "2679",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2679"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-21T18:16:09.003Z",
+        "post_id": "1138628442656171_122140156508884007",
+        "photo_id": "122140156484884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140156508884007",
+        "validated": true
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-21T18:16:43.145Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140156508884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-21T18:17:04.003Z",
+        "post_id": "18115516517265383",
+        "url": "https://www.instagram.com/p/DhOGfkiCGMx/",
+        "validated": true
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-21T18:17:16.844Z",
+        "post_id": "2135077148452946032",
+        "url": "https://x.com/sefiTrailer/status/2135077148452946032",
+        "validated": true
+      }
+    ]
+  },
+  "דוקטורט.webp": {
+    "title": "דוקטורט",
+    "explanation": "המשחק בין המילה 'דוקטורט' לבין המילה האנגלית 'Rat' (חולדה), המופיעה בתעודה שחולדה לובשת גלימת בוגרים מקבלת.",
+    "topic": "חיות, טכנולוגיה ומדע, מקצועות ועבודה",
+    "funny_caption": "אומרים שהם מאוד אינטליגנטים",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1797877909371,
+    "source_cid": "d4ed6486ebab6538"
   }
 }
