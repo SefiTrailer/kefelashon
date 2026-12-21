@@ -1,5 +1,6 @@
 {
   "files": [
+    "סרט נא.webp",
     "הסרה בטבת.webp",
     "שובר את הצום.webp",
     "נוהג לפנים משורת הדין.webp",
@@ -13430,6 +13431,51 @@
       "isAIGenerated": true,
       "createdAt": 1797762977334,
       "source_cid": "58bddf095ee54930",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-20T10:39:29Z",
+          "validated": true,
+          "msg_id": "3EB0787F9B04F4124B252B",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-20T10:39:42Z",
+          "validated": true,
+          "msg_id": "3EB0C4FA753CDE04D26C65",
+          "server_id": "2678",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2678"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-20T10:39:47.974Z",
+          "post_id": "1138628442656171_122140003124884007",
+          "photo_id": "122140003100884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140003124884007",
+          "validated": true
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-20T10:40:25.479Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140003124884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-20T10:40:39.035Z",
+          "post_id": "18150077218727957",
+          "url": "https://www.instagram.com/p/DhKteiVDFOR/",
+          "validated": true
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-20T10:40:54.324Z",
+          "post_id": "2134599910997553199",
+          "url": "https://x.com/sefiTrailer/status/2134599910997553199",
+          "validated": true
+        }
+      ],
       "dateMillis": 1797762977334,
       "shareId": "1fdf2436d3",
       "noTextUrl": "images-notext/הסרה בטבת.webp"
@@ -34736,6 +34782,18 @@
       "dateMillis": 1772468311000,
       "shareId": "da291c4b66"
     },
+    "סרט נא.webp": {
+      "title": "סרט נא",
+      "explanation": "משחק מילים בין 'סרט' לשיער או עטיפה לבין בשר בקר וחזה עוף במצבם הנא. בנוסף, ישנו הומור אירוני בכך שהמוצרים נקראים 'סרט נא', אך כל אחד מהם נעשה בעבודת יד ולא על סרט נע.",
+      "topic": "אוכל ושתייה, בית ויומיום, מקצועות ועבודה",
+      "funny_caption": "כל סרט מיוצר ידנית בקפידה!",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1797876704525,
+      "source_cid": "152a119c7f432897",
+      "dateMillis": 1797876704525,
+      "shareId": "4984eb8d9a"
+    },
     "עָטַרַתְּ נדרים.webp": {
       "title": "עָטַרַתְּ נדרים",
       "explanation": "משחק מילים שמיעתי על הטקס הדתי \"התרת נדרים\". התמונה מציגה דמות המעטרת ומקשטת ביופי רב את הנדרים שנכתבו על דף, ובכך הופכת אותם ל\"עטרת נדרים\".",
@@ -49053,6 +49111,7 @@
     "סרט בורקס.webp": 126892,
     "סרט לשיער.webp": 80686,
     "סרט מתח.webp": 116572,
+    "סרט נא.webp": 154022,
     "עָטַרַתְּ נדרים.webp": 185682,
     "עב-רירי.webp": 40802,
     "עבודת כפיים.webp": 203982,
