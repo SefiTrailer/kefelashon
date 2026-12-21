@@ -43002,6 +43002,61 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1797877909371,
-    "source_cid": "d4ed6486ebab6538"
+    "source_cid": "d4ed6486ebab6538",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-21T18:35:35Z",
+        "validated": true,
+        "msg_id": "3EB0C9B6D6D5B5351D3A58",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-21T18:35:48Z",
+        "validated": true,
+        "msg_id": "3EB08402D2A50261E79F7D",
+        "server_id": "2680",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2680"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-21T18:35:54.188Z",
+        "post_id": "1138628442656171_122140157420884007",
+        "photo_id": "122140157396884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140157420884007",
+        "validated": true
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-21T18:36:30.979Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140157420884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-21T18:36:43.984Z",
+        "post_id": "18093318734431501",
+        "url": "https://www.instagram.com/p/DhOIwVNFBkW/",
+        "validated": true
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-21T18:36:59.629Z",
+        "post_id": "2135082109542842869",
+        "url": "https://x.com/sefiTrailer/status/2135082109542842869",
+        "validated": true
+      }
+    ]
+  },
+  "ידי זהב.webp": {
+    "title": "ידי זהב",
+    "explanation": "הביטוי \"ידי זהב\" מתאר אדם מוכשר במיוחד בעבודת כפיים, אך כאן הוא מקבל משמעות מילולית כאשר לנגר אכן יש ידיים צבועות זהב.",
+    "topic": "מקצועות ועבודה, פתגמים וביטויים, בית ויומיום",
+    "funny_caption": "העבודה שלו ברמה בינונית, סבירה לחלוטין",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1797878434763,
+    "source_cid": "c1dac775b2275c31"
   }
 }
