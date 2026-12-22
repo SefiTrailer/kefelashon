@@ -1,5 +1,6 @@
 {
   "files": [
+    "גלגולי נשמות.webp",
     "ככתבו וקילשונו.webp",
     "קֶרֶן אוֹר  קֶרֶן עוֹר.webp",
     "ידי זהב.webp",
@@ -9836,6 +9837,19 @@
       ],
       "dateMillis": 1772468311000,
       "shareId": "0aee34af9a"
+    },
+    "גלגולי נשמות.webp": {
+      "title": "גלגולי נשמות",
+      "explanation": "הביטוי שמתייחס בדרך כלל לגלגול נשמות מיסטי מקבל משמעות הומוריסטית כפולה, כאשר ילדים דתיים המכונים 'נשמות' על ידי אמם עושים גלגלונים בפארק.",
+      "topic": "יהדות ומסורת, פתגמים וביטויים, משפחה וילדים, בית ויומיום",
+      "funny_caption": "העיקר שיוציאו את כל האנרגיה",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1797968752003,
+      "source_cid": "310e2ee38172b86c",
+      "dateMillis": 1797968752003,
+      "shareId": "cd96042e3f",
+      "noTextUrl": "images-notext/גלגולי נשמות.webp"
     },
     "גלי תקיפה.webp": {
       "title": "גלי תקיפה",
@@ -20840,6 +20854,51 @@
       "isAIGenerated": true,
       "createdAt": 1797966245098,
       "source_cid": "7e4184431e86c7ea",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-22T19:08:30Z",
+          "validated": true,
+          "msg_id": "3EB04C87D3E3F2B29535BC",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-22T19:08:44Z",
+          "validated": true,
+          "msg_id": "3EB0F030205CD8CDE9E044",
+          "server_id": "2683",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2683"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-22T19:08:52.791Z",
+          "post_id": "1138628442656171_122140266332884007",
+          "photo_id": "122140266308884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140266332884007",
+          "validated": true
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-22T19:09:27.492Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140266332884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-22T19:09:51.107Z",
+          "post_id": "18053911349827620",
+          "url": "https://www.instagram.com/p/DhQxUt3CGGj/",
+          "validated": true
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-22T19:10:14.656Z",
+          "post_id": "2135452864541855885",
+          "url": "https://x.com/sefiTrailer/status/2135452864541855885",
+          "validated": true
+        }
+      ],
       "dateMillis": 1797966245098,
       "shareId": "a4f2a01064",
       "noTextUrl": "images-notext/ככתבו וקילשונו.webp"
@@ -48447,6 +48506,7 @@
     "גילוי מרעיש.webp": 117312,
     "גילוי עראייס.webp": 152518,
     "גל שקט 1.webp": 86502,
+    "גלגולי נשמות.webp": 335852,
     "גלי תקיפה.webp": 106280,
     "גמבה קטומה.webp": 60094,
     "גמילה מסוכר.webp": 113920,
