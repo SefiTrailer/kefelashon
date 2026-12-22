@@ -1,5 +1,6 @@
 {
   "files": [
+    "קֶרֶן אוֹר  קֶרֶן עוֹר.webp",
     "ידי זהב.webp",
     "דוקטורט.webp",
     "סרט נא.webp",
@@ -19138,6 +19139,51 @@
       "isAIGenerated": true,
       "createdAt": 1797878434763,
       "source_cid": "c1dac775b2275c31",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-21T18:43:12Z",
+          "validated": true,
+          "msg_id": "3EB0EABAB66B7A5254D3B2",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-21T18:43:26Z",
+          "validated": true,
+          "msg_id": "3EB083EBFC3B525D9EC94A",
+          "server_id": "2681",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2681"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-21T18:43:31.240Z",
+          "post_id": "1138628442656171_122140157984884007",
+          "photo_id": "122140157960884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140157984884007",
+          "validated": true
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-21T18:44:04.910Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140157984884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-21T18:44:18.045Z",
+          "post_id": "18223408888357882",
+          "url": "https://www.instagram.com/p/DhOJnxSlMoX/",
+          "validated": true
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-21T18:44:31.549Z",
+          "post_id": "2135084004907024755",
+          "url": "https://x.com/sefiTrailer/status/2135084004907024755",
+          "validated": true
+        }
+      ],
       "dateMillis": 1797878434763,
       "shareId": "30c22c6f64",
       "noTextUrl": "images-notext/ידי זהב.webp"
@@ -39618,6 +39664,19 @@
       "dateMillis": 1772468311000,
       "shareId": "7d1a9ee832"
     },
+    "קֶרֶן אוֹר  קֶרֶן עוֹר.webp": {
+      "title": "קֶרֶן אוֹר / קֶרֶן עוֹר",
+      "explanation": "הביטוי משחק על ההומופוניה בין \"קרן אור\" (קרן הולוגרפית העשויה מאור) לבין \"קרן עור\" (קרן בעל חיים העשויה מעור), המוצגות יחד בחנות למוצרים לבעלי חיים.",
+      "topic": "חיות, טכנולוגיה ומדע, טבע וצומח, בית ויומיום",
+      "funny_caption": "מה המהירות שלה?",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1797934316241,
+      "source_cid": "2519de48cb04d245",
+      "dateMillis": 1797934316241,
+      "shareId": "166bdc7f2e",
+      "noTextUrl": "images-notext/קֶרֶן אוֹר  קֶרֶן עוֹר.webp"
+    },
     "קָרַע-תֶּה.webp": {
       "title": "קָרַע-תֶּה",
       "explanation": "נשמע כמו 'קראטה', רואים דמות של קפה נספרסו שהוא קורע תה בבוקסינג",
@@ -49388,6 +49447,7 @@
     "צריחת גז, צריחת חשמל.webp": 134460,
     "צריחת יתר.webp": 186906,
     "קְרֵם! בֹּא!!!.webp": 115864,
+    "קֶרֶן אוֹר  קֶרֶן עוֹר.webp": 110432,
     "קָרַע-תֶּה.webp": 111612,
     "קאפייה דתית.webp": 249764,
     "קב(א)יי.webp": 128684,
