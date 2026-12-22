@@ -1,5 +1,6 @@
 {
   "files": [
+    "ככתבו וקילשונו.webp",
     "קֶרֶן אוֹר  קֶרֶן עוֹר.webp",
     "ידי זהב.webp",
     "דוקטורט.webp",
@@ -20830,6 +20831,19 @@
       "dateMillis": 1772468311000,
       "shareId": "85798f42b2"
     },
+    "ככתבו וקילשונו.webp": {
+      "title": "ככתבו וקילשונו",
+      "explanation": "הביטוי \"ככתבו וכלשונו\" משולב באופן הומוריסטי עם המילה \"קילשון\", על ידי שימוש בקילשון אמיתי ככלי כתיבה ענק המטביע את האותיות על הנייר.",
+      "topic": "פתגמים וביטויים, בית ויומיום, מקצועות ועבודה",
+      "funny_caption": "הטעות במכור",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1797966245098,
+      "source_cid": "7e4184431e86c7ea",
+      "dateMillis": 1797966245098,
+      "shareId": "a4f2a01064",
+      "noTextUrl": "images-notext/ככתבו וקילשונו.webp"
+    },
     "כל המתפלל על חבירו.webp": {
       "title": "כל המתפלל על חבירו",
       "explanation": "פרשנות חזותית מילולית לביטוי ההלכתי 'כל המתפלל על חיבור הוא נענה תחילה'. התמונה מציגה אדם היושב פיזית על גבו של חבר שלו ומתפלל בלהט, כשהוא נענה תחילה.",
@@ -39673,6 +39687,44 @@
       "isAIGenerated": true,
       "createdAt": 1797934316241,
       "source_cid": "2519de48cb04d245",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-22T10:16:42Z",
+          "validated": true,
+          "msg_id": "3EB0CA02D88FB3A071E32D",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-22T10:16:55Z",
+          "validated": true,
+          "msg_id": "3EB0DF225A3AC40A39A763",
+          "server_id": "2682",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2682"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-22T10:17:01.177Z",
+          "post_id": "1138628442656171_122140220756884007",
+          "photo_id": "122140220726884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140220756884007",
+          "validated": true
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-22T10:17:36.110Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140220756884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-22T10:17:49.272Z",
+          "post_id": "18143980522628783",
+          "url": "https://www.instagram.com/p/DhP0dHcFJpx/",
+          "validated": true
+        }
+      ],
       "dateMillis": 1797934316241,
       "shareId": "166bdc7f2e",
       "noTextUrl": "images-notext/קֶרֶן אוֹר  קֶרֶן עוֹר.webp"
@@ -48784,6 +48836,7 @@
     "כיפה אדומה.webp": 95204,
     "כיראוגירף.webp": 145926,
     "כיתת יורים.webp": 71204,
+    "ככתבו וקילשונו.webp": 235130,
     "כל המתפלל על חבירו.webp": 71366,
     "כלב מאולף.webp": 605682,
     "כלי מיתה.webp": 183486,
