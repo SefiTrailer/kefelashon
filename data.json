@@ -43325,6 +43325,61 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1798053895740,
-    "source_cid": "57afb813fe6febee"
+    "source_cid": "57afb813fe6febee",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-23T19:28:51Z",
+        "validated": true,
+        "msg_id": "3EB03010F2BE7F8FD48D39",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-23T19:29:04Z",
+        "validated": true,
+        "msg_id": "3EB0C4889E44CEA348C8AE",
+        "server_id": "2686",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2686"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-23T19:29:09.739Z",
+        "post_id": "1138628442656171_122140385876884007",
+        "photo_id": "122140385852884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140385876884007",
+        "validated": true
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-23T19:29:45.136Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140385876884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-23T19:29:59.471Z",
+        "post_id": "18140948848671812",
+        "url": "https://www.instagram.com/p/DhTYcG-EeRm/",
+        "validated": true
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-23T19:30:16.260Z",
+        "post_id": "2135820296607154205",
+        "url": "https://x.com/sefiTrailer/status/2135820296607154205",
+        "validated": true
+      }
+    ]
+  },
+  "קיטוב על עוגה.webp": {
+    "title": "קיטוב על עוגה",
+    "explanation": "משחק מילים המשלב בין המושג \"קיטוב\" (פוליטי/חברתי) לבין \"כתיב חסר\" או כתיב של המילה, בהתייחס למגנטים של קטבים (צפון ודרום) ועל גבי עוגה מעוצבת.",
+    "topic": "אוכל ושתייה, פוליטיקה ואקטואליה, בית ויומיום",
+    "funny_caption": "פחמימות זה אוכל מעולה להשלים אחד עם השני!",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1798054653790,
+    "source_cid": "59433398cabce590"
   }
 }
