@@ -43215,6 +43215,61 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1797968752003,
-    "source_cid": "310e2ee38172b86c"
+    "source_cid": "310e2ee38172b86c",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-22T19:49:09Z",
+        "validated": true,
+        "msg_id": "3EB05909E0B4BF6A275981",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-22T19:49:22Z",
+        "validated": true,
+        "msg_id": "3EB0275D0AF5618BA1423C",
+        "server_id": "2684",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2684"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-22T19:49:30.146Z",
+        "post_id": "1138628442656171_122140268126884007",
+        "photo_id": "122140268102884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140268126884007",
+        "validated": true
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-22T19:50:06.428Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140268126884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-22T19:50:20.476Z",
+        "post_id": "18114700688239466",
+        "url": "https://www.instagram.com/p/DhQ1-RDmxoX/",
+        "validated": true
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-22T19:50:36.901Z",
+        "post_id": "2135463024060158316",
+        "url": "https://x.com/sefiTrailer/status/2135463024060158316",
+        "validated": true
+      }
+    ]
+  },
+  "אל יתהלל חוגר כמפתח.webp": {
+    "title": "אל יתהלל חוגר כמפתח",
+    "explanation": "המשחק משלב בין הפתגם המקראי \"אַל יִתְהַלֵּל חֹגֵר כְּמְפַתֵּחַ\" לבין המציאות של חיילים המשרתים כמפתחי תוכנה בצבא. המילה \"חוֹגֵר\" מתייחסת לחוגר (חייל) וגם למי שחוגר חגורה בפתגם המקורי, והמילה \"כְּמְפַתֵּחַ\" משלבת את משמעות המתפתח (מי שמתפאר) עם תפקיד הפיתוח במחשבים.",
+    "topic": "צבא וביטחון, טכנולוגיה ומדע, פתגמים וביטויים, מקצועות ועבודה",
+    "funny_caption": "ובכלל אין לו על מה להתהלל, הוא עדיין ברבע.",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1798052467113,
+    "source_cid": "045474bb8b78f538"
   }
 }
