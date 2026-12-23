@@ -1,5 +1,6 @@
 {
   "files": [
+    "דופק בפטיש.webp",
     "אל יתהלל חוגר כמפתח.webp",
     "גלגולי נשמות.webp",
     "ככתבו וקילשונו.webp",
@@ -5650,6 +5651,51 @@
       "isAIGenerated": true,
       "createdAt": 1798052467113,
       "source_cid": "045474bb8b78f538",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-23T19:06:30Z",
+          "validated": true,
+          "msg_id": "3EB0525B32A7508DE889FE",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-23T19:06:43Z",
+          "validated": true,
+          "msg_id": "3EB01A11241575C6A12BA1",
+          "server_id": "2685",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2685"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-23T19:06:49.626Z",
+          "post_id": "1138628442656171_122140384628884007",
+          "photo_id": "122140384604884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140384628884007",
+          "validated": true
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-23T19:07:26.721Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140384628884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-23T19:07:40.256Z",
+          "post_id": "18227096197345949",
+          "url": "https://www.instagram.com/p/DhTV4uqm1BC/",
+          "validated": true
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-23T19:07:55.955Z",
+          "post_id": "2135814674897674257",
+          "url": "https://x.com/sefiTrailer/status/2135814674897674257",
+          "validated": true
+        }
+      ],
       "dateMillis": 1798052467113,
       "shareId": "8407ae7a17",
       "noTextUrl": "images-notext/אל יתהלל חוגר כמפתח.webp"
@@ -10803,6 +10849,19 @@
       "funny_caption": "\"הווו דונקי-שוט אל תהיה כל כך תמים...\"",
       "dateMillis": 1721050725000,
       "shareId": "93ec519800"
+    },
+    "דופק בפטיש.webp": {
+      "title": "דופק בפטיש",
+      "explanation": "הביטוי משחק על כפל לשון בין 'כונן' מד\"א (שהוא כונן מחשב קשיח) לבין המילה 'דופק' (המציינת מדידת דופק רפואית לצד פעולת ההקשה של פטיש).",
+      "topic": "טכנולוגיה ומדע, מקצועות ועבודה, בית ויומיום, פתגמים וביטויים",
+      "funny_caption": "שירגיש טוב",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1798053895740,
+      "source_cid": "57afb813fe6febee",
+      "dateMillis": 1798053895740,
+      "shareId": "752bb38625",
+      "noTextUrl": "images-notext/דופק בפטיש.webp"
     },
     "דוק רב.webp": {
       "title": "דוק רב",
@@ -48598,6 +48657,7 @@
     "דוחה בשעת נפש 1.webp": 137634,
     "דונלד דק.webp": 53320,
     "דונקי שוט.webp": 137354,
+    "דופק בפטיש.webp": 164990,
     "דוק רב.webp": 67430,
     "דוקטורט.webp": 131814,
     "די כאן.webp": 102018,
