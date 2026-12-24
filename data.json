@@ -43443,6 +43443,54 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1798118939139,
-    "source_cid": "c4d6668d317f4717"
+    "source_cid": "c4d6668d317f4717",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-24T13:32:07Z",
+        "validated": true,
+        "msg_id": "3EB04934A8674007B13044",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-24T13:32:20Z",
+        "validated": true,
+        "msg_id": "3EB0C719E88D7D4E7286F8",
+        "server_id": "2688",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2688"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-24T13:32:28.255Z",
+        "post_id": "1138628442656171_122140472678884007",
+        "photo_id": "122140472654884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140472678884007",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-24T13:33:06.808Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140472678884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-24T13:33:23.364Z",
+        "post_id": "17953891017365677",
+        "url": "https://www.instagram.com/p/DhVUax1JBdj/",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "linkedin",
+        "date": "2026-12-24T13:34:39.383Z",
+        "post_id": "7541858820688609280",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541858821636423680/",
+        "validated": true,
+        "format": "single"
+      }
+    ]
   }
 }
