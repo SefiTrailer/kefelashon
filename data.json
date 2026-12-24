@@ -43517,6 +43517,64 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1798129424702,
-    "source_cid": "a5e60fc16399630d"
+    "source_cid": "a5e60fc16399630d",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-24T16:27:02Z",
+        "validated": true,
+        "msg_id": "3EB0C97CC7441D25C7970C",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-24T16:27:14Z",
+        "validated": true,
+        "msg_id": "3EB0BDAE42868107337854",
+        "server_id": "2689",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2689"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-24T16:27:27.723Z",
+        "post_id": "1138628442656171_122140494170884007",
+        "photo_id": "122140494146884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140494170884007",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-24T16:28:03.716Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140494170884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-24T16:28:21.084Z",
+        "post_id": "17913549987671047",
+        "url": "https://www.instagram.com/p/DhVocMQINVy/",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "linkedin",
+        "date": "2026-12-24T16:29:38.503Z",
+        "post_id": "7541902857923604480",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541902858829402112/",
+        "validated": true,
+        "format": "single"
+      }
+    ]
+  },
+  "A Toast to Life.webp": {
+    "title": "A Toast to Life",
+    "explanation": "הביטוי האנגלי \"A Toast to Life\" (הרמת כוסית לחיים) מקבל משמעות הומוריסטית כפולה בזכות הטוסט החלבי הנוטף גבינה שהזמר מחזיק בידו.",
+    "topic": "אוכל ושתייה, מוזיקה ותרבות, פתגמים וביטויים, אישים ומפורסמים",
+    "funny_caption": "לחיים! לחיים! אין כמו טוסט משובח...",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1798130224505,
+    "source_cid": "f1aad11cc36029ff"
   }
 }
