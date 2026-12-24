@@ -1,5 +1,6 @@
 {
   "files": [
+    "שומר טינה.webp",
     "משכר במצח נחושה.webp",
     "קיטוב על עוגה.webp",
     "דופק בפטיש.webp",
@@ -31252,6 +31253,22 @@
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541858821636423680/",
           "validated": true,
           "format": "single"
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-24T16:05:55.885Z",
+          "post_id": "18187186954437954",
+          "url": "https://www.instagram.com/reel/DhVl1cApTxl/",
+          "validated": true,
+          "mode": "single_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-24T16:06:11.724Z",
+          "post_id": "1012225321578055",
+          "url": "https://www.facebook.com/reel/1012225321578055",
+          "validated": true,
+          "mode": "single_reel"
         }
       ],
       "dateMillis": 1798118939139,
@@ -44209,6 +44226,19 @@
       "dateMillis": 1733738221000,
       "shareId": "2eccf24985"
     },
+    "שומר טינה.webp": {
+      "title": "שומר טינה",
+      "explanation": "הביטוי משחק על כפל משמעות בין \"שומר טינה\" במובן של אדם הנוטר מרות ואצירת טינה (כפי שכתוב בועדת הדיבור), לבין שומר סף או אבטחתו של מתחם \"ספי-טריילר\" (Sefi Trailer) ברקע.",
+      "topic": "פתגמים וביטויים, רגשות ותכונות, מקצועות ועבודה",
+      "funny_caption": "מה הפלא שהוא שומר הראש של טינה גולדסטין",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1798129424702,
+      "source_cid": "a5e60fc16399630d",
+      "dateMillis": 1798129424702,
+      "shareId": "94d90e03a2",
+      "noTextUrl": "images-notext/שומר טינה.webp"
+    },
     "שומר סוד.webp": {
       "title": "שומר סוד",
       "explanation": "משחק מילים המשלב את המונח המוסרי עם המותג \"סוד\". התמונה מציגה שומר חמוש העומד בכניסה למחסן המלא במוצרי ניקוי וכביסה של חברת \"סוד\", ושומר עליהם מכל משמר.",
@@ -50004,6 +50034,7 @@
     "שוטר.webp": 126156,
     "שום דוור.webp": 130282,
     "שומר חוק.webp": 205958,
+    "שומר טינה.webp": 184114,
     "שומר סוד.webp": 116768,
     "שומר על רשת נקייה.webp": 849476,
     "שורום זורום.webp": 99150,

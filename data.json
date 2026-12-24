@@ -43490,7 +43490,33 @@
         "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541858821636423680/",
         "validated": true,
         "format": "single"
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-24T16:05:55.885Z",
+        "post_id": "18187186954437954",
+        "url": "https://www.instagram.com/reel/DhVl1cApTxl/",
+        "validated": true,
+        "mode": "single_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-24T16:06:11.724Z",
+        "post_id": "1012225321578055",
+        "url": "https://www.facebook.com/reel/1012225321578055",
+        "validated": true,
+        "mode": "single_reel"
       }
     ]
+  },
+  "שומר טינה.webp": {
+    "title": "שומר טינה",
+    "explanation": "הביטוי משחק על כפל משמעות בין \"שומר טינה\" במובן של אדם הנוטר מרות ואצירת טינה (כפי שכתוב בועדת הדיבור), לבין שומר סף או אבטחתו של מתחם \"ספי-טריילר\" (Sefi Trailer) ברקע.",
+    "topic": "פתגמים וביטויים, רגשות ותכונות, מקצועות ועבודה",
+    "funny_caption": "מה הפלא שהוא שומר הראש של טינה גולדסטין",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1798129424702,
+    "source_cid": "a5e60fc16399630d"
   }
 }
