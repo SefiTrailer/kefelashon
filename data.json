@@ -43314,6 +43314,14 @@
         "post_id": "2135814674897674257",
         "url": "https://x.com/sefiTrailer/status/2135814674897674257",
         "validated": true
+      },
+      {
+        "platform": "linkedin",
+        "date": "2026-12-23T21:02:18.520Z",
+        "post_id": "7541609091992006656",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7541609091992006656/",
+        "validated": true,
+        "format": "single"
       }
     ]
   },
@@ -43380,6 +43388,61 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1798054653790,
-    "source_cid": "59433398cabce590"
+    "source_cid": "59433398cabce590",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-23T19:41:20Z",
+        "validated": true,
+        "msg_id": "3EB0BCA81186224085A451",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-23T19:41:32Z",
+        "validated": true,
+        "msg_id": "3EB069391B99573C6E65EF",
+        "server_id": "2687",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2687"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-23T19:41:36.566Z",
+        "post_id": "1138628442656171_122140386944884007",
+        "photo_id": "122140386920884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140386944884007",
+        "validated": true
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-23T19:42:13.059Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140386944884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-23T19:42:27.054Z",
+        "post_id": "17961709407297574",
+        "url": "https://www.instagram.com/p/DhTZ3aAHJwC/",
+        "validated": true
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-23T19:42:42.334Z",
+        "post_id": "2135823424308003205",
+        "url": "https://x.com/sefiTrailer/status/2135823424308003205",
+        "validated": true
+      }
+    ]
+  },
+  "משכר במצח נחושה.webp": {
+    "title": "משכר במצח נחושה",
+    "explanation": "משחק מילים ויזואלי על הביטוי \"משקר במצח נחושה\". הברמן מוזג משקאות משכרים (\"משכר\"), בזמן שמצחו עשוי פיזית מנחושת.",
+    "topic": "אוכל ושתייה, פתגמים וביטויים, מקצועות ועבודה",
+    "funny_caption": "שלא ישקר לכם, אלכוהול זה משכר!",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1798118939139,
+    "source_cid": "c4d6668d317f4717"
   }
 }
