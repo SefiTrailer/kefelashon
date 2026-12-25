@@ -1,5 +1,6 @@
 {
   "files": [
+    "שבר את הרשת.webp",
     "ענף הלול.webp",
     "A Toast to Life.webp",
     "שומר טינה.webp",
@@ -37078,6 +37079,62 @@
       "isAIGenerated": true,
       "createdAt": 1798197449795,
       "source_cid": "9dcc439eee1ecde3",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-25T11:21:11Z",
+          "validated": true,
+          "msg_id": "3EB075DC662BD3AF5186A8",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-25T11:21:27Z",
+          "validated": true,
+          "msg_id": "3EB00738325B926B6712B9",
+          "server_id": "2691",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2691"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-25T11:21:35.680Z",
+          "post_id": "1138628442656171_122140576316884007",
+          "photo_id": "122140576292884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140576316884007",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-25T11:22:19.489Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140576316884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-25T11:22:36.997Z",
+          "post_id": "18493499530112321",
+          "url": "https://www.instagram.com/p/DhXqP6JlP8S/",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-25T11:23:10.788Z",
+          "post_id": "2136422440272040188",
+          "url": "https://x.com/sefiTrailer/status/2136422440272040188",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "linkedin",
+          "date": "2026-12-25T11:23:57.235Z",
+          "post_id": "7542188298568593409",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542188299310821376/",
+          "validated": true,
+          "format": "single"
+        }
+      ],
       "dateMillis": 1798197449795,
       "shareId": "16779b8d18",
       "noTextUrl": "images-notext/ענף הלול.webp"
@@ -44023,6 +44080,19 @@
       "dateMillis": 1733905327000,
       "shareId": "3ae7896524"
     },
+    "שבר את הרשת.webp": {
+      "title": "שבר את הרשת",
+      "explanation": "הביטוי \"שבר את הרשת\" מתאר בהשאלה משהו שהפוך לוויראלי באינטרנט, אך בתמונה הוא מקבל משמעות מילולית ופיזית כאשר כדורגל קורע ושובר את רשת השער.",
+      "topic": "ספורט, טכנולוגיה ומדע, פתגמים וביטויים, בית ויומיום",
+      "funny_caption": "הלוואי וזה יהיה וויראלי",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1798198185139,
+      "source_cid": "3f83e31c5699826c",
+      "dateMillis": 1798198185139,
+      "shareId": "732db7ca5a",
+      "noTextUrl": "images-notext/שבר את הרשת.webp"
+    },
     "שו על.webp": {
       "title": "שו על?",
       "explanation": "משחק מילים המשלב ערבית ועברית. המילים \"שו על?\" (מה על? בערבית) נשמעות כמו המילה \"שועל\" בעברית. התמונה מציגה שועל המביט בתמיהה ושואל את הסובבים את השאלה.",
@@ -44389,14 +44459,6 @@
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541902858829402112/",
           "validated": true,
           "format": "single"
-        },
-        {
-          "platform": "instagram_reel",
-          "date": "2026-12-24T19:01:29.490Z",
-          "post_id": "18407125765162750",
-          "url": "https://www.instagram.com/reel/DhV57FtS793/",
-          "validated": true,
-          "mode": "riddle_reel"
         },
         {
           "platform": "facebook_reel",
@@ -50198,6 +50260,7 @@
     "שבחי ירושלים 1.webp": 150500,
     "שבעת המינים.webp": 176508,
     "שבעת פילי תבל.webp": 246636,
+    "שבר את הרשת.webp": 204548,
     "שו על.webp": 85004,
     "שואב 'אבק רובוטי'.webp": 141884,
     "שואב שוטף.webp": 78028,
