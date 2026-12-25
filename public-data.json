@@ -1,5 +1,6 @@
 {
   "files": [
+    "מחלקת גוויה.webp",
     "שבר את הרשת.webp",
     "ענף הלול.webp",
     "A Toast to Life.webp",
@@ -2187,6 +2188,14 @@
           "url": "https://www.facebook.com/reel/1156020707348016",
           "validated": true,
           "mode": "riddle_reel"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-25T11:38:56.567Z",
+          "post_id": "2136426430657339769",
+          "url": "https://x.com/sefiTrailer/status/2136426430657339769",
+          "validated": true,
+          "format": "single"
         }
       ],
       "dateMillis": 1798130224505,
@@ -25794,6 +25803,18 @@
       "dateMillis": 1772468311000,
       "shareId": "b72c5f2d92"
     },
+    "מחלקת גוויה.webp": {
+      "title": "מחלקת גוויה",
+      "explanation": "המשחק בין ׳גוויה׳ (גוף מת) לבין ׳גבייה׳ (גביית חובות) יוצר מצב אבסורדי שבו המנוח נדרש לכאורה לשלם על השהות במכון.",
+      "topic": "מקצועות ועבודה, בית ויומיום, הומור שחור",
+      "funny_caption": "מהחנוטים המצריים, בדיוק מפרשיות השבוע",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1798200636631,
+      "source_cid": "ccd2ac440d996ce5",
+      "dateMillis": 1798200636631,
+      "shareId": "92cd9cbc62"
+    },
     "מחמם מנועים.webp": {
       "title": "מחמם מנועים",
       "explanation": "משחק מילים על הביטוי המתאר הכנה לפעולה. במקום להכין את המכונה, התמונה מציגה אדם העסוק בחימום פיזי ובהטרדה של המנועים, מה שגורם להם להתעצבן ולהתחמם מתסכול.",
@@ -31351,18 +31372,18 @@
           "format": "single"
         },
         {
-          "platform": "instagram_reel",
-          "date": "2026-12-24T16:05:55.885Z",
-          "post_id": "18187186954437954",
-          "url": "https://www.instagram.com/reel/DhVl1cApTxl/",
-          "validated": true,
-          "mode": "single_reel"
-        },
-        {
           "platform": "facebook_reel",
           "date": "2026-12-24T21:56:16.207Z",
           "post_id": "1362471779338039",
           "url": "https://www.facebook.com/reel/1362471779338039",
+          "validated": true,
+          "mode": "showcase_reel"
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-25T11:34:59.871Z",
+          "post_id": "18139891693776255",
+          "url": "https://www.instagram.com/reel/DhXrn-2BSng/",
           "validated": true,
           "mode": "showcase_reel"
         }
@@ -41298,6 +41319,22 @@
           "post_id": "2135823424308003205",
           "url": "https://x.com/sefiTrailer/status/2135823424308003205",
           "validated": true
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-25T12:01:26.464Z",
+          "post_id": "17929689756486179",
+          "url": "https://www.instagram.com/reel/DhXupljJBd1/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-25T12:01:40.980Z",
+          "post_id": "1170716152542237",
+          "url": "https://www.facebook.com/reel/1170716152542237",
+          "validated": true,
+          "mode": "riddle_reel"
         }
       ],
       "dateMillis": 1798054653790,
@@ -44089,6 +44126,62 @@
       "isAIGenerated": true,
       "createdAt": 1798198185139,
       "source_cid": "3f83e31c5699826c",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-25T11:33:38Z",
+          "validated": true,
+          "msg_id": "3EB05490E13DC282C5D4E4",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-25T11:33:52Z",
+          "validated": true,
+          "msg_id": "3EB0643F0A9E132F51AC69",
+          "server_id": "2692",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2692"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-25T11:34:00.146Z",
+          "post_id": "1138628442656171_122140577738884007",
+          "photo_id": "122140577714884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140577738884007",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-25T11:34:42.989Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140577738884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-25T11:34:58.930Z",
+          "post_id": "18675758122003238",
+          "url": "https://www.instagram.com/p/DhXrqgQFG_m/",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-25T11:35:28.955Z",
+          "post_id": "2136425561270403420",
+          "url": "https://x.com/sefiTrailer/status/2136425561270403420",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "linkedin",
+          "date": "2026-12-25T11:36:07.843Z",
+          "post_id": "7542191377317752832",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542191378181718016/",
+          "validated": true,
+          "format": "single"
+        }
+      ],
       "dateMillis": 1798198185139,
       "shareId": "732db7ca5a",
       "noTextUrl": "images-notext/שבר את הרשת.webp"
@@ -44467,6 +44560,22 @@
           "url": "https://www.facebook.com/reel/3066174240409489",
           "validated": true,
           "mode": "riddle_reel"
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-25T11:33:37.152Z",
+          "post_id": "17873984958659327",
+          "url": "https://www.instagram.com/reel/DhXreAvBDCV/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-25T11:39:22.187Z",
+          "post_id": "2136426540573335918",
+          "url": "https://x.com/sefiTrailer/status/2136426540573335918",
+          "validated": true,
+          "format": "single"
         }
       ],
       "dateMillis": 1798129424702,
@@ -49626,6 +49735,7 @@
     "מחט גולני.webp": 93766,
     "מחיר פצצה.webp": 71828,
     "מחלל שבת.webp": 121848,
+    "מחלקת גוויה.webp": 144184,
     "מחמם מנועים.webp": 112812,
     "מחנה יודה.webp": 187048,
     "מחסום לפניך.webp": 128706,
