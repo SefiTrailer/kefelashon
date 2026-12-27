@@ -44007,6 +44007,72 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1798390455432,
-    "source_cid": "6b18694dbbac22d0"
+    "source_cid": "6b18694dbbac22d0",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-27T16:58:16Z",
+        "validated": true,
+        "msg_id": "3EB0BB0BC667BE74EBB9CC",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-27T16:58:29Z",
+        "validated": true,
+        "msg_id": "3EB006DD8FF6567432CA00",
+        "server_id": "2694",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2694"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-27T16:58:43.749Z",
+        "post_id": "1138628442656171_122140846718884007",
+        "photo_id": "122140846694884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140846718884007",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-27T16:59:29.408Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140846718884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-27T16:59:53.415Z",
+        "post_id": "18039718085856697",
+        "url": "https://www.instagram.com/p/DhdabFaisMB/",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-27T17:00:25.256Z",
+        "post_id": "2137232089670127692",
+        "url": "https://x.com/sefiTrailer/status/2137232089670127692",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "linkedin",
+        "date": "2026-12-27T17:01:23.893Z",
+        "post_id": "7542997980677689345",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542997981323665408/",
+        "validated": true,
+        "format": "single"
+      }
+    ]
+  },
+  "נורה למוות.webp": {
+    "title": "נורה למוות",
+    "explanation": "הביטוי משחק על כפל משמעות בין המילה 'נורה' (מנורת LED) לבין המשמעות הקודרת של הביטוי 'יורה למוות', המומחש כאן באופן הומוריסטי על ידי נורת תאורה המותקנת בתוך ארון קבורה.",
+    "topic": "בית ויומיום, פתגמים וביטויים, טכנולוגיה ומדע",
+    "funny_caption": "זה בכלל לא חשוב אם הוא נורה למוות או מת מוות טבעי",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1798391491572,
+    "source_cid": "a6a6bbd591600833"
   }
 }
