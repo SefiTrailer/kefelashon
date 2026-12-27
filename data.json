@@ -44073,6 +44073,72 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1798391491572,
-    "source_cid": "a6a6bbd591600833"
+    "source_cid": "a6a6bbd591600833",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-27T17:16:38Z",
+        "validated": true,
+        "msg_id": "3EB0BB683B3E76E7FE5115",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-27T17:16:52Z",
+        "validated": true,
+        "msg_id": "3EB055362B552DF2B6F72F",
+        "server_id": "2695",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2695"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-27T17:17:00.116Z",
+        "post_id": "1138628442656171_122140848974884007",
+        "photo_id": "122140848950884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140848974884007",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-27T17:17:55.010Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140848974884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-27T17:18:10.142Z",
+        "post_id": "18142491427632205",
+        "url": "https://www.instagram.com/p/DhdchzGFORQ/",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-27T17:18:39.114Z",
+        "post_id": "2137236686840926448",
+        "url": "https://x.com/sefiTrailer/status/2137236686840926448",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "linkedin",
+        "date": "2026-12-27T17:19:22.132Z",
+        "post_id": "7543002523218034688",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543002524111429633/",
+        "validated": true,
+        "format": "single"
+      }
+    ]
+  },
+  "מנוסה.webp": {
+    "title": "מנוסה",
+    "explanation": "המילה 'מנוסה' מקבלת כפל משמעות: אדם בעל ניסיון מקצועي, לעומת פעולת בריחה וריצה המונית (מנוסה מהמשטרה בהפגנה).",
+    "topic": "פוליטיקה ואקטואליה, רגשות ותכונות, משטרה, הפגנות",
+    "funny_caption": "היא יודעת מה היא אומרת, היא מנוסה!",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1798392167784,
+    "source_cid": "c26a0075228904c2"
   }
 }
