@@ -43204,6 +43204,22 @@
         "post_id": "2135452864541855885",
         "url": "https://x.com/sefiTrailer/status/2135452864541855885",
         "validated": true
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-27T12:01:32.767Z",
+        "post_id": "18122488268095236",
+        "url": "https://www.instagram.com/reel/Dhc4PnQgzhu/",
+        "validated": true,
+        "mode": "riddle_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-27T12:01:53.284Z",
+        "post_id": "1872556837389452",
+        "url": "https://www.facebook.com/reel/1872556837389452",
+        "validated": true,
+        "mode": "riddle_reel"
       }
     ]
   },
@@ -43259,6 +43275,22 @@
         "post_id": "2135463024060158316",
         "url": "https://x.com/sefiTrailer/status/2135463024060158316",
         "validated": true
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-27T07:01:53.800Z",
+        "post_id": "17910703761673762",
+        "url": "https://www.instagram.com/reel/DhcV8nSSyLl/",
+        "validated": true,
+        "mode": "riddle_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-27T07:02:11.998Z",
+        "post_id": "1706560367861466",
+        "url": "https://www.facebook.com/reel/1706560367861466",
+        "validated": true,
+        "mode": "riddle_reel"
       }
     ]
   },
@@ -43393,6 +43425,22 @@
         "post_id": "2135820296607154205",
         "url": "https://x.com/sefiTrailer/status/2135820296607154205",
         "validated": true
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-26T18:01:27.096Z",
+        "post_id": "18187784647441741",
+        "url": "https://www.instagram.com/reel/Dha8pLstyPm/",
+        "validated": true,
+        "mode": "riddle_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-26T18:01:43.402Z",
+        "post_id": "3724328007728073",
+        "url": "https://www.facebook.com/reel/3724328007728073",
+        "validated": true,
+        "mode": "riddle_reel"
       }
     ]
   },
@@ -43768,6 +43816,22 @@
         "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542188299310821376/",
         "validated": true,
         "format": "single"
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-25T13:55:33.834Z",
+        "post_id": "17892463773492510",
+        "url": "https://www.instagram.com/reel/DhX7tWWATrz/",
+        "validated": true,
+        "mode": "riddle_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-25T13:55:51.138Z",
+        "post_id": "1680206866339278",
+        "url": "https://www.facebook.com/reel/1680206866339278",
+        "validated": true,
+        "mode": "riddle_reel"
       }
     ]
   },
@@ -43834,6 +43898,22 @@
         "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542191378181718016/",
         "validated": true,
         "format": "single"
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-25T14:07:56.227Z",
+        "post_id": "18133130920883188",
+        "url": "https://www.instagram.com/reel/DhX9IA2tGXq/",
+        "validated": true,
+        "mode": "riddle_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-25T14:08:16.613Z",
+        "post_id": "1817889755959157",
+        "url": "https://www.facebook.com/reel/1817889755959157",
+        "validated": true,
+        "mode": "riddle_reel"
       }
     ]
   },
@@ -43845,6 +43925,88 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1798200636631,
-    "source_cid": "ccd2ac440d996ce5"
+    "source_cid": "ccd2ac440d996ce5",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-25T12:13:07Z",
+        "validated": true,
+        "msg_id": "3EB0882611AFCD140D2431",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-25T12:13:20Z",
+        "validated": true,
+        "msg_id": "3EB04CE8FC2759881F5086",
+        "server_id": "2693",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2693"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-25T12:13:44.443Z",
+        "post_id": "1138628442656171_122140580774884007",
+        "photo_id": "122140580750884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140580774884007",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-25T12:14:25.349Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140580774884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-25T12:14:45.422Z",
+        "post_id": "18137844889770993",
+        "url": "https://www.instagram.com/p/DhXwNvkm-EG/",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-25T12:15:08.865Z",
+        "post_id": "2136435546289217727",
+        "url": "https://x.com/sefiTrailer/status/2136435546289217727",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "linkedin",
+        "date": "2026-12-25T12:15:45.642Z",
+        "post_id": "7542201357693296640",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542201358616059904/",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-25T14:47:26.427Z",
+        "post_id": "18220710949325830",
+        "url": "https://www.instagram.com/reel/DhYBpHIhJ9H/",
+        "validated": true,
+        "mode": "showcase_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-25T14:47:41.250Z",
+        "post_id": "1481027826987576",
+        "url": "https://www.facebook.com/reel/1481027826987576",
+        "validated": true,
+        "mode": "showcase_reel"
+      }
+    ]
+  },
+  "שמיכה זוגית.webp": {
+    "title": "שמיכה זוגית",
+    "explanation": "משחק מילים בין 'שמיכה זוגית' במובן של מידת מצעים למיטה לבין 'מספר זוגי' במתמטיקה, המומحש על ידי הדפסת מספרים זוגיים על גבי השמיכה.",
+    "topic": "טכנולוגיה ומדע, בית ויומיום, מתמטיקה, מצעים, משחקי מילים",
+    "funny_caption": "זה לא בהכרח מתאים למיטה זוגית.",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1798390455432,
+    "source_cid": "6b18694dbbac22d0"
   }
 }
