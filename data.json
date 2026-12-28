@@ -43046,6 +43046,22 @@
         "post_id": "2135082109542842869",
         "url": "https://x.com/sefiTrailer/status/2135082109542842869",
         "validated": true
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-28T12:01:29.875Z",
+        "post_id": "18148782790718266",
+        "url": "https://www.instagram.com/reel/DhfdBsJTDUa/",
+        "validated": true,
+        "mode": "riddle_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-28T12:01:49.550Z",
+        "post_id": "1718855576421332",
+        "url": "https://www.facebook.com/reel/1718855576421332",
+        "validated": true,
+        "mode": "riddle_reel"
       }
     ]
   },
@@ -43101,6 +43117,22 @@
         "post_id": "2135084004907024755",
         "url": "https://x.com/sefiTrailer/status/2135084004907024755",
         "validated": true
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-28T07:01:34.176Z",
+        "post_id": "18032975657868505",
+        "url": "https://www.instagram.com/reel/Dhe6s4TuwZb/",
+        "validated": true,
+        "mode": "riddle_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-28T07:01:53.781Z",
+        "post_id": "1000974596183210",
+        "url": "https://www.facebook.com/reel/1000974596183210",
+        "validated": true,
+        "mode": "riddle_reel"
       }
     ]
   },
@@ -43149,6 +43181,22 @@
         "post_id": "18143980522628783",
         "url": "https://www.instagram.com/p/DhP0dHcFJpx/",
         "validated": true
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-27T18:01:46.977Z",
+        "post_id": "18108023945647997",
+        "url": "https://www.instagram.com/reel/Dhdhe1_hKmJ/",
+        "validated": true,
+        "mode": "riddle_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-27T18:02:04.386Z",
+        "post_id": "1708224100836074",
+        "url": "https://www.facebook.com/reel/1708224100836074",
+        "validated": true,
+        "mode": "riddle_reel"
       }
     ]
   },
@@ -44062,6 +44110,22 @@
         "url": "https://www.linkedin.com/feed/update/urn:li:activity:7542997981323665408/",
         "validated": true,
         "format": "single"
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-27T19:33:27.114Z",
+        "post_id": "18006623841033622",
+        "url": "https://www.instagram.com/reel/Dhdr9mFp2Gy/",
+        "validated": true,
+        "mode": "riddle_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-27T19:33:41.529Z",
+        "post_id": "4507148969599455",
+        "url": "https://www.facebook.com/reel/4507148969599455",
+        "validated": true,
+        "mode": "riddle_reel"
       }
     ]
   },
@@ -44128,6 +44192,22 @@
         "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543002524111429633/",
         "validated": true,
         "format": "single"
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-27T19:51:09.579Z",
+        "post_id": "18054459755834359",
+        "url": "https://www.instagram.com/reel/Dhdt_jgs3Rn/",
+        "validated": true,
+        "mode": "showcase_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-27T19:51:26.734Z",
+        "post_id": "1155776907439031",
+        "url": "https://www.facebook.com/reel/1155776907439031",
+        "validated": true,
+        "mode": "showcase_reel"
       }
     ]
   },
@@ -44139,6 +44219,80 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1798392167784,
-    "source_cid": "c26a0075228904c2"
+    "source_cid": "c26a0075228904c2",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-27T17:26:51Z",
+        "validated": true,
+        "msg_id": "3EB05FEF130FA187CB965E",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-27T17:27:04Z",
+        "validated": true,
+        "msg_id": "3EB08B7B9CCA0320B44857",
+        "server_id": "2696",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2696"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-27T17:27:28.134Z",
+        "post_id": "1138628442656171_122140849688884007",
+        "photo_id": "122140849664884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140849688884007",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-27T17:28:13.732Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122140849688884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-27T17:28:31.912Z",
+        "post_id": "18081145751497011",
+        "url": "https://www.instagram.com/p/Dhddtp4FOtq/",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-27T17:29:02.821Z",
+        "post_id": "2137239308692054198",
+        "url": "https://x.com/sefiTrailer/status/2137239308692054198",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "instagram_reel",
+        "date": "2026-12-27T20:00:36.754Z",
+        "post_id": "18004626039019148",
+        "url": "https://www.instagram.com/reel/DhdvE5Ns4c1/",
+        "validated": true,
+        "mode": "riddle_reel"
+      },
+      {
+        "platform": "facebook_reel",
+        "date": "2026-12-27T20:00:50.665Z",
+        "post_id": "1035548476291580",
+        "url": "https://www.facebook.com/reel/1035548476291580",
+        "validated": true,
+        "mode": "riddle_reel"
+      }
+    ]
+  },
+  "שומו שמיים.webp": {
+    "title": "שומו שמיים",
+    "explanation": "הביטוי מבוסס על משחק מילים בין הביטוי הדתי \"שמים וארץ\" / \"שמעו שמים\" לבין המונח המקצועי \"שומת מקרקעין\" (הערכת שווי נכס), בהתייחס לשמאים שמעריכים את שווי השמים.",
+    "topic": "יהדות ומסורת, מקצועות ועבודה, טבע וצומח, פתגמים וביטויים",
+    "funny_caption": "הדוח שמאות אחרון העיב עליהם, הסיר את כל הערפל סביב הנושא",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1798473375112,
+    "source_cid": "c9ed9600574541ea"
   }
 }
