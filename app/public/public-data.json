@@ -1,5 +1,6 @@
 {
   "files": [
+    "רב ניצב.webp",
     "יש גברים בדו.webp",
     "שומו שמיים.webp",
     "מנוסה.webp",
@@ -21859,7 +21860,62 @@
       "isAIGenerated": true,
       "source_cid": "cd96caa324641c49",
       "createdAt": 1794766986210,
-      "social_posts": [],
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-31T20:43:55Z",
+          "validated": true,
+          "msg_id": "3EB00FC0F8D58E1B8A5D83",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-31T20:44:08Z",
+          "validated": true,
+          "msg_id": "3EB08D03CA54F7BE158883",
+          "server_id": "2699",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2699"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-31T20:44:16.733Z",
+          "post_id": "1138628442656171_122141380520884007",
+          "photo_id": "122141380490884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122141380520884007",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-31T20:44:55.262Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122141380520884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-31T20:45:14.035Z",
+          "post_id": "18354383770285951",
+          "url": "https://www.instagram.com/p/DhoHZlQFCI7/",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-31T20:45:38.341Z",
+          "post_id": "2138738338920296765",
+          "url": "https://x.com/sefiTrailer/status/2138738338920296765",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "linkedin",
+          "date": "2026-12-31T20:46:14.671Z",
+          "post_id": "7544504149678112769",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544504150605312000/",
+          "validated": true,
+          "format": "single"
+        }
+      ],
       "dateMillis": 1794766986210,
       "shareId": "e373e76c2d",
       "noTextUrl": "images-notext/כף-ריסין.webp"
@@ -43025,6 +43081,19 @@
       "dateMillis": 1772468311000,
       "shareId": "d57fdb8923"
     },
+    "רב ניצב.webp": {
+      "title": "רב ניצב",
+      "explanation": "משחק מילים על דרגת הפיקוד הבכירה ביותר במשטרת ישראל, 'רב ניצב' – המוצגת כאן באופן מילולי כרב המשמש כניצב (שחקן רקע) על סט צילומים.",
+      "topic": "יהדות ומסורת, צבא וביטחון, מוזיקה ותרבות, מקצועות ועבודה, קולנוע",
+      "funny_caption": "לפחות הוא לא היה צריך לריב עם אף אחד",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1798750406456,
+      "source_cid": "f83d9b2df242dede",
+      "dateMillis": 1798750406456,
+      "shareId": "8a51144d86",
+      "noTextUrl": "images-notext/רב ניצב.webp"
+    },
     "רב קומות.webp": {
       "title": "רב קומות",
       "explanation": "משחק מילים כפול. מצד אחד - מדובר על בניין שנקרא 'רב קומות' (בניין בן הרבה קומות). מצד שני, הבניין עצמו מעוצב כמו 'רב' יהודי (עם פאות וזקן) שהוא מתאגרף, כלומר 'רב קומות' במובן של מתאגרף (רב, נאבק בקרב מכות) שאומר לשני קום, קומות - לקום.",
@@ -51053,6 +51122,7 @@
     "רב חובל.webp": 146776,
     "רב מובהק.webp": 136490,
     "רב ממדים.webp": 64618,
+    "רב ניצב.webp": 126102,
     "רב קומות.webp": 112232,
     "רבים ביד מעטים (גרסה חדשה).webp": 279526,
     "רבים ביד מעטים.webp": 219074,
