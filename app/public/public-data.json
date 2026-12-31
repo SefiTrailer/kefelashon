@@ -1,5 +1,6 @@
 {
   "files": [
+    "יש גברים בדו.webp",
     "שומו שמיים.webp",
     "מנוסה.webp",
     "נורה למוות.webp",
@@ -3207,6 +3208,22 @@
           "post_id": "2134367236047646835",
           "url": "https://x.com/sefiTrailer/status/2134367236047646835",
           "validated": true
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-30T07:01:44.137Z",
+          "post_id": "17884277871634807",
+          "url": "https://www.instagram.com/reel/DhkEU1Wt7nv/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-30T07:02:01.042Z",
+          "post_id": "1159501447004331",
+          "url": "https://www.facebook.com/reel/1159501447004331",
+          "validated": true,
+          "mode": "riddle_reel"
         }
       ],
       "dateMillis": 1797707551032,
@@ -8320,6 +8337,22 @@
           "post_id": "2134329784318804074",
           "url": "https://x.com/sefiTrailer/status/2134329784318804074",
           "validated": true
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-30T12:01:42.313Z",
+          "post_id": "18050411522838099",
+          "url": "https://www.instagram.com/reel/DhkmpnUJ8Fg/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-30T12:02:00.522Z",
+          "post_id": "1668456565297530",
+          "url": "https://www.facebook.com/reel/1668456565297530",
+          "validated": true,
+          "mode": "riddle_reel"
         }
       ],
       "dateMillis": 1797698623259,
@@ -19470,6 +19503,22 @@
           "post_id": "2133891623847403667",
           "url": "https://x.com/sefiTrailer/status/2133891623847403667",
           "validated": true
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-31T07:01:32.876Z",
+          "post_id": "17933406822443661",
+          "url": "https://www.instagram.com/reel/DhmpFdSgbeX/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-31T07:01:52.843Z",
+          "post_id": "1098353286600974",
+          "url": "https://www.facebook.com/reel/1098353286600974",
+          "validated": true,
+          "mode": "riddle_reel"
         }
       ],
       "dateMillis": 1797594079319,
@@ -20166,6 +20215,19 @@
       "funny_caption": "מאז הקורונה הם סובלים מ'תתרנות', הבטיחו להם טיפול נסיוני בעיר הזו.",
       "dateMillis": 1726502164000,
       "shareId": "d1f230ad39"
+    },
+    "יש גברים בדו.webp": {
+      "title": "יש גברים בדו",
+      "explanation": "המשחק בין הביטוי המוכר 'יש דברים בגו' לבין 'יש גברים בדו' (במדויק), המשמש כשלט פרסום משעשע לגיוס למקהלת גברים דתיים שלא מזייפים.",
+      "topic": "מוזיקה ותרבות, פתגמים וביטויים, יהדות ומסורת",
+      "funny_caption": "אם הם מצליחים, אז באמת 'יש דברים בגו'!",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1798748951301,
+      "source_cid": "01b47e616051e546",
+      "dateMillis": 1798748951301,
+      "shareId": "af5deae087",
+      "noTextUrl": "images-notext/יש גברים בדו.webp"
     },
     "יש מנהיג לבירה.webp": {
       "title": "יש מנהיג לבירה",
@@ -21383,6 +21445,22 @@
           "post_id": "2134327881988014427",
           "url": "https://x.com/sefiTrailer/status/2134327881988014427",
           "validated": true
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-30T18:01:34.035Z",
+          "post_id": "18100986401692868",
+          "url": "https://www.instagram.com/reel/DhlP1lNgrxE/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-30T18:01:48.516Z",
+          "post_id": "1526988079355986",
+          "url": "https://www.facebook.com/reel/1526988079355986",
+          "validated": true,
+          "mode": "riddle_reel"
         }
       ],
       "dateMillis": 1797698226687,
@@ -28021,6 +28099,22 @@
           "post_id": "2133885747854020935",
           "url": "https://x.com/sefiTrailer/status/2133885747854020935",
           "validated": true
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-31T18:01:59.763Z",
+          "post_id": "18137905916492354",
+          "url": "https://www.instagram.com/reel/Dhn0qeCqHMy/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-31T18:02:22.884Z",
+          "post_id": "1965750934838526",
+          "url": "https://www.facebook.com/reel/1965750934838526",
+          "validated": true,
+          "mode": "riddle_reel"
         }
       ],
       "dateMillis": 1797592794380,
@@ -32601,6 +32695,22 @@
           "post_id": "2134565322107838800",
           "url": "https://x.com/sefiTrailer/status/2134565322107838800",
           "validated": true
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-29T18:01:26.889Z",
+          "post_id": "18033661850698859",
+          "url": "https://www.instagram.com/reel/DhirB29IKQm/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-29T18:01:44.335Z",
+          "post_id": "1496258809262003",
+          "url": "https://www.facebook.com/reel/1496258809262003",
+          "validated": true,
+          "mode": "riddle_reel"
         }
       ],
       "dateMillis": 1797754696927,
@@ -35710,6 +35820,22 @@
           "post_id": "2135077148452946032",
           "url": "https://x.com/sefiTrailer/status/2135077148452946032",
           "validated": true
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-28T18:01:33.382Z",
+          "post_id": "18190151503418686",
+          "url": "https://www.instagram.com/reel/DhgGO5ezG4D/",
+          "validated": true,
+          "mode": "showcase_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-28T18:01:52.137Z",
+          "post_id": "1513285450750156",
+          "url": "https://www.facebook.com/reel/1513285450750156",
+          "validated": true,
+          "mode": "showcase_reel"
         }
       ],
       "dateMillis": 1797876704525,
@@ -44836,6 +44962,78 @@
       "isAIGenerated": true,
       "createdAt": 1798473375112,
       "source_cid": "c9ed9600574541ea",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-28T16:03:50Z",
+          "validated": true,
+          "msg_id": "3EB002AADAFEF3F4F23C55",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-28T16:04:03Z",
+          "validated": true,
+          "msg_id": "3EB0CCC350846E6C10607E",
+          "server_id": "2697",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2697"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-28T16:04:29.035Z",
+          "post_id": "1138628442656171_122140985480884007",
+          "photo_id": "122140985444884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140985480884007",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-28T16:05:13.945Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122140985480884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-28T16:05:33.332Z",
+          "post_id": "18132609955656370",
+          "url": "https://www.instagram.com/p/Dhf5AzHG_9Y/",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-28T16:05:57.615Z",
+          "post_id": "2137580795758035455",
+          "url": "https://x.com/sefiTrailer/status/2137580795758035455",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "linkedin",
+          "date": "2026-12-28T16:06:35.176Z",
+          "post_id": "7543346608713646080",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543346609330405376/",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-28T18:38:02.767Z",
+          "post_id": "18039339878884594",
+          "url": "https://www.instagram.com/reel/DhgKbC-AOMe/",
+          "validated": true,
+          "mode": "showcase_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-28T18:38:18.464Z",
+          "post_id": "1202814885607288",
+          "url": "https://www.facebook.com/reel/1202814885607288",
+          "validated": true,
+          "mode": "showcase_reel"
+        }
+      ],
       "dateMillis": 1798473375112,
       "shareId": "0958b4a4b8"
     },
@@ -49341,6 +49539,22 @@
           "post_id": "2133888456296460624",
           "url": "https://x.com/sefiTrailer/status/2133888456296460624",
           "validated": true
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-31T12:01:43.089Z",
+          "post_id": "17897006751455859",
+          "url": "https://www.instagram.com/reel/DhnLbpbtmmn/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-31T12:02:01.834Z",
+          "post_id": "1839815787251349",
+          "url": "https://www.facebook.com/reel/1839815787251349",
+          "validated": true,
+          "mode": "riddle_reel"
         }
       ],
       "dateMillis": 1797593461327,
@@ -49989,6 +50203,7 @@
     "ירושה ליים.webp": 122272,
     "ירידה במשקל.webp": 129148,
     "יריחו.webp": 140116,
+    "יש גברים בדו.webp": 156396,
     "יש מנהיג לבירה.webp": 67450,
     "יש שרביט.webp": 83334,
     "ישיבה של מעלה.webp": 123456,
