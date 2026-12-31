@@ -39435,17 +39435,6 @@
     "createdAt": 1794766978183,
     "social_posts": []
   },
-  "כף-ריסין_1.webp": {
-    "title": "כף-ריסין",
-    "explanation": "נוצר ב-Gemini מתוך הצ'אט: \"אמרת שיהיו חרוט על השיש בכתב יפהפיה 'כף-ריסין'\n\nשיהיו חרוט על השיש בכתב יפהפיה 'כף-ריסין'...\"",
-    "topic": "יצירות חדשות, Gemini",
-    "funny_caption": "",
-    "isApproved": false,
-    "isAIGenerated": true,
-    "source_cid": "cd96caa324641c49",
-    "createdAt": 1794766986210,
-    "social_posts": []
-  },
   "דיסוננס של שקט ורעש ויזואלי.webp": {
     "title": "דיסוננס של שקט ורעש ויזואלי",
     "explanation": "נוצר ב-Gemini מתוך הצ'אט: \"אמרת שיהיה ברור יותר שזה כתוב על הקיר ברקע\n\nשיהיה ברור יותר שזה כתוב על הקיר ברקע...\"",
@@ -44503,6 +44492,65 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1798748951301,
-    "source_cid": "01b47e616051e546"
+    "source_cid": "01b47e616051e546",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2026-12-31T20:38:28Z",
+        "validated": true,
+        "msg_id": "3EB0DBA30D3EAF8BD31C17",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2026-12-31T20:38:42Z",
+        "validated": true,
+        "msg_id": "3EB0E48F109003BD898F4D",
+        "server_id": "2698",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2698"
+      },
+      {
+        "platform": "facebook",
+        "date": "2026-12-31T20:38:48.972Z",
+        "post_id": "1138628442656171_122141379926884007",
+        "photo_id": "122141379902884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122141379926884007",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2026-12-31T20:39:30.399Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122141379926884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2026-12-31T20:39:46.587Z",
+        "post_id": "18104369210430900",
+        "url": "https://www.instagram.com/p/DhoGx7lFJJc/",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "x",
+        "date": "2026-12-31T20:40:10.236Z",
+        "post_id": "2138736965646184611",
+        "url": "https://x.com/sefiTrailer/status/2138736965646184611",
+        "validated": true,
+        "format": "single"
+      }
+    ]
+  },
+  "כף-ריסין.webp": {
+    "title": "כף-ריסין",
+    "explanation": "התמונה משלבת בין המילה 'כף' לבין המדינה 'קפריסין', כך שנוצר משחק מילים ויזואלי על בסיס צליל השם.",
+    "topic": "בית ויומיום, מקצועות ועבודה",
+    "funny_caption": "זה בכלל תוצרת הארץ",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "source_cid": "cd96caa324641c49",
+    "createdAt": 1794766986210,
+    "social_posts": []
   }
 }
