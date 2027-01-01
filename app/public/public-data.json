@@ -1,5 +1,6 @@
 {
   "files": [
+    "מ'עייף'.webp",
     "מחמם את הלב.webp",
     "רב ניצב.webp",
     "יש גברים בדו.webp",
@@ -20274,6 +20275,22 @@
           "url": "https://x.com/sefiTrailer/status/2138736965646184611",
           "validated": true,
           "format": "single"
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-31T23:12:26.406Z",
+          "post_id": "18136668886837941",
+          "url": "https://www.instagram.com/reel/DhoYMmEOoSB/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-31T23:12:46.834Z",
+          "post_id": "1520712010159282",
+          "url": "https://www.facebook.com/reel/1520712010159282",
+          "validated": true,
+          "mode": "riddle_reel"
         }
       ],
       "dateMillis": 1798748951301,
@@ -21915,6 +21932,22 @@
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544504150605312000/",
           "validated": true,
           "format": "single"
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-31T23:17:49.633Z",
+          "post_id": "18127566368068976",
+          "url": "https://www.instagram.com/reel/DhoY0BSOWX2/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-31T23:18:06.898Z",
+          "post_id": "4669595953275476",
+          "url": "https://www.facebook.com/reel/4669595953275476",
+          "validated": true,
+          "mode": "riddle_reel"
         }
       ],
       "dateMillis": 1794766986210,
@@ -23441,6 +23474,19 @@
       ],
       "dateMillis": 1785929512291,
       "shareId": "de2bf7dbb2"
+    },
+    "מ'עייף'.webp": {
+      "title": "מ'עייף'",
+      "explanation": "השם \"מ'עייף\" משחק על צליל המילה שמשמעותה גורם לעייפות, אך בפועל מתאר בית קפה שבו כל המוכרים עייפים מאוד.",
+      "topic": "אוכל ושתייה, בית ויומיום, מקצועות ועבודה, רגשות ותכונות",
+      "funny_caption": "דווקא הקפה מעורר מאוד",
+      "isApproved": true,
+      "isAIGenerated": true,
+      "createdAt": 1798802911197,
+      "source_cid": "eca2b89ee485a669",
+      "dateMillis": 1798802911197,
+      "shareId": "96d2a37554",
+      "noTextUrl": "images-notext/מ'עייף'.webp"
     },
     "מְאַפֶּרֶת.webp": {
       "title": "מְאַפֶּרֶת",
@@ -26178,6 +26224,78 @@
       "isAIGenerated": true,
       "createdAt": 1798751250368,
       "source_cid": "0347dca102bcd76b",
+      "social_posts": [
+        {
+          "platform": "whatsapp",
+          "date": "2026-12-31T21:14:51Z",
+          "validated": true,
+          "msg_id": "3EB020377631ED85791BAD",
+          "remote_jid": "120363403780767656@g.us"
+        },
+        {
+          "platform": "whatsapp_channel",
+          "date": "2026-12-31T21:15:04Z",
+          "validated": true,
+          "msg_id": "3EB05EE99A944736D73007",
+          "server_id": "2701",
+          "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2701"
+        },
+        {
+          "platform": "facebook",
+          "date": "2026-12-31T21:15:15.857Z",
+          "post_id": "1138628442656171_122141382488884007",
+          "photo_id": "122141382464884007",
+          "url": "https://www.facebook.com/122131221542884007/posts/122141382488884007",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "facebook-personal",
+          "date": "2026-12-31T21:15:55.747Z",
+          "url": "https://www.facebook.com/122131221542884007/posts/122141382488884007",
+          "validated": true
+        },
+        {
+          "platform": "instagram",
+          "date": "2026-12-31T21:16:17.293Z",
+          "post_id": "17936318229441063",
+          "url": "https://www.instagram.com/p/DhoK8p_Co-X/",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "x",
+          "date": "2026-12-31T21:16:40.627Z",
+          "post_id": "2138746151814017253",
+          "url": "https://x.com/sefiTrailer/status/2138746151814017253",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "linkedin",
+          "date": "2026-12-31T21:17:22.726Z",
+          "post_id": "7544511983975297025",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544511985049210880/",
+          "validated": true,
+          "format": "single"
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-31T23:48:54.551Z",
+          "post_id": "18136437034701063",
+          "url": "https://www.instagram.com/reel/DhocXjjtcmO/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-31T23:49:14.456Z",
+          "post_id": "1647390363335629",
+          "url": "https://www.facebook.com/reel/1647390363335629",
+          "validated": true,
+          "mode": "riddle_reel"
+        }
+      ],
       "dateMillis": 1798751250368,
       "shareId": "a4a86bb8f5",
       "noTextUrl": "images-notext/מחמם את הלב.webp"
@@ -43158,6 +43276,22 @@
           "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544507353614811137/",
           "validated": true,
           "format": "single"
+        },
+        {
+          "platform": "instagram_reel",
+          "date": "2026-12-31T23:30:49.747Z",
+          "post_id": "17932661280441632",
+          "url": "https://www.instagram.com/reel/DhoaTTxuYPE/",
+          "validated": true,
+          "mode": "riddle_reel"
+        },
+        {
+          "platform": "facebook_reel",
+          "date": "2026-12-31T23:31:07.528Z",
+          "post_id": "3784313095054953",
+          "url": "https://www.facebook.com/reel/3784313095054953",
+          "validated": true,
+          "mode": "riddle_reel"
         }
       ],
       "dateMillis": 1798750406456,
@@ -50515,6 +50649,7 @@
     "לשבת על כוס קפה.webp": 78830,
     "לשון חדה.webp": 100022,
     "מ'טילים' אימה.webp": 161054,
+    "מ'עייף'.webp": 193636,
     "מְאַפֶּרֶת.webp": 98686,
     "מְיַשֵּׁר עֲדוּרִים.webp": 211596,
     "מְצַפֶּה לְבֶּן.webp": 70226,
