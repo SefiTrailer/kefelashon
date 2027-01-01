@@ -44935,6 +44935,72 @@
     "funny_caption": "הוא לוקח בחשבון גם את התופעות לוואי?",
     "isApproved": true,
     "isAIGenerated": true,
-    "createdAt": 1798804767023
+    "createdAt": 1798804767023,
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2027-01-01T12:01:21Z",
+        "validated": true,
+        "msg_id": "3EB0C1EEF4EF2CAD11E868",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2027-01-01T12:01:34Z",
+        "validated": true,
+        "msg_id": "3EB060D19797CB9A52D3D0",
+        "server_id": "2704",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2704"
+      },
+      {
+        "platform": "facebook",
+        "date": "2027-01-01T12:01:46.479Z",
+        "post_id": "1138628442656171_122141447696884007",
+        "photo_id": "122141447672884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122141447696884007",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2027-01-01T12:02:27.669Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122141447696884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2027-01-01T12:02:50.267Z",
+        "post_id": "18201677728397650",
+        "url": "https://www.instagram.com/p/DhpwZ6zikRG/",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "x",
+        "date": "2027-01-01T12:03:14.546Z",
+        "post_id": "2138969261871628678",
+        "url": "https://x.com/sefiTrailer/status/2138969261871628678",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "linkedin",
+        "date": "2027-01-01T12:03:50.586Z",
+        "post_id": "7544735067978399744",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544735069014462464/",
+        "validated": true,
+        "format": "single"
+      }
+    ]
+  },
+  "סוף מעשה במחשבה תחילה.webp": {
+    "title": "סוף מעשה במחשבה תחילה",
+    "explanation": "משחק מילים המשלב בין הפתגם המוכר 'סוף מעשה במחשבה תחילה' לבין המבנה של ספר ילדים שבו המילה 'סוף' מופיעה בשורה חדשה לאחר סיום הסיפור.",
+    "topic": "פתגמים וביטויים, משפחה וילדים, ספרות, הומור",
+    "funny_caption": "איך הצליחו בדיוק שהמעשה הזה מסתיים ב'מחשבה תחילה...'",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1798807094196,
+    "source_cid": "2028fd8378468f2f"
   }
 }
