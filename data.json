@@ -44878,6 +44878,63 @@
     "isApproved": true,
     "isAIGenerated": true,
     "createdAt": 1798803445197,
-    "source_cid": "96eb9186a99549f0"
+    "source_cid": "96eb9186a99549f0",
+    "social_posts": [
+      {
+        "platform": "whatsapp",
+        "date": "2027-01-01T11:40:50Z",
+        "validated": true,
+        "msg_id": "3EB0C97A379DD5B08C0A01",
+        "remote_jid": "120363403780767656@g.us"
+      },
+      {
+        "platform": "whatsapp_channel",
+        "date": "2027-01-01T11:41:03Z",
+        "validated": true,
+        "msg_id": "3EB0604FD26E01D93012F9",
+        "server_id": "2703",
+        "url": "https://whatsapp.com/channel/0029VajNwaPL2AU0jdlgxa20/2703"
+      },
+      {
+        "platform": "facebook",
+        "date": "2027-01-01T11:41:15.453Z",
+        "post_id": "1138628442656171_122141446010884007",
+        "photo_id": "122141445986884007",
+        "url": "https://www.facebook.com/122131221542884007/posts/122141446010884007",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "facebook-personal",
+        "date": "2027-01-01T11:41:57.632Z",
+        "url": "https://www.facebook.com/122131221542884007/posts/122141446010884007",
+        "validated": true
+      },
+      {
+        "platform": "instagram",
+        "date": "2027-01-01T11:42:19.057Z",
+        "post_id": "18361211308268518",
+        "url": "https://www.instagram.com/p/DhpuDnGioRJ/",
+        "validated": true,
+        "format": "single"
+      },
+      {
+        "platform": "linkedin",
+        "date": "2027-01-01T11:43:58.048Z",
+        "post_id": "7544730062600691712",
+        "url": "https://www.linkedin.com/feed/update/urn:li:activity:7544730063372443649/",
+        "validated": true,
+        "format": "single"
+      }
+    ]
+  },
+  "לוקח בחשבון.webp": {
+    "title": "לוקח בחשבון",
+    "explanation": "הביטוי \"לוקח בחשבון\" מתייחס כאן גם למשמעות המילולית של בליעת כדור (ריטלין) בזמן פתרון תרגילי חשבון, וגם למשמעות המושאלת של התחשבות במצב.",
+    "topic": "טכנולוגיה ומדע, מקצועות ועבודה, בית ויומיום",
+    "funny_caption": "הוא לוקח בחשבון גם את התופעות לוואי?",
+    "isApproved": true,
+    "isAIGenerated": true,
+    "createdAt": 1798804767023
   }
 }
